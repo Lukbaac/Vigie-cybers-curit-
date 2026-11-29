@@ -15,7 +15,7 @@
 "name": "LINC (CNIL)",
 "ok": true,
 "items": 10,
-"new": 4
+"new": 0
 },
 {
 "name": "Commission européenne – Numérique",
@@ -32,7 +32,7 @@
 {
 "name": "Sénat – Textes",
 "ok": true,
-"items": 49,
+"items": 44,
 "new": 0
 },
 {
@@ -170,31 +170,31 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 69,
+"items": 68,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 100,
+"items": 42,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 100,
+"items": 22,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 10,
+"items": 49,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 14,
+"items": 16,
 "new": 0
 },
 {
@@ -206,13 +206,13 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 17,
+"items": 10,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
 "items": 8,
-"new": 0
+"new": 1
 }
 ]
