@@ -159,18 +159,18 @@
 "name": "BleepingComputer",
 "ok": true,
 "items": 15,
+"new": 1
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 100,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 22,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 67,
+"items": 69,
 "new": 0
 },
 {
@@ -188,13 +188,13 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 19,
+"items": 52,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 12,
+"items": 11,
 "new": 0
 },
 {
@@ -212,7 +212,7 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 8,
+"items": 9,
 "new": 0
 }
 ]
