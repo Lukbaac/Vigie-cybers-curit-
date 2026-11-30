@@ -99,7 +99,7 @@
 "name": "Le Quotidien du médecin",
 "ok": true,
 "items": 50,
-"new": 1
+"new": 0
 },
 {
 "name": "What's up Doc",
@@ -147,7 +147,7 @@
 "name": "Le Monde Informatique – Sécurité",
 "ok": true,
 "items": 34,
-"new": 2
+"new": 0
 },
 {
 "name": "ZATAZ",
@@ -170,19 +170,19 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 71,
+"items": 24,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 41,
+"items": 42,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 100,
+"items": 21,
 "new": 0
 },
 {
