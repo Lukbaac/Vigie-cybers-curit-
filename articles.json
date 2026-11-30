@@ -1,5 +1,128 @@
 [
 {
+"id": "6a898b30e6760f97",
+"title": "Numérique, données et cybersécurité : quels textes européens s'appliquent vraiment à votre entreprise ? Par Valérie Chazaud, Avocate.",
+"link": "https://www.village-justice.com/articles/quels-textes-europeens-appliquent-vraiment-votre-entreprise,60336.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
+"summary": "Huit textes européens sur le numérique, les données et la cybersécurité s'appliquent par étapes aux entreprises.",
+"source": "Village de la Justice",
+"date": "2026-11-30T16:41:04+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-11-30T16:41:04+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "852a324e96efe69b",
+"title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+"link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+"summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites.",
+"source": "BleepingComputer",
+"date": "2026-11-30T16:20:14+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-11-30T16:41:04+00:00",
+"official": false,
+"lang": "en"
+},
+{
+"id": "ea9bf7b90686fa99",
+"title": "Meta simplifie le signalement de contenus illégaux pour échapper à une sanction européenne",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/meta-simplifie-le-signalement-de-contenus-illegaux-pour-echapper-a-une-sanction-europeenne",
+"summary": "Facebook et Instagram vont réduire à deux clics l'accès aux outils de signalement de contenus illicites dans l'Union européenne.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-11-30T16:06:08+00:00",
+"topics": [
+"cyber"
+],
+"natures": [
+"Sanction"
+],
+"added": "2026-11-30T16:41:04+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "7c93db7035e663fe",
+"title": "pCloud Pass victime d'une cyberattaque, des données utilisateurs exposées",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/pcloud-pass-victime-d-une-cyberattaque-des-donnees-utilisateurs-exposees",
+"summary": "L'éditeur suisse pCloud a confirmé une intrusion visant son gestionnaire de mots de passe, après des alertes de connexions inhabituelles reçues par plusieurs utilisateurs.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-11-30T14:28:18+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-11-30T16:41:04+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "f1773ac28c229fe7",
+"title": "Cyberattaque au CHU de Bordeaux : 30 Go de données volés",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-au-chu-de-bordeaux-30-go-de-donnees-voles",
+"summary": "Le CHU de Bordeaux a été victime d'une intrusion informatique détectée le 23 novembre. Selon les premières investigations, près de 30 Go de données ont été consultés et exfiltrés, dont une partie provient du dossier patient informatisé.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-11-30T14:09:17+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-11-30T16:41:04+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "e431f48221a18cf9",
+"title": "Identité numérique : Docaposte lance Wallet Ready",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/identite-numerique-docaposte-lance-wallet-ready",
+"summary": "Disponible dès maintenant, cette plateforme permet de vérifier et d'émettre des attestations certifiées, en prévision de l'entrée en vigueur des nouvelles obligations européennes à partir de décembre 2026.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-11-30T12:52:19+00:00",
+"topics": [
+"numerique",
+"cyber"
+],
+"natures": [],
+"added": "2026-11-30T16:41:04+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "4b5d5f72d745322e",
+"title": "Comment Arquus prépare le déploiement de son ERP sur un cloud souverain",
+"link": "https://www.lemagit.fr/actualites/366655582/Comment-Arquus-prepare-le-deploiement-de-son-ERP-sur-un-cloud-souverain",
+"summary": "L’industriel de la défense ne pouvait pas attendre S3NS et Bleu pour lancer son projet d’ERP hébergé dans un environnement SecNumCloud.",
+"source": "LeMagIT",
+"date": "2026-11-30T10:14:00+00:00",
+"topics": [
+"numerique"
+],
+"natures": [],
+"added": "2026-11-30T16:41:04+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "4ff5998eb8095e06",
+"title": "Certification périodique : le Cnom salue l’ouverture de Ma Certif’ Pro Santé",
+"link": "https://www.conseil-national.medecin.fr/publications/communiques-presse/certification-periodique-cnom-salue-louverture-certif-pro-sante",
+"summary": "Le Conseil national de l’Ordre des médecins salue l’ouverture du téléservice Ma Certif’ Pro Santé, qui constitue une étape importante dans la mise en œuvre concrète de la certification périodique des médecins.",
+"source": "Conseil national de l'Ordre des médecins",
+"date": "2026-11-30T09:49:51+00:00",
+"topics": [
+"sante"
+],
+"natures": [],
+"added": "2026-11-30T16:41:04+00:00",
+"official": true,
+"lang": "fr"
+},
+{
 "id": "a274e6da5ec699f2",
 "title": "Commission accepts Meta’s commitments under the DSA to simplify reporting illegal content and challenging content moderation",
 "link": "https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging",
@@ -45,6 +168,36 @@
 "lang": "fr"
 },
 {
+"id": "5808e1b829ea8cec",
+"title": "Laurent Galvani, Fidens by TVH Consulting : Cyber Monday : quand les collaborateurs deviennent la première ligne de défense face aux cybermenaces",
+"link": "https://www.zdnet.fr/tribune/laurent-galvani-fidens-by-tvh-consulting-cyber-monday-quand-les-collaborateurs-deviennent-la-premiere-ligne-de-defense-face-aux-cybermenaces-508639.htm#xtor=RSS-1",
+"summary": "Si le Cyber Monday fait le bonheur des acheteurs, il ouvre aussi une brèche dans l'entreprise : phishing chirurgical, fraude au virement, usurpation d'identité.",
+"source": "ZDNet France",
+"date": "2026-11-30T05:11:34+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-11-30T16:41:04+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "65f84aca9fe11c40",
+"title": "Piratage du CHU de Bordeaux : 30 Go de données exfiltrées",
+"link": "https://www.zdnet.fr/actualites/piratage-du-chu-de-bordeaux-30-go-de-donnees-exfiltrees-508915.htm#xtor=RSS-1",
+"summary": "Un nouveau gang vient de viser cet établissement de santé, les cybercriminels de « Scarlettgroup ». Six jours après l’intrusion malveillante repérée le 23 novembre, le CHU de Bordeaux vient de faire les comptes.",
+"source": "ZDNet France",
+"date": "2026-11-30T02:11:05+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-11-30T16:41:04+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "063738dfb8407fa7",
 "title": "DMP : Atos prend les commandes",
 "link": "https://dsih.fr/articles/6482/dmp-atos-prend-les-commandes",
@@ -57,6 +210,21 @@
 "natures": [],
 "added": "2026-11-30T11:49:35+00:00",
 "official": false,
+"lang": "fr"
+},
+{
+"id": "e12a9abea7bde5cb",
+"title": "Bulletin d'actualité CERTFR-2026-ACT-050 (30 novembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-050/",
+"summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités.",
+"source": "CERT-FR – Actualités",
+"date": "2026-11-30T00:00:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-11-30T16:41:04+00:00",
+"official": true,
 "lang": "fr"
 },
 {
@@ -1222,128 +1390,6 @@
 "natures": [],
 "added": "2026-11-23T17:40:39+00:00",
 "official": false,
-"lang": "fr"
-},
-{
-"id": "99b2b6fb2ff4861d",
-"title": "PLFSS 2027 : ce que le Sénat veut changer pour la médecine de ville",
-"link": "http://www.lequotidiendumedecin.fr/liberal-soins-de-ville/plfss-2027-ce-que-le-senat-veut-changer-pour-la-medecine-de-ville",
-"summary": "Mission de solidarité territoriale, forfaitisation dans les centres de santé, pénalité contre les rendez-vous non honorés, nouvelles possibilités de prescription pour les biologistes : le texte adopté en première lecture par le Sénat comporte plusieurs dispositions concernant l’organisation des soins ambulatoires.",
-"source": "Le Quotidien du médecin",
-"date": "2026-11-23T16:14:40+00:00",
-"topics": [
-"sante"
-],
-"natures": [
-"Texte"
-],
-"added": "2026-11-25T17:30:50+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "cf9375891e380d2d",
-"title": "Le CHU de Guadeloupe victime d'une « cyberattaque de grande ampleur »",
-"link": "http://www.lequotidiendumedecin.fr/hopital/le-chu-de-guadeloupe-victime-dune-cyberattaque-de-grande-ampleur",
-"summary": "Dimanche 22 novembre, quelques heures après la survenue d'une cyberattaque la veille au soir, l’activité hospitalière a été déprogrammée pour le reste de la semaine dans l’hôpital de Pointe-à-Pitre.",
-"source": "Le Quotidien du médecin",
-"date": "2026-11-23T14:59:38+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-30T08:11:42+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "ea0c103657712f6d",
-"title": "AlerteCyber : Failles de sécurité critiques dans Microsoft SharePoint",
-"link": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/alertecyber-failles-de-securite-critiques-dans-sharepoint-202607",
-"summary": "Deux failles de sécurité critiques ont été corrigées dans Microsoft SharePoint.",
-"source": "Cybermalveillance.gouv.fr",
-"date": "2026-11-23T14:53:03+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-24T06:41:36+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "f730dbab66d8e95c",
-"title": "☕️ CrowdStrike va racheter Zscaler pour 44 milliards de dollars",
-"link": "https://next.ink/brief-article/crowdstrike-va-racheter-zscaler-pour-44-milliards-de-dollars/",
-"summary": "Consolidation en marche dans le secteur de la cybersécurité : l’américain CrowdStrike vient d’annoncer son intention d’acquérir son compatriote et concurrent spécialiste des réseaux, Zscaler.",
-"source": "Next",
-"date": "2026-11-23T12:43:27+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-23T16:36:50+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "cc96923da82cb146",
-"title": "Courtiers en or piratés, dix personnes mises en examen",
-"link": "https://www.zataz.com/courtiers-en-or-pirates-dix-personnes-mises-en-examen/",
-"summary": "Trois courtiers en métaux précieux piratés, des clients ciblés par de faux policiers et dix personnes mises en examen.",
-"source": "ZATAZ",
-"date": "2026-11-23T12:05:22+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-23T16:36:50+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "d4bb98af80b2cba8",
-"title": "Trophées des classes 2027 - Ensemble, tous protégés sur Internet !",
-"link": "https://www.cnil.fr/fr/trophees-des-classes-2027",
-"summary": "Le ministère de l’Éducation nationale et la CNIL organisent le concours Trophées des classes dont la thématique, pour cette édition 2027, est : « Comment je sécurise mes données personnelles en ligne ? ».",
-"source": "CNIL",
-"date": "2026-11-23T12:00:00+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-11-23T16:36:50+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "13c74830be8d6857",
-"title": "Découvrez les lauréats du concours Trophées des classes 2026 « Comment je protège ma vie privée en ligne ? »",
-"link": "https://www.cnil.fr/fr/trophees-des-classes-2026-laureats",
-"summary": "La CNIL et le ministère de l’Éducation nationale dévoilent les classes gagnantes de l’édition 2026 des « Trophées des classes », un concours pour sensibiliser les élèves à leurs droits numériques et à la citoyenneté en ligne.",
-"source": "CNIL",
-"date": "2026-11-23T12:00:00+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-11-23T16:36:50+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "0e0c2dd30403fc27",
-"title": "Contrôles de la CNIL : une charte pour tout comprendre",
-"link": "https://www.cnil.fr/fr/controles-de-la-cnil-une-charte-pour-tout-comprendre",
-"summary": "La CNIL peut effectuer des contrôles auprès de l’ensemble des organismes qui traitent des données personnelles.",
-"source": "CNIL",
-"date": "2026-11-23T12:00:00+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-11-24T11:45:02+00:00",
-"official": true,
 "lang": "fr"
 }
 ]
