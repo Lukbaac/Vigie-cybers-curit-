@@ -1,5 +1,36 @@
 [
 {
+"id": "f252eb66381e0d7e",
+"title": "Identité numérique : l’atelier ZATAZ avec 3 600 élèves",
+"link": "https://www.zataz.com/identite-numerique-latelier-zataz-avec-3-600-eleves/",
+"summary": "Un cadeau dans un jeu vidéo, une vidéo virale, un compte piraté. Avec plus de 3 600 élèves, ZATAZ a travaillé sur les décisions qui changent la suite.",
+"source": "ZATAZ",
+"date": "2026-11-30T17:39:36+00:00",
+"topics": [
+"numerique",
+"cyber"
+],
+"natures": [],
+"added": "2026-11-30T17:45:06+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "2d0c3e9dfeeb6207",
+"title": "☕️ Flock : partenariat de Stockholm entre presse et IA",
+"link": "https://next.ink/brief-article/flock-partenariat-de-stockholm-entre-presse-et-ia/",
+"summary": "La fin de vie pour la presse ressemble-t-elle à une sédation profonde et indolore ? Une solution à un problème insoluble qui ne manquera pas de cachets.",
+"source": "Next",
+"date": "2026-11-30T16:55:21+00:00",
+"topics": [
+"sante"
+],
+"natures": [],
+"added": "2026-11-30T17:45:06+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "6a898b30e6760f97",
 "title": "Numérique, données et cybersécurité : quels textes européens s'appliquent vraiment à votre entreprise ? Par Valérie Chazaud, Avocate.",
 "link": "https://www.village-justice.com/articles/quels-textes-europeens-appliquent-vraiment-votre-entreprise,60336.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
@@ -467,6 +498,23 @@
 ],
 "natures": [],
 "added": "2026-11-27T16:48:02+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "a2d3ec18780ada1d",
+"title": "PLFSS 2027 : les fédérations du grand âge s'opposent au transfert de 300 M€ de CSG aux départements",
+"link": "http://www.lequotidiendumedecin.fr/hopital/plfss-2027-les-federations-du-grand-age-sopposent-au-transfert-de-300-meu-de-csg-aux-departements",
+"summary": "Les fédérations du grand âge expriment leur inquiétude face au maintien de l'article 13 du projet de loi de financement de la Sécurité sociale (PLFSS) par les sénateurs qui prévoit l'affectation directe aux départements de 300 millions d'euros de contribution sociale généralisée, sur une enveloppe supplémentaire de…",
+"source": "Le Quotidien du médecin",
+"date": "2026-11-27T14:14:11+00:00",
+"topics": [
+"sante"
+],
+"natures": [
+"Texte"
+],
+"added": "2026-11-30T17:45:06+00:00",
 "official": false,
 "lang": "fr"
 },
@@ -1376,20 +1424,5 @@
 "added": "2026-11-24T06:41:36+00:00",
 "official": false,
 "lang": "en"
-},
-{
-"id": "480a1e6c33b41891",
-"title": "DMA : la conformité de façade des géants du numérique épinglée par le BEUC",
-"link": "https://next.ink/269443/dma-la-conformite-de-facade-des-geants-du-numerique-epinglee-par-le-beuc/",
-"summary": "Deux ans et demi après sa mise en route, le règlement sur les marchés numériques (DMA) a encore beaucoup de chemin à parcourir pour rééquilibrer la concurrence dans le paysage numérique européen.",
-"source": "Next",
-"date": "2026-11-23T16:45:15+00:00",
-"topics": [
-"numerique"
-],
-"natures": [],
-"added": "2026-11-23T17:40:39+00:00",
-"official": false,
-"lang": "fr"
 }
 ]
