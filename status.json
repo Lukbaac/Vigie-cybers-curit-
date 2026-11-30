@@ -99,7 +99,7 @@
 "name": "Le Quotidien du médecin",
 "ok": true,
 "items": 50,
-"new": 0
+"new": 1
 },
 {
 "name": "What's up Doc",
@@ -146,8 +146,8 @@
 {
 "name": "Le Monde Informatique – Sécurité",
 "ok": true,
-"items": 32,
-"new": 0
+"items": 34,
+"new": 2
 },
 {
 "name": "ZATAZ",
@@ -164,13 +164,19 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 27,
+"items": 29,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 23,
+"items": 71,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 41,
 "new": 0
 },
 {
@@ -182,19 +188,13 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 21,
+"items": 60,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 28,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 17,
+"items": 13,
 "new": 0
 },
 {
@@ -206,13 +206,13 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 9,
+"items": 15,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 9,
+"items": 8,
 "new": 0
 }
 ]

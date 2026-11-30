@@ -1,5 +1,35 @@
 [
 {
+"id": "18aa0f860928e1f4",
+"title": "Cybersecurity Act : l’UE renoncerait à classer la Chine parmi les pays à risque",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurity-act-l-ue-renoncerait-a-classer-la-chine-parmi-les-pays-a-risque",
+"summary": "Les États membres de l’Union européenne auraient renoncé à désigner des pays tiers présentant un risque pour la cybersécurité dans le cadre de la révision du Cybersecurity Act.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-11-30T08:00:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-11-30T08:11:42+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "db786389d1561321",
+"title": "Artex : 8 choses à savoir sur l'IA agentique qui accélère les cyberattaques",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-8-choses-a-savoir-sur-l-ia-agentique-qui-accelere-les-cyberattaques",
+"summary": "Moins de trois heures pour obtenir des privilèges élevés, jusqu'à 1 500 dollars de frais d'IA pour certaines campagnes : le framework open source Artex accélère les opérations offensives.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-11-30T07:30:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-11-30T08:11:42+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "efd756497fadcc75",
 "title": "Webz.io launches self-service dark web APIs with free monthly credits",
 "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
@@ -1182,6 +1212,21 @@
 "lang": "fr"
 },
 {
+"id": "cf9375891e380d2d",
+"title": "Le CHU de Guadeloupe victime d'une « cyberattaque de grande ampleur »",
+"link": "http://www.lequotidiendumedecin.fr/hopital/le-chu-de-guadeloupe-victime-dune-cyberattaque-de-grande-ampleur",
+"summary": "Dimanche 22 novembre, quelques heures après la survenue d'une cyberattaque la veille au soir, l’activité hospitalière a été déprogrammée pour le reste de la semaine dans l’hôpital de Pointe-à-Pitre.",
+"source": "Le Quotidien du médecin",
+"date": "2026-11-23T14:59:38+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-11-30T08:11:42+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "ea0c103657712f6d",
 "title": "AlerteCyber : Failles de sécurité critiques dans Microsoft SharePoint",
 "link": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/alertecyber-failles-de-securite-critiques-dans-sharepoint-202607",
@@ -1393,21 +1438,6 @@
 ],
 "natures": [],
 "added": "2026-11-23T11:42:06+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "fbb379ecfe79c4e6",
-"title": "Le CHU de la Guadeloupe visé par une attaque par rançongiciel",
-"link": "https://www.zdnet.fr/actualites/le-chu-de-la-guadeloupe-vise-par-une-attaque-par-rancongiciel-508447.htm#xtor=RSS-1",
-"summary": "L’établissement de santé a activé son « Plan blanc » pour faire face à ce piratage informatique. Des données qui ont été chiffrées et un retour au papier.",
-"source": "ZDNet France",
-"date": "2026-11-23T07:11:26+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-24T06:41:36+00:00",
 "official": false,
 "lang": "fr"
 }
