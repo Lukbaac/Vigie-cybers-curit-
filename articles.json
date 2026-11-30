@@ -1,5 +1,20 @@
 [
 {
+"id": "a274e6da5ec699f2",
+"title": "Commission accepts Meta’s commitments under the DSA to simplify reporting illegal content and challenging content moderation",
+"link": "https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging",
+"summary": "The European Commission secured commitments from Meta to empower EU users of Instagram and Facebook with easily accessible notice-and-action mechanisms and internal complaints handling systems, as required by the Digital Services Act (DSA).",
+"source": "Commission européenne – Numérique",
+"date": "2026-11-30T08:11:00+00:00",
+"topics": [
+"numerique"
+],
+"natures": [],
+"added": "2026-11-30T11:49:35+00:00",
+"official": true,
+"lang": "en"
+},
+{
 "id": "18aa0f860928e1f4",
 "title": "Cybersecurity Act : l’UE renoncerait à classer la Chine parmi les pays à risque",
 "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurity-act-l-ue-renoncerait-a-classer-la-chine-parmi-les-pays-a-risque",
@@ -26,6 +41,21 @@
 ],
 "natures": [],
 "added": "2026-11-30T08:11:42+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "063738dfb8407fa7",
+"title": "DMP : Atos prend les commandes",
+"link": "https://dsih.fr/articles/6482/dmp-atos-prend-les-commandes",
+"summary": "Le groupement mené par Atos a terminé la reprise technique du Dossier médical partagé et son intégration au socle de Mon espace santé.",
+"source": "DSIH",
+"date": "2026-11-30T00:00:00+00:00",
+"topics": [
+"sante"
+],
+"natures": [],
+"added": "2026-11-30T11:49:35+00:00",
 "official": false,
 "lang": "fr"
 },
@@ -1314,131 +1344,6 @@
 "natures": [],
 "added": "2026-11-24T11:45:02+00:00",
 "official": true,
-"lang": "fr"
-},
-{
-"id": "b3b24d367146db5d",
-"title": "Les faux téléchargements de GTA 6 pour PC inondent le Web, comment éviter de se faire arnaquer",
-"link": "https://www.zdnet.fr/actualites/les-faux-telechargements-de-gta-6-pour-pc-inondent-le-web-comment-eviter-de-se-faire-arnaquer-508418.htm#xtor=RSS-1",
-"summary": "Les escrocs et les pirates ont inondé Internet de faux liens de téléchargement de GTA VI pour PC. Voici comment vous protéger.",
-"source": "ZDNet France",
-"date": "2026-11-23T11:42:06+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-23T11:42:06+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "0904e5bc062a614a",
-"title": "Cyberattaque : la Banque Delubac & Cie déjoue une tentative de fraude mais subit une fuite de données",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-la-banque-delubac-cie-dejoue-une-tentative-de-fraude-mais-subit-une-fuite-de-donnees",
-"summary": "La Banque Delubac & Cie a été victime d'une intrusion dans ses systèmes d'information, détectée le vendredi 20 novembre.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-11-23T11:16:34+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-11-23T11:42:06+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "92ef118df1b2b244",
-"title": "Web pratique : six paramètres de Chrome à choisir pour améliorer sa navigation",
-"link": "https://www.zdnet.fr/pratique/web-pratique-six-parametres-de-chrome-a-choisir-pour-ameliorer-sa-navigation-508389.htm#xtor=RSS-1",
-"summary": "Pour renforcer la confidentialité et la sécurité, réduire les interruptions et améliorer la productivité, voici les réglages par défaut du navigateur de Google à modifier.",
-"source": "ZDNet France",
-"date": "2026-11-23T11:11:54+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-24T06:41:36+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "1d460438657663c0",
-"title": "Ransomware : les frameworks offensifs agentiques sont entrés dans la danse",
-"link": "https://www.lemagit.fr/actualites/366655137/Ransomware-les-frameworks-offensifs-agentiques-sont-entres-dans-la-danse",
-"summary": "Les cybercriminels ne se contentent plus d’un usage superficiel des modèles d’IA générative : ils ont commencé à s’appuyer sur des frameworks offensifs agentiques tels qu’Artex.",
-"source": "LeMagIT",
-"date": "2026-11-23T10:55:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-23T16:36:50+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "7e02f5c433912755",
-"title": "Cleverbridge confirme un vol de données bancaires",
-"link": "https://www.zataz.com/cleverbridge-confirme-un-vol-de-donnees-bancaires/",
-"summary": "Cleverbridge confirme un vol de données de cartes bancaires. Une notification détaille les numéros, dates et CVV.",
-"source": "ZATAZ",
-"date": "2026-11-23T10:51:12+00:00",
-"topics": [
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-11-23T11:42:06+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "e0f084bdf6edb2c2",
-"title": "Cyberattaque contre AAAEP : 585 000 personnes exposées ?",
-"link": "https://www.zataz.com/cyberattaque-contre-aaaep-585-000-personnes-exposees/",
-"summary": "AAAEP visée par BlackHatSect0r : 585 000 personnes potentiellement concernées, données psychotechniques et appels exposés.",
-"source": "ZATAZ",
-"date": "2026-11-23T10:19:58+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-23T11:42:06+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "a0a0e9f9d89514b7",
-"title": "BlackHatSect0r : phishing bancaire, extorsion et industrie",
-"link": "https://www.zataz.com/blackhatsect0r-phishing-bancaire-extorsion-et-industrie/",
-"summary": "BlackHatSect0r associe phishing bancaire, extorsion, destruction de sauvegardes et interfaces industrielles exposées.",
-"source": "ZATAZ",
-"date": "2026-11-23T09:51:37+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-23T11:42:06+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "013af1028b39e890",
-"title": "☕️ Le CHU de Guadeloupe est paralysé par une cyberattaque",
-"link": "https://next.ink/brief-article/le-chu-de-guadeloupe-est-paralyse-par-une-cyberattaque/",
-"summary": "Le centre hospitalier universitaire (CHU) de Guadeloupe a activé dimanche 22 novembre son dispositif de gestion de crise, le « plan blanc », suite à une cyberattaque survenue la veille, dans la soirée.",
-"source": "Next",
-"date": "2026-11-23T08:44:14+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-23T11:42:06+00:00",
-"official": false,
 "lang": "fr"
 }
 ]
