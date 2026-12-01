@@ -62,8 +62,8 @@
 {
 "name": "noyb",
 "ok": true,
-"items": 294,
-"new": 0
+"items": 295,
+"new": 1
 },
 {
 "name": "Lexing Alain Bensoussan",
@@ -75,7 +75,7 @@
 "name": "DSIH",
 "ok": true,
 "items": 30,
-"new": 0
+"new": 1
 },
 {
 "name": "Legalis",
@@ -87,7 +87,7 @@
 "name": "Village de la Justice",
 "ok": true,
 "items": 3,
-"new": 0
+"new": 1
 },
 {
 "name": "France Assos Santé",
@@ -99,7 +99,7 @@
 "name": "Le Quotidien du médecin",
 "ok": true,
 "items": 50,
-"new": 0
+"new": 1
 },
 {
 "name": "What's up Doc",
@@ -123,7 +123,7 @@
 "name": "Next",
 "ok": true,
 "items": 50,
-"new": 0
+"new": 1
 },
 {
 "name": "LeMagIT",
@@ -141,13 +141,13 @@
 "name": "ZDNet France",
 "ok": true,
 "items": 50,
-"new": 0
+"new": 1
 },
 {
 "name": "Le Monde Informatique – Sécurité",
 "ok": true,
-"items": 39,
-"new": 0
+"items": 41,
+"new": 2
 },
 {
 "name": "ZATAZ",
@@ -159,18 +159,18 @@
 "name": "BleepingComputer",
 "ok": true,
 "items": 15,
+"new": 1
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 25,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 24,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 23,
+"items": 74,
 "new": 0
 },
 {
@@ -182,19 +182,19 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 23,
+"items": 100,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 25,
+"items": 58,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 12,
+"items": 15,
 "new": 0
 },
 {
@@ -206,7 +206,7 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 14,
+"items": 13,
 "new": 0
 },
 {

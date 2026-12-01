@@ -1,5 +1,114 @@
 [
 {
+"id": "e2bc5ed2370d57b9",
+"title": "AI Act, NIS2, lanceurs d'alerte : les priorités juridiques à préparer pour 2027.",
+"link": "https://www.village-justice.com/articles/act-nis2-lanceurs-alerte-les-priorites-juridiques-preparer-pour-2027,60369.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
+"summary": "Entre l'application progressive de l'AI Act, la transposition de NIS2 et l'évaluation de la directive européenne sur la protection des lanceurs d'alerte, plusieurs évolutions réglementaires mobilisent les directions juridiques.",
+"source": "Village de la Justice",
+"date": "2026-12-01T13:00:00+00:00",
+"topics": [
+"numerique",
+"cyber"
+],
+"natures": [
+"Texte"
+],
+"added": "2026-12-01T13:00:26+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "b82b3e5525f9eaf4",
+"title": "AI Act : dès mercredi, ChatGPT, Claude ou encore Gemini passent au filigrane obligatoire en Europe",
+"link": "https://www.zdnet.fr/actualites/ai-act-des-mercredi-chatgpt-claude-ou-encore-gemini-passent-au-filigrane-obligatoire-en-europe-508979.htm#xtor=RSS-1",
+"summary": "Le 2 décembre 2026, le sursis accordé aux géants de l'IA générative expire. L'Union européenne impose le marquage invisible sur tous les contenus produits par ChatGPT, Claude, Gemini ou Le Chat.",
+"source": "ZDNet France",
+"date": "2026-12-01T11:12:35+00:00",
+"topics": [
+"numerique"
+],
+"natures": [],
+"added": "2026-12-01T13:00:26+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "29001f8b8f4941da",
+"title": "CISA warns of hackers using AI tools to target federal agencies",
+"link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+"summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks.",
+"source": "BleepingComputer",
+"date": "2026-12-01T10:47:28+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-01T13:00:26+00:00",
+"official": false,
+"lang": "en"
+},
+{
+"id": "627823cdf0c77405",
+"title": "Microsoft Agent Framework : deux versions piégées sur PyPI",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-agent-framework-deux-versions-piegees-sur-pypi",
+"summary": "Deux versions compromises de Microsoft Agent Framework ont été distribuées sur le registre de paquets Python PyPI.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-01T10:39:25+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-01T13:00:26+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "7261810b54961219",
+"title": "GDPRhub Academy: noyb launches GDPR learning platform",
+"link": "https://noyb.eu/en/gdprhub-academy-noyb-launches-gdpr-learning-platform",
+"summary": "Today, noyb is launching GDPRhub Academy: a brand-new data protection learning platform created by professionals, for professionals.",
+"source": "noyb",
+"date": "2026-12-01T10:00:00+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-01T13:00:26+00:00",
+"official": false,
+"lang": "en"
+},
+{
+"id": "1faef0f25b9fcc03",
+"title": "Cryptographie post-quantique : Anthropic explore de nouvelles pistes d’attaque avec Claude",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-anthropic-explore-de-nouvelles-pistes-d-attaque-avec-claude",
+"summary": "Après plusieurs jours de spéculations autour d’une possible compromission de RSA-2048, Anthropic a dévoilé, le 30 novembre, quatre travaux de recherche consacrés à la cryptographie sur réseaux euclidiens.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-01T09:49:16+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-01T13:00:26+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "7f1e56cc74da6daa",
+"title": "☕️ Après quatre ans, Free Pro obtient sa qualification SecNumCloud 3.2 de l’ANSSI",
+"link": "https://next.ink/brief-article/apres-quatre-ans-free-pro-obtient-sa-qualification-secnumcloud-3-2-de-lanssi/",
+"summary": "Dans un communiqué, iliad annonce que sa branche Free Pro « obtient ce jour la qualification SecNumCloud 3.2, délivrée par l’Agence nationale de la sécurité des systèmes d’information (ANSSI) pour son offre Dedicated Secure Cloud ».",
+"source": "Next",
+"date": "2026-12-01T09:39:28+00:00",
+"topics": [
+"numerique",
+"cyber"
+],
+"natures": [],
+"added": "2026-12-01T13:00:26+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "ab8ee8b18d532c4e",
 "title": "Anthropic ralentit le développement de ses IA et prépare une annonce sur la cryptographie",
 "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-ralentit-le-developpement-de-ses-ia-et-prepare-une-annonce-sur-la-cryptographie",
@@ -56,6 +165,21 @@
 ],
 "natures": [],
 "added": "2026-12-01T07:54:45+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "103ea66b0e34a334",
+"title": "PulseLife obtient la certification dispositif médical de classe IIb, une première pour une IA française souveraine d’aide à la décision clinique",
+"link": "https://dsih.fr/articles/6489/pulselife-obtient-la-certification-dispositif-medical-de-classe-iib-une-premiere-pour-une-ia-francaise-souveraine-daide-a-la-decision-clinique",
+"summary": "PulseLife annonce la certification de Pulse AI, son système d’intelligence artificielle d’aide à la décision médicale, en tant que dispositif médical de classe IIb au titre du règlement européen MDR 2017/745.",
+"source": "DSIH",
+"date": "2026-12-01T00:00:00+00:00",
+"topics": [
+"sante"
+],
+"natures": [],
+"added": "2026-12-01T13:00:26+00:00",
 "official": false,
 "lang": "fr"
 },
@@ -1124,6 +1248,21 @@
 "lang": "fr"
 },
 {
+"id": "a45f766462bb486c",
+"title": "« Cinq ans c'est trop court, il faut une loi de santé décennale », l'Ordre des médecins publie son très attendu Livre blanc",
+"link": "http://www.lequotidiendumedecin.fr/sante-societe/cinq-ans-cest-trop-court-il-faut-une-loi-de-sante-decennale-lordre-des-medecins-publie-son-tres",
+"summary": "Pas un énième Livre blanc de plus ! Le Cnom veut proposer une stratégie et une vraie politique de santé calée sur dix ans.",
+"source": "Le Quotidien du médecin",
+"date": "2026-11-25T17:11:12+00:00",
+"topics": [
+"sante"
+],
+"natures": [],
+"added": "2026-12-01T13:00:26+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "58fcdda1dda283b2",
 "title": "Black Friday : les cybermenaces dopées à l'IA mettent les distributeurs sous pression",
 "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/black-friday-les-cybermenaces-dopees-a-l-ia-mettent-les-distributeurs-sous-pression",
@@ -1409,127 +1548,5 @@
 "added": "2026-11-24T16:46:43+00:00",
 "official": false,
 "lang": "en"
-},
-{
-"id": "f8c1236b452bad3f",
-"title": "Acteurs du secteur de la livraison : comment définir les responsabilités au regard du RGPD ?",
-"link": "https://www.cnil.fr/fr/acteurs-secteur-livraison-responsabilites",
-"summary": "Dans le cadre de leurs activités, les professionnels de la livraison sont amenés à traiter des données personnelles.",
-"source": "CNIL",
-"date": "2026-11-24T12:00:00+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-11-24T16:46:43+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "9363ed0d48037356",
-"title": "Cybersécurité : des failles Bluetooth permettent de contrôler à distance les freins de remorques",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-des-failles-bluetooth-permettent-de-controler-a-distance-les-freins-de-remorques",
-"summary": "Des chercheurs en cybersécurité ont découvert plusieurs vulnérabilités critiques dans les contrôleurs de freinage Bluetooth du fabricant australien Elecbrakes.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-11-24T11:45:01+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-24T16:46:43+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "9a9fcc8bd904b706",
-"title": "Cybersécurité : la CNIL est passée à la vitesse supérieure",
-"link": "https://www.lemagit.fr/conseil/Cybersecurite-la-CNIL-est-passee-a-la-vitesse-superieure",
-"summary": "Amendes records, injonctions sous astreinte et contrôles ciblés : en 2026, la CNIL a fait de la cybersécurité sa priorité absolue.",
-"source": "LeMagIT",
-"date": "2026-11-24T11:32:00+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [],
-"added": "2026-11-26T17:37:31+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "de96bd7ef612ae52",
-"title": "IA et Cybersécurité : les entreprises contraintes de revoir leur priorités",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/la-bataille-des-priorites-dans-les-budgets-it",
-"summary": "Face au renchérissement des infrastructures et à la multiplication des projets d'IA, les entreprises doivent revoir leurs arbitrages numériques.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-11-24T11:25:03+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-24T11:45:02+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "4eefb2c923c6b1b6",
-"title": "Panne Microsoft : plus précis, le rapport final nie toute cyberattaque ou usage de l’IA",
-"link": "https://next.ink/269535/panne-microsoft-plus-precis-le-rapport-final-nie-toute-cyberattaque-ou-usage-de-lia/",
-"summary": "Même si Microsoft a publié un rapport préliminaire le 15 novembre, la version définitive pousse plus loin dans les détails et répond à plusieurs éléments laissés en suspens, en particulier l’absence apparente de cloisonnement entre les régions.",
-"source": "Next",
-"date": "2026-11-24T10:55:24+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-24T11:45:02+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "176e20b0ade822f8",
-"title": "Guadeloupe : le parquet de Paris ouvre une enquête à la suite de la cyberattaque contre le CHU",
-"link": "https://www.lemonde.fr/pixels/article/2026/11/24/guadeloupe-le-parquet-de-paris-ouvre-une-enquete-a-la-suite-de-la-cyberattaque-contre-le-chu_6814735_4408996.html",
-"summary": "Le CHU de Guadeloupe a été la cible, samedi soir, d’« une cyberattaque de grande ampleur », selon sa direction.",
-"source": "Le Monde – Pixels",
-"date": "2026-11-24T09:58:24+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-24T11:45:02+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "b57dcc279e654f02",
-"title": "Cyberattaques en Norvège : une vulnérabilité affectait Microsoft API Manager",
-"link": "https://www.lemagit.fr/actualites/366655435/Cyberattaques-en-Norvege-une-vulnerabilite-affectait-Microsoft-API-Manager",
-"summary": "La semaine dernière, deux énergéticiens norvégiens se déclaraient victimes d’une cyberattaque. La menace a été rapidement identifiée.",
-"source": "LeMagIT",
-"date": "2026-11-24T09:49:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-24T16:46:43+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "ac0941603296b55e",
-"title": "Règlementation : les entreprises doivent intégrer les contraintes dès la conception de leurs systèmes IT",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/reglementation-les-entreprises-doivent-integrer-les-contraintes-des-la-conception-de-leurs-systemes-it",
-"summary": "Avec l'accumulation des réglementations européennes, de l'IA Act à NIS 2 en passant par le RGPD et DORA, la conformité devient un enjeu structurant pour les directions IT.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-11-24T09:30:57+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [],
-"added": "2026-11-24T11:45:02+00:00",
-"official": false,
-"lang": "fr"
 }
 ]
