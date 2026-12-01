@@ -1,5 +1,67 @@
 [
 {
+"id": "2e63a5c83f0febf8",
+"title": "Robert Reich : « Trump a fait passer la Bourse et sa propre fortune avant la sécurité nationale »",
+"link": "https://www.lemonde.fr/idees/article/2026/12/01/robert-reich-trump-a-fait-passer-la-bourse-et-sa-propre-fortune-avant-la-securite-nationale_6817257_3232.html",
+"summary": "Pour l’ancien secrétaire au travail de Bill Clinton, ce que la démission puis la réintégration au sein de Nvidia de son PDG, Jensen Huang, raconte, c’est qu’aujourd’hui, aux Etats-Unis, si vous êtes très riche, très bien introduit et essentiel au marché boursier, vous bénéficiez d’un passe-droit pour enfreindre la loi.",
+"source": "Le Monde – Pixels",
+"date": "2026-12-01T17:00:10+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-01T17:32:00+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "b4b53d95b57b074f",
+"title": "Victime d’une cyberattaque, l’AFP ne rouvrira pas l’une de ses principales plateformes avant le 7 décembre",
+"link": "https://www.lemonde.fr/economie/article/2026/12/01/victime-d-une-cyberattaque-l-afp-ne-rouvrira-pas-l-une-de-ses-principales-plateformes-avant-le-7-decembre_6817246_3234.html",
+"summary": "L’Agence France-Presse travaille à la sécurisation de la plateforme de diffusion de dépêches et d’images AFP Forum, qui a subi une intrusion hostile dans la nuit du 26 au 27 novembre.",
+"source": "Le Monde – Pixels",
+"date": "2026-12-01T16:15:03+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-01T17:32:00+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "e7cc222a91a1def9",
+"title": "Google lets users opt out of AI training on Search activity without disabling Search history",
+"link": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+"summary": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely.",
+"source": "BleepingComputer",
+"date": "2026-12-01T16:10:33+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-01T17:32:00+00:00",
+"official": false,
+"lang": "en"
+},
+{
+"id": "61209818faef07ea",
+"title": "Japan's largest power company JERA hacked, operations unaffected",
+"link": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+"summary": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data.",
+"source": "BleepingComputer",
+"date": "2026-12-01T14:18:36+00:00",
+"topics": [
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-01T17:32:00+00:00",
+"official": false,
+"lang": "en"
+},
+{
 "id": "e2bc5ed2370d57b9",
 "title": "AI Act, NIS2, lanceurs d'alerte : les priorités juridiques à préparer pour 2027.",
 "link": "https://www.village-justice.com/articles/act-nis2-lanceurs-alerte-les-priorites-juridiques-preparer-pour-2027,60369.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
@@ -124,6 +186,24 @@
 "lang": "fr"
 },
 {
+"id": "a0a74c34ee1b28e3",
+"title": "Sécurité pratique : renforcez la protection de votre compte 1Password ou d’autres concurrents",
+"link": "https://www.zdnet.fr/pratique/securite-pratique-renforcez-la-protection-de-votre-compte-1password-ou-dautres-concurrents-508966.htm#xtor=RSS-1",
+"summary": "Vous vous inquiétez suite aux informations faisant état d'une récente fuite de données dans ce fameux gestionnaire de mots de passe?",
+"source": "ZDNet France",
+"date": "2026-12-01T07:12:33+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-01T17:32:00+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "78370653d76de3f3",
 "title": "☕️ L’Arcom met en demeure Meta, Telegram et X de bloquer des comptes russes sous sanctions UE",
 "link": "https://next.ink/brief-article/larcom-met-en-demeure-meta-telegram-et-x-de-bloquer-des-comptes-russes-sous-sanctions-ue/",
@@ -135,6 +215,21 @@
 ],
 "natures": [],
 "added": "2026-12-01T07:54:45+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "6d48b953071dc949",
+"title": "Gaia Ferrero Regis, Byzantine : Cyberattaques : à l’ère de l’IA, une seule erreur ne devrait plus pouvoir tout compromettre",
+"link": "https://www.zdnet.fr/tribune/gaia-ferrero-regis-byzantine-cyberattaques-a-lere-de-lia-une-seule-erreur-ne-devrait-plus-pouvoir-tout-compromettre-508660.htm#xtor=RSS-1",
+"summary": "Piratage record chez Binance, cyberattaque au Crédit Mutuel Arkéa, tentative déjouée à la Banque Delubac : l'IA accélère l'exploitation de failles déjà connues.",
+"source": "ZDNet France",
+"date": "2026-12-01T05:12:46+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-01T17:32:00+00:00",
 "official": false,
 "lang": "fr"
 },
@@ -1458,95 +1553,5 @@
 "added": "2026-11-25T06:45:13+00:00",
 "official": false,
 "lang": "fr"
-},
-{
-"id": "26f75b91b1605293",
-"title": "La fabrique des IA open source",
-"link": "https://linc.cnil.fr/la-fabrique-des-ia-open-source",
-"summary": "La récente levée de fonds de Mistra l AI, largement mise en avant dans les médias français, rappelle que l’open source demeure un mode de production stratégique dans l’industrie de l’intelligence artificielle.",
-"source": "LINC (CNIL)",
-"date": "2026-11-24T16:46:43+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-11-24T16:46:43+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "ec87db216ebde29d",
-"title": "[Privacy Research Day 2026] Retours sur les ateliers",
-"link": "https://linc.cnil.fr/privacy-research-day-2026-retours-sur-les-ateliers",
-"summary": "Comme lors des éditions précédentes, la journée suivant le Privacy Research Day est l’occasion de présenter les activités de la CNIL et d’échanger avec les intervenants de la conférence lors d’une série d’ateliers.",
-"source": "LINC (CNIL)",
-"date": "2026-11-24T16:46:43+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-11-24T16:46:43+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "69757cce2fc9976e",
-"title": "GTA VI démarre sur PC avant même l’annonce d’un portage officiel",
-"link": "https://next.ink/269712/gta-vi-demarre-sur-pc-avant-meme-lannonce-dun-portage-officiel/",
-"summary": "GTA VI démarre sur PC avant même l’annonce d’un portage officiel\nGTA VI sur les consoles fait saliver d’envie tous les joueurs PC.",
-"source": "Next",
-"date": "2026-11-24T16:42:58+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-24T16:46:43+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "03b5c8a2ae7b4c48",
-"title": "☕️ Avec Claude Ship, Anthropic s’attaque à la correction automatique des pull requests",
-"link": "https://next.ink/brief-article/avec-claude-ship-anthropic-sattaque-a-la-correction-automatique-des-pull-requests/",
-"summary": "Anthropic a annoncé ce 23 novembre un nouvel outil dans sa flotte de services Claude : Ship. Il est chargé de prendre en charge ce qui se passe après l’ouverture d’une demande de fusion (pull request) sur GitHub.",
-"source": "Next",
-"date": "2026-11-24T16:21:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-24T16:46:43+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "5ba708d91b205e45",
-"title": "Hackers compromise Check Point Servers in 22 organizations",
-"link": "https://www.bleepingcomputer.com/news/security/hackers-compromise-check-point-servers-in-22-organizations/",
-"summary": "Threat actors have exploited multiple vulnerabilities to compromise two dozen Check Point Security management servers in an ongoing campaign targeting 22 organizations.",
-"source": "BleepingComputer",
-"date": "2026-11-24T16:15:23+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-24T16:46:43+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "e94ac3e9d5200e65",
-"title": "New Shirudo tool uses AI to shield unpatched Linux systems from exploits",
-"link": "https://www.bleepingcomputer.com/news/security/new-shirudo-tool-uses-ai-to-shield-unpatched-linux-systems-from-exploits/",
-"summary": "OpenAI and Cisco launched an open-source Linux security tool named Shirudo that deploys temporary runtime protections to block vulnerability exploitation while administrators prepare and roll out patches, without restarting services.",
-"source": "BleepingComputer",
-"date": "2026-11-24T13:34:23+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-24T16:46:43+00:00",
-"official": false,
-"lang": "en"
 }
 ]
