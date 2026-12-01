@@ -1,5 +1,162 @@
 [
 {
+"id": "ab8ee8b18d532c4e",
+"title": "Anthropic ralentit le développement de ses IA et prépare une annonce sur la cryptographie",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-ralentit-le-developpement-de-ses-ia-et-prepare-une-annonce-sur-la-cryptographie",
+"summary": "Anthropic reporte d'au moins six semaines le préentraînement de son prochain modèle d'intelligence artificielle et instaure un délai de sécurité pour encadrer l'utilisation de ses systèmes les plus avancés dans le développement de leurs successeurs.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-01T07:30:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-01T07:54:45+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "78370653d76de3f3",
+"title": "☕️ L’Arcom met en demeure Meta, Telegram et X de bloquer des comptes russes sous sanctions UE",
+"link": "https://next.ink/brief-article/larcom-met-en-demeure-meta-telegram-et-x-de-bloquer-des-comptes-russes-sous-sanctions-ue/",
+"summary": "L’Arcom passe à l’action contre Meta, Telegram et X (anciennement Twitter) et exige le blocage de plusieurs comptes appartenant à des individus et des médias russes soumis à des sanctions européennes.",
+"source": "Next",
+"date": "2026-12-01T06:24:00+00:00",
+"topics": [
+"numerique"
+],
+"natures": [],
+"added": "2026-12-01T07:54:45+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "73d2cb06bfefde77",
+"title": "Au Canada, le gouvernement dit avoir été victime d’une cyberattaque menée avec « des outils assistés par l’IA »",
+"link": "https://www.lemonde.fr/international/article/2026/12/01/au-canada-le-gouvernement-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia_6816979_3210.html",
+"summary": "La ministre des affaires étrangères a notamment fait état d’une « faille de cybersécurité » portant atteinte au portail de contrôle des licences d’exportations d’armes.",
+"source": "Le Monde – Pixels",
+"date": "2026-12-01T04:25:26+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-01T07:54:45+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "3809269ff181c412",
+"title": "IA : Anthropic assure avoir ralenti le rythme de développement de son nouveau modèle pour davantage vérifier sa sécurité",
+"link": "https://www.lemonde.fr/pixels/article/2026/12/01/ia-anthropic-annonce-ralentir-de-six-semaines-le-rythme-de-developpement-de-son-nouveau-modele_6816814_4408996.html",
+"summary": "Ce report est prévu jusqu’à janvier 2027, fait savoir le PDG de l’entreprise, Dario Amodei, qui précise que cette décision n’est pas liée à des incidents.",
+"source": "Le Monde – Pixels",
+"date": "2026-12-01T01:41:27+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-01T07:54:45+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "673003d00ddaad4f",
+"title": "German drugstore dm discloses Bazaarvoice customer data breach",
+"link": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+"summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews.",
+"source": "BleepingComputer",
+"date": "2026-11-30T20:18:59+00:00",
+"topics": [
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-01T07:54:45+00:00",
+"official": false,
+"lang": "en"
+},
+{
+"id": "27fa8715511d346a",
+"title": "Grenoble : un accès à un pare-feu Fortinet mis en vente",
+"link": "https://www.zataz.com/grenoble-un-acces-a-un-pare-feu-fortinet-mis-en-vente/",
+"summary": "Un pirate informatique vend des accès Fortinet et revendique plusieurs intrusions, dont deux entreprises françaises.",
+"source": "ZATAZ",
+"date": "2026-11-30T19:43:35+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-01T07:54:45+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "4437ee80bc19d63b",
+"title": "Cyberattaque en Tchéquie : trois services publics suspendus",
+"link": "https://www.zataz.com/cyberattaque-en-tchequie-trois-services-publics-suspendus/",
+"summary": "Les autorités tchèques ont temporairement désactivé trois plateformes numériques gouvernementales après la détection d’une tentative de cyberattaque, le 29 novembre 2026.",
+"source": "ZATAZ",
+"date": "2026-11-30T19:07:09+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-01T07:54:45+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "960e769c2e0cd121",
+"title": "CHU de Bordeaux : le pirate diffuse les données volées",
+"link": "https://www.zataz.com/chu-de-bordeaux-le-pirate-diffuse-les-donnees-volees/",
+"summary": "ScarlettGroup annonce la divulgation des données dérobées au CHU de Bordeaux. Le pirate revendique près de quatre millions de fiches patients et conteste le bilan officiel.",
+"source": "ZATAZ",
+"date": "2026-11-30T18:39:56+00:00",
+"topics": [
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-01T07:54:45+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "3d8affc7ef65e927",
+"title": "Cyberattaque à la DSAC, fuite de données de paiement",
+"link": "https://www.zataz.com/cyberattaque-a-la-dsac-fuite-de-donnees-de-paiement/",
+"summary": "Cyberattaque du portail DSAC en novembre 2026. Des données d’usagers, de commandes et de cartes partielles ont fuité.",
+"source": "ZATAZ",
+"date": "2026-11-30T18:20:08+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-01T07:54:45+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "ea66797e724f1027",
+"title": "Alabama, le portail des retraites coupé par précaution",
+"link": "https://www.zataz.com/alabama-le-portail-des-retraites-coupe-par-precaution/",
+"summary": "Les Retirement Systems of Alabama (RSA) ont détecté une tentative de cyberattaque tôt le lundi 30 novembre 2026.",
+"source": "ZATAZ",
+"date": "2026-11-30T18:00:12+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-01T07:54:45+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "f252eb66381e0d7e",
 "title": "Identité numérique : l’atelier ZATAZ avec 3 600 élèves",
 "link": "https://www.zataz.com/identite-numerique-latelier-zataz-avec-3-600-eleves/",
@@ -27,6 +184,21 @@
 ],
 "natures": [],
 "added": "2026-11-30T17:45:06+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "43b959ff29434965",
+"title": "Ransomware : un affidé Rhysida s'est également mis à l'IA",
+"link": "https://www.lemagit.fr/actualites/366655545/Ransomware-un-affide-Rhysida-sest-egalement-mis-a-lIA",
+"summary": "Le nombre d'enseignes de rançongiciels dont des affidés utilisent l'IA pour conduire leurs attaques continue de progresser.",
+"source": "LeMagIT",
+"date": "2026-11-30T16:53:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-01T07:54:45+00:00",
 "official": false,
 "lang": "fr"
 },
@@ -124,6 +296,21 @@
 "lang": "fr"
 },
 {
+"id": "514c8d31a84d3c77",
+"title": "Quand la cyberattaque commence dans les systèmes industriels",
+"link": "https://www.lemagit.fr/actualites/366655567/Quand-la-cyberattaque-commence-dans-les-systemes-industriels",
+"summary": "Un cybercriminel associé à l’enseigne de ransomware Booba Project a commencé par s’infiltrer dans le réseau de contrôle de l’eau d’une ville, avant de remonter à ses systèmes d’information.",
+"source": "LeMagIT",
+"date": "2026-11-30T12:40:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-01T07:54:45+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "4b5d5f72d745322e",
 "title": "Comment Arquus prépare le déploiement de son ERP sur un cloud souverain",
 "link": "https://www.lemagit.fr/actualites/366655582/Comment-Arquus-prepare-le-deploiement-de-son-ERP-sur-un-cloud-souverain",
@@ -151,6 +338,21 @@
 "natures": [],
 "added": "2026-11-30T16:41:04+00:00",
 "official": true,
+"lang": "fr"
+},
+{
+"id": "dfd52c1847329212",
+"title": "Anthropic, pourquoi sa faille post-quantique ne casse pas le chiffrement RSA",
+"link": "https://www.zdnet.fr/actualites/anthropic-pourquoi-sa-faille-post-quantique-ne-casse-pas-le-chiffrement-rsa-508941.htm#xtor=RSS-1",
+"summary": "Anthropic s'apprête à publier une annonce sur la sécurité du chiffrement post-quantique. Loin des rumeurs d'un cassage de l'algorithme RSA-2048, cette découverte cible les standards censés protéger les entreprises contre les futurs ordinateurs quantiques.",
+"source": "ZDNet France",
+"date": "2026-11-30T08:11:19+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-01T07:54:45+00:00",
+"official": false,
 "lang": "fr"
 },
 {
@@ -1344,85 +1546,5 @@
 "added": "2026-11-24T11:45:02+00:00",
 "official": true,
 "lang": "fr"
-},
-{
-"id": "e28629147e40640b",
-"title": "GLM-5.4 avec Loop Transformer : Z.ai propose un modèle pour le code plus généraliste",
-"link": "https://next.ink/269432/glm-5-4-avec-loop-transformer-z-ai-propose-un-modele-pour-le-code-plus-generaliste/",
-"summary": "Après avoir titillé les plates-bandes de Mythos du côté de la cybersécurité avec son modèle GLM-5.2, l’entreprise chinoise Z.ai propose un nouveau modèle, GLM-5.4, annoncé comme étant plus généraliste concernant le code.",
-"source": "Next",
-"date": "2026-11-24T07:45:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-24T08:08:55+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "e7cbef2269dca3a4",
-"title": "Malgré le DMA, WebKit reste le seul moteur des rivaux de Safari en Europe",
-"link": "https://next.ink/269516/malgre-le-dma-webkit-reste-le-seul-moteur-des-rivaux-de-safari-en-europe/",
-"summary": "S’il est possible de changer de navigateur web par défaut sur un iPhone ou un iPad, les rivaux de Safari doivent toujours composer avec WebKit d’Apple alors que le règlement sur les marchés numériques rend possible l’utilisation d’un autre moteur web.",
-"source": "Next",
-"date": "2026-11-24T06:44:45+00:00",
-"topics": [
-"numerique"
-],
-"natures": [],
-"added": "2026-11-24T08:08:55+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "562fd960e27691a4",
-"title": "Le CHU de Nice obtient les certifications ISO 27001 et HDS pour la protection des données de santé",
-"link": "https://dsih.fr/articles/6479/le-chu-de-nice-obtient-les-certifications-iso-27001-et-hds-pour-la-protection-des-donnees-de-sante",
-"summary": "Le Centre hospitalier universitaire (CHU) de Nice franchit une nouvelle étape dans sa stratégie de sécurisation des données de santé en obtenant les certifications ISO 27001 et Hébergeur de Données de Santé (HDS).",
-"source": "DSIH",
-"date": "2026-11-24T00:00:00+00:00",
-"topics": [
-"rgpd",
-"sante"
-],
-"natures": [],
-"added": "2026-11-24T08:08:55+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "f1397973b7c60ba0",
-"title": "South Korea’s power giant KEPCO confirms data breach impacting 1.5 million",
-"link": "https://www.bleepingcomputer.com/news/security/south-koreas-power-giant-kepco-confirms-data-breach-impacting-15-million/",
-"summary": "A threat actor breached the internal network of Korea Electric Power Corporation (KEPCO) and accessed two systems containing customer, employee, and contractor data.",
-"source": "BleepingComputer",
-"date": "2026-11-23T20:54:51+00:00",
-"topics": [
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-11-24T06:41:36+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "f714b48247a9be7f",
-"title": "Spanish LaLiga confirms hackers stole soccer fans’ personal data",
-"link": "https://www.bleepingcomputer.com/news/security/spanish-laliga-confirms-hackers-stole-soccer-fans-personal-data/",
-"summary": "LaLiga, Spain's top men's football league, disclosed a data breach that exposed personal information belonging to users of its services and those of some affiliated clubs.",
-"source": "BleepingComputer",
-"date": "2026-11-23T18:38:40+00:00",
-"topics": [
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-11-24T06:41:36+00:00",
-"official": false,
-"lang": "en"
 }
 ]
