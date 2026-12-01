@@ -1,5 +1,35 @@
 [
 {
+"id": "d1816d2f56962ad9",
+"title": "Conférence-séminaire de danah boyd à la CNIL - mercredi 13 janvier 2027",
+"link": "https://linc.cnil.fr/conference-seminaire-de-danah-boyd-la-cnil-mercredi-13-janvier-2027",
+"summary": "De la Fabrique à la protection des données lors d'un recensement, la chercheuse danah boyh sera à la CNIL le mercredi 13 janvier pour présenter et discuter son dernier ouvrage : La Fabrique des données.",
+"source": "LINC (CNIL)",
+"date": "2026-12-01T18:40:20+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-01T18:40:20+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "26f75b91b1605293",
+"title": "La fabrique des IA open source",
+"link": "https://linc.cnil.fr/la-fabrique-des-ia-open-source",
+"summary": "La récente levée de fonds de Mistral AI, largement mise en avant dans les médias français, rappelle que l’open source demeure un mode de production stratégique dans l’industrie de l’intelligence artificielle.",
+"source": "LINC (CNIL)",
+"date": "2026-12-01T18:40:20+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-01T18:40:20+00:00",
+"official": true,
+"lang": "fr"
+},
+{
 "id": "2e63a5c83f0febf8",
 "title": "Robert Reich : « Trump a fait passer la Bourse et sa propre fortune avant la sécurité nationale »",
 "link": "https://www.lemonde.fr/idees/article/2026/12/01/robert-reich-trump-a-fait-passer-la-bourse-et-sa-propre-fortune-avant-la-securite-nationale_6817257_3232.html",

@@ -15,7 +15,7 @@
 "name": "LINC (CNIL)",
 "ok": true,
 "items": 10,
-"new": 0
+"new": 2
 },
 {
 "name": "Commission européenne – Numérique",
@@ -117,7 +117,7 @@
 "name": "Le Monde – Pixels",
 "ok": true,
 "items": 20,
-"new": 2
+"new": 0
 },
 {
 "name": "Next",
@@ -141,7 +141,7 @@
 "name": "ZDNet France",
 "ok": true,
 "items": 50,
-"new": 2
+"new": 0
 },
 {
 "name": "Le Monde Informatique – Sécurité",
@@ -159,23 +159,18 @@
 "name": "BleepingComputer",
 "ok": true,
 "items": 15,
-"new": 2
-},
-{
-"name": "Google Actualités",
-"ok": false,
-"error": "HTTP Error 429: Too Many Requests"
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 72,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 46,
+"items": 24,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 72,
 "new": 0
 },
 {
@@ -187,24 +182,31 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 60,
+"items": 22,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 17,
+"items": 8,
 "new": 0
 },
 {
 "name": "Google Actualités",
-"ok": false,
-"error": "HTTP Error 429: Too Many Requests"
+"ok": true,
+"items": 19,
+"new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 12,
+"items": 3,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 10,
 "new": 0
 },
 {
