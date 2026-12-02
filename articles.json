@@ -1,5 +1,35 @@
 [
 {
+"id": "b7a1dbc4e4c3d894",
+"title": "Les contenus générés par IA et destinés aux clients de l’UE doivent désormais être marqués d’un filigrane",
+"link": "https://www.lemonde.fr/pixels/article/2026/12/02/les-contenus-generes-par-ia-doivent-desormais-etre-marques-d-un-filigrane-dans-l-union-europeenne_6817488_4408996.html",
+"summary": "A partir de mercredi, l’AI Act oblige les éditeurs d’intelligence artificielle à inclure sur les photos, les vidéos et les textes générés un marquage invisible à l’œil nu, aussi difficile à effacer que possible.",
+"source": "Le Monde – Pixels",
+"date": "2026-12-02T05:00:00+00:00",
+"topics": [
+"numerique"
+],
+"natures": [],
+"added": "2026-12-02T07:52:19+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "31e2b69399d4feff",
+"title": "Emmanuel Macron appelle à réduire la forte dépendance de l’Europe envers Nvidia",
+"link": "https://www.lemonde.fr/politique/article/2026/12/01/emmanuel-macron-appelle-a-reduire-la-forte-dependance-de-l-europe-envers-nvidia_6817281_823448.html",
+"summary": "Alors que le géant américain fait face à un scandale impliquant son patron, le président français a assuré qu’il n’y avait « aucun risque de sécurité [avec Nvidia] en ce qui concernait la France ».",
+"source": "Le Monde – Pixels",
+"date": "2026-12-01T19:21:52+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-02T07:52:19+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "d1816d2f56962ad9",
 "title": "Conférence-séminaire de danah boyd à la CNIL - mercredi 13 janvier 2027",
 "link": "https://linc.cnil.fr/conference-seminaire-de-danah-boyd-la-cnil-mercredi-13-janvier-2027",
@@ -1476,112 +1506,5 @@
 "added": "2026-11-25T11:48:12+00:00",
 "official": false,
 "lang": "en"
-},
-{
-"id": "8c1d1a9d9f745822",
-"title": "Commission proposes Quantum Act and new Sovereign Tech Equity Fund to strengthen Europe's industrial capacity and security",
-"link": "https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial",
-"summary": "The European Commission today proposed the Quantum Act, a new framework to help turn Europe's quantum research into products and services, strengthen supply chains and prepare Europe's digital systems for post-quantum cryptography.",
-"source": "Commission européenne – Numérique",
-"date": "2026-11-25T07:52:00+00:00",
-"topics": [
-"numerique"
-],
-"natures": [],
-"added": "2026-11-26T11:47:09+00:00",
-"official": true,
-"lang": "en"
-},
-{
-"id": "3bc6f96dec950b6c",
-"title": "Hackers reportedly breached CIA intelligence analysis system",
-"link": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breached-cia-intelligence-analysis-system/",
-"summary": "​Unknown attackers have reportedly breached an open-source intelligence (OSINT) analysis system at the US Central Intelligence Agency (CIA), according to a source familiar with the matter.",
-"source": "BleepingComputer",
-"date": "2026-11-25T07:45:03+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-25T08:14:32+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "0c55f9c844ada926",
-"title": "Cyberattaques dopées à l’IA : IBM appelle les entreprises à anticiper les défaillances",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-dopees-a-l-ia-ibm-appelle-les-entreprises-a-anticiper-les-defaillances",
-"summary": "Face à l’accélération des cyberattaques liée à l’intelligence artificielle, les entreprises doivent revoir leurs stratégies de cybersécurité.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-11-25T07:30:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-25T08:14:32+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "a6adbf24fd083c5b",
-"title": "Cyberattaque contre Ipsos : le groupe Qilin revendique un vol de données sensibles",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-contre-ipsos-le-groupe-qilin-revendique-un-vol-de-donnees-sensibles",
-"summary": "Le groupe de cybercriminels Qilin revendique une attaque contre Ipsos et affirme détenir des documents commerciaux appartenant au spécialiste français des études de marché.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-11-25T07:00:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-11-25T08:14:32+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "1933e8aeee0dc7f6",
-"title": "Collectivités territoriales : la cybersécurité passe par la mutualisation des moyens",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/collectivites-territoriales-la-cybersecurite-passe-par-la-mutualisation-des-moyens",
-"summary": "Les petites communes peinent encore à disposer des compétences et des ressources nécessaires pour protéger leurs systèmes d'information.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-11-25T07:00:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-25T08:14:32+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "8f45124badd8a0b9",
-"title": "Alexandra Bejan, Synology France : Cyberattaque contre un hôpital : la continuité des soins se prépare aussi dans les systèmes informatiques",
-"link": "https://www.zdnet.fr/tribune/alexandra-bejan-synology-france-cyberattaque-contre-un-hopital-la-continuite-des-soins-se-prepare-aussi-dans-les-systemes-informatiques-508507.htm#xtor=RSS-1",
-"summary": "Après la cyberattaque ayant forcé le CHU de Guadeloupe à déclencher son plan blanc, Alexandra Bejan, Marketing Director chez Synology France, détaille les leviers de résilience : maîtrise des prestataires, sauvegardes immuables et tests réguliers de reprise d'activité.",
-"source": "ZDNet France",
-"date": "2026-11-25T05:11:11+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-25T16:46:40+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "e79fa65cb8e70ff0",
-"title": "« GTA VI » piraté : comment des hackeurs assistés par IA font la course pour adapter le jeu vidéo sur PC",
-"link": "https://www.lemonde.fr/pixels/article/2026/11/24/gta-vi-pirate-comment-des-hackeurs-assistes-par-ia-font-la-course-pour-adapter-le-jeu-video-sur-pc_6814851_4408996.html",
-"summary": "Des communautés de bidouilleurs travaillent à rendre le jeu de Rockstar Games, disponible uniquement sur console, jouable sur PC.",
-"source": "Le Monde – Pixels",
-"date": "2026-11-24T20:48:06+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-25T06:45:13+00:00",
-"official": false,
-"lang": "fr"
 }
 ]
