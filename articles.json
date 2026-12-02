@@ -1,5 +1,21 @@
 [
 {
+"id": "5876b16a3c95e13c",
+"title": "Google upgrades Android security and scam protection features",
+"link": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+"summary": "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks.",
+"source": "BleepingComputer",
+"date": "2026-12-02T08:54:02+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [],
+"added": "2026-12-02T09:15:32+00:00",
+"official": false,
+"lang": "en"
+},
+{
 "id": "b7a1dbc4e4c3d894",
 "title": "Les contenus générés par IA et destinés aux clients de l’UE doivent désormais être marqués d’un filigrane",
 "link": "https://www.lemonde.fr/pixels/article/2026/12/02/les-contenus-generes-par-ia-doivent-desormais-etre-marques-d-un-filigrane-dans-l-union-europeenne_6817488_4408996.html",
@@ -58,6 +74,21 @@
 "added": "2026-12-01T18:40:20+00:00",
 "official": true,
 "lang": "fr"
+},
+{
+"id": "5e84e990510ace5b",
+"title": "Canada says AI-driven attack breached its export permit system",
+"link": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+"summary": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools.",
+"source": "BleepingComputer",
+"date": "2026-12-01T18:07:57+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-02T09:15:32+00:00",
+"official": false,
+"lang": "en"
 },
 {
 "id": "2e63a5c83f0febf8",
@@ -1478,6 +1509,22 @@
 "lang": "fr"
 },
 {
+"id": "02b24474c64ef82c",
+"title": "Cybersécurité des collectivités : la CNIL prononce dix amendes",
+"link": "https://www.silicon.fr/cybersecurite-1371/cybersecurite-des-collectivites-la-cnil-prononce-dix-amendes-230645",
+"summary": "La CNIL a infligé dix amendes à des collectivités territoriales et à un établissement public pour défaut de sécurité.",
+"source": "Silicon.fr",
+"date": "2026-11-25T10:11:42+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [],
+"added": "2026-12-02T09:15:32+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "e10bb559995df80b",
 "title": "Médecins spécial violences",
 "link": "https://www.conseil-national.medecin.fr/publications/bulletins-lordre-medecins/medecins-special-violences",
@@ -1491,20 +1538,5 @@
 "added": "2026-11-25T11:48:12+00:00",
 "official": true,
 "lang": "fr"
-},
-{
-"id": "00f16364aca5121d",
-"title": "Microsoft confirms authentication issues after November updates",
-"link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-authentication-issues-after-november-updates/",
-"summary": "Microsoft has confirmed that customers may experience authentication issues after installing November security updates that address a high-severity remote code execution vulnerability.",
-"source": "BleepingComputer",
-"date": "2026-11-25T09:02:57+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-25T11:48:12+00:00",
-"official": false,
-"lang": "en"
 }
 ]
