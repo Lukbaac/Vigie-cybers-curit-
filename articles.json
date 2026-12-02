@@ -1,5 +1,50 @@
 [
 {
+"id": "5995c0e7c3b24c61",
+"title": "Capacités offensives de l’IA : une « augmentation significative » en cours, avertit l’homologue britannique de l’Anssi",
+"link": "https://www.zdnet.fr/actualites/capacites-offensives-de-lia-une-augmentation-significative-en-cours-avertit-lhomologue-britannique-de-lanssi-509100.htm#xtor=RSS-1",
+"summary": "Le National Cyber Security Centre alerte sur un « changement majeur ». Pour les défenseurs, la réponse passe notamment par la chasse aux services exposés inutilement sur Internet.",
+"source": "ZDNet France",
+"date": "2026-12-02T12:12:35+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-02T12:52:24+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "27693c4c141fcec1",
+"title": "En Chine, la surveillance algorithmique généralisée fait salon, entre caméras détectant les émotions, robots patrouilleurs autonomes et détecteurs de drones",
+"link": "https://www.lemonde.fr/economie/article/2026/12/02/en-chine-la-surveillance-algorithmique-generalisee-fait-salon-entre-cameras-detectant-les-emotions-robots-patrouilleurs-autonomes-et-detecteurs-de-drones_6817532_3234.html",
+"summary": "La vidéosurveillance appuyée par l’intelligence artificielle était au cœur des technologies présentées par plus d’un millier d’exposants de toutes tailles, lors du dernier salon de la sécurité publique à Pékin.",
+"source": "Le Monde – Pixels",
+"date": "2026-12-02T11:00:07+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-02T12:52:24+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "053524ef6bc60cc0",
+"title": "EU ban on AI ‘nudification' apps starts to apply",
+"link": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+"summary": "Starting today, the EU's Artificial Intelligence (AI) Act applies to AI systems that generate non-consensual sexually explicit and intimate content, including ‘nudification' apps, and child sexual abuse material.",
+"source": "Commission européenne – Numérique",
+"date": "2026-12-02T08:58:00+00:00",
+"topics": [
+"numerique"
+],
+"natures": [],
+"added": "2026-12-02T12:52:24+00:00",
+"official": true,
+"lang": "en"
+},
+{
 "id": "5876b16a3c95e13c",
 "title": "Google upgrades Android security and scam protection features",
 "link": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
@@ -29,6 +74,23 @@
 "added": "2026-12-02T07:52:19+00:00",
 "official": false,
 "lang": "fr"
+},
+{
+"id": "d8f58644d8321804",
+"title": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material",
+"link": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+"summary": "The Commission is collecting feedback on a draft addendum to the guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material.",
+"source": "Commission européenne – Numérique",
+"date": "2026-12-02T01:00:00+00:00",
+"topics": [
+"numerique"
+],
+"natures": [
+"Doctrine"
+],
+"added": "2026-12-02T12:52:24+00:00",
+"official": true,
+"lang": "en"
 },
 {
 "id": "31e2b69399d4feff",
@@ -1461,82 +1523,6 @@
 "natures": [],
 "added": "2026-11-25T16:46:40+00:00",
 "official": false,
-"lang": "fr"
-},
-{
-"id": "458cfaad4bd2731b",
-"title": "Hellenic DPA fines Teleperformance Greece EUR 100 000 for GDPR breaches",
-"link": "https://www.edpb.europa.eu/news/hellenic-dpa-fines-teleperformance-greece-eur-100-000-for-gdpr-breaches_en",
-"summary": "Background information Date of final decision: 05/10/2026 National case Controller: TELEPERFORMANCE GREECE Legal References: Articles 5 (Principles relating to processing of personal data), 12 (Transparent information, communication and modalities for the exercise of the rights of the data subject), 13 (Information to…",
-"source": "CEPD (EDPB)",
-"date": "2026-11-25T12:00:00+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-11-26T11:47:09+00:00",
-"official": true,
-"lang": "en"
-},
-{
-"id": "dab3278ad1a49e11",
-"title": "Souveraineté numérique cyber : peut-être une priorité, mais pas encore une réalité",
-"link": "https://www.zdnet.fr/actualites/souverainete-numerique-du-cyber-une-priorite-mais-pas-encore-une-realite-508566.htm#xtor=RSS-1",
-"summary": "Le CESIN et le Campus Cyber se sont penchés sur la question des dépendances des entreprises sur le volet cyber.",
-"source": "ZDNet France",
-"date": "2026-11-25T11:11:29+00:00",
-"topics": [
-"numerique"
-],
-"natures": [],
-"added": "2026-11-25T11:48:12+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "9784ee00f192e49a",
-"title": "GrapheneOS accuse directement Google de vouloir sa disparition",
-"link": "https://next.ink/269832/grapheneos-accuse-directement-google-de-vouloir-sa-disparition/",
-"summary": "GrapheneOS, un Android alternatif (basé sur AOSP) très axé sur la sécurité, a accusé Google le 19 novembre de vouloir le faire disparaitre par différents moyens détournés.",
-"source": "Next",
-"date": "2026-11-25T11:02:55+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-25T11:48:12+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "02b24474c64ef82c",
-"title": "Cybersécurité des collectivités : la CNIL prononce dix amendes",
-"link": "https://www.silicon.fr/cybersecurite-1371/cybersecurite-des-collectivites-la-cnil-prononce-dix-amendes-230645",
-"summary": "La CNIL a infligé dix amendes à des collectivités territoriales et à un établissement public pour défaut de sécurité.",
-"source": "Silicon.fr",
-"date": "2026-11-25T10:11:42+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [],
-"added": "2026-12-02T09:15:32+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "e10bb559995df80b",
-"title": "Médecins spécial violences",
-"link": "https://www.conseil-national.medecin.fr/publications/bulletins-lordre-medecins/medecins-special-violences",
-"summary": "Numéro spécial du bulletin de l'Ordre \"Le médecin face aux violences : repérer, agir, prévenir\"",
-"source": "Conseil national de l'Ordre des médecins",
-"date": "2026-11-25T10:08:05+00:00",
-"topics": [
-"sante"
-],
-"natures": [],
-"added": "2026-11-25T11:48:12+00:00",
-"official": true,
 "lang": "fr"
 }
 ]
