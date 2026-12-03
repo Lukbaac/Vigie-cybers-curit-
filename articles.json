@@ -1,5 +1,343 @@
 [
 {
+"id": "1325a015ae06b6dd",
+"title": "La NSA et huit géants de la tech pressent les entreprises de passer à la cryptographie post-quantique",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-presse-les-organisations-d-accelerer-leur-migration",
+"summary": "Après la divulgation de découvertes affectant la sécurité de certains systèmes cryptographiques, la NSA appelle à accélérer la transition vers la cryptographie post-quantique.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-03T16:52:52+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-03T17:30:59+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "aee3105fdb0ad521",
+"title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+"link": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+"summary": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations.",
+"source": "BleepingComputer",
+"date": "2026-12-03T14:14:17+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-03T17:30:59+00:00",
+"official": false,
+"lang": "en"
+},
+{
+"id": "565bcf8233c91cab",
+"title": "Rumeur « d’ingérences étrangères » favorables à David Lisnard : le poison du soupçon",
+"link": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/03/rumeur-d-ingerences-etrangeres-favorables-a-david-lisnard-le-poison-du-soupcon_6817886_6205049.html",
+"summary": "Le candidat de Nouvelle Energie à l’élection présidentielle a saisi l’Arcom, après des propos d’un journaliste de France Inter relayant des accusations d’ingérences étrangères bénéficiant à sa campagne.",
+"source": "Le Monde – Pixels",
+"date": "2026-12-03T14:00:09+00:00",
+"topics": [
+"numerique"
+],
+"natures": [],
+"added": "2026-12-03T17:30:59+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "166460a6219c8596",
+"title": "Cyberattaques : le Royaume-Uni interdit aux écoles et aux hôpitaux de payer des rançons",
+"link": "https://www.lemonde.fr/international/article/2026/12/03/cyberattaques-le-royaume-uni-interdit-aux-ecoles-et-aux-hopitaux-de-payer-des-rancons_6817883_3210.html",
+"summary": "L’annonce du gouvernement britannique s’inscrit dans un plan plus large de lutte contre la cybercriminalité, qui sera dévoilé plus tard en décembre.",
+"source": "Le Monde – Pixels",
+"date": "2026-12-03T13:30:52+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-03T17:30:59+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "fdb259b3318b0be9",
+"title": "NVIDIA : INC Ransom revendique le vol de 650 Go de données",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-inc-ransom-revendique-le-vol-de-650-go-de-donnees",
+"summary": "Le groupe cybercriminel INC Ransom affirme avoir dérobé près de 650 Go de données appartenant à NVIDIA. Les informations revendiquées concerneraient notamment des documents de conception de puces, des logiciels propriétaires et des projets liés à la plateforme Vera Rubin.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-03T13:17:04+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-03T17:30:59+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "1886f2603693438f",
+"title": "[Rediffusion] Evènement air 2026 : L'éthique du numérique à l'épreuve des urnes",
+"link": "https://www.cnil.fr/fr/air2026",
+"summary": "Protection des droits des électeurs, ingérences étrangères… Le lundi 16 novembre 2026, la CNIL a organisé un événement dédié aux enjeux éthiques associés aux communications politiques et aux ingérences.",
+"source": "CNIL",
+"date": "2026-12-03T12:00:00+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-03T17:30:59+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "0042b773395af905",
+"title": "UK announces ransomware payment ban for public sector orgs",
+"link": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+"summary": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks.",
+"source": "BleepingComputer",
+"date": "2026-12-03T11:33:14+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-03T17:30:59+00:00",
+"official": false,
+"lang": "en"
+},
+{
+"id": "b05f0d99667a7700",
+"title": "IA et cybersécurité : dans les outils comme dans le travail, quelles perspectives d'avenir ?",
+"link": "https://www.zdnet.fr/publicite/ia-et-cybersecurite-dans-les-outils-comme-dans-le-travail-quelles-perspectives-davenir-509197.htm#xtor=RSS-1",
+"summary": "L’IA accélère les attaques et s’installe dans les outils censés protéger l’entreprise. Cofondateur et président de l’éditeur rennais GLIMPS, Cyrille Vignon défend la maîtrise de ses modèles et s’alarme d’une rupture dont la classe politique ne mesure pas toujours les effets.",
+"source": "ZDNet France",
+"date": "2026-12-03T11:12:46+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-03T17:30:59+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "c26d6df22f99df9e",
+"title": "Cybersécurité : face aux attaques dopées à l’IA, AWS veut automatiser la riposte",
+"link": "https://www.zdnet.fr/actualites/cybersecurite-face-aux-attaques-dopees-a-lia-aws-veut-automatiser-la-riposte-509186.htm#xtor=RSS-1",
+"summary": "AWS alerte sur l’accélération des cyberattaques sous l’effet de l’intelligence artificielle. Le géant du cloud préconise d’automatiser la gestion des vulnérabilités, tout en renforçant le contrôle des agents IA en entreprise.",
+"source": "ZDNet France",
+"date": "2026-12-03T11:12:19+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-03T17:30:59+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "77a447b57de95a5c",
+"title": "Présidentielle 2027 : « Ce serait un recul démocratique que certains vidéastes, par crainte des sanctions de l’autorité de régulation des médias, renoncent à parler de politique »",
+"link": "https://www.lemonde.fr/idees/article/2026/12/03/presidentielle-2027-ce-serait-un-recul-democratique-que-certains-videastes-par-crainte-des-sanctions-de-l-autorite-de-regulation-des-medias-renoncent-a-parler-de-politique_6817855_3232.html",
+"summary": "La décision de l’Arcom d’imposer le pluralisme politique aux créateurs de contenus numériques en amont du scrutin risque d’être contre-productive, car leur audience dépend avant tout d’algorithmes qu’il faudrait réguler, expliquent trois experts du débat public dans une tribune au « Monde ».",
+"source": "Le Monde – Pixels",
+"date": "2026-12-03T10:00:07+00:00",
+"topics": [
+"numerique"
+],
+"natures": [],
+"added": "2026-12-03T17:30:59+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "63a318386287b971",
+"title": "Cyberattaque à la BRED : une fuite de données confirmée",
+"link": "https://www.zataz.com/cyberattaque-a-la-bred-une-fuite-de-donnees-confirmee/",
+"summary": "La BRED Banque Populaire a suspendu sa banque en ligne et certaines opérations après une fuite de données. Ses premières vérifications n’ont révélé aucune transaction frauduleuse liée à l’attaque.",
+"source": "ZATAZ",
+"date": "2026-12-03T05:32:25+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-03T17:30:59+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "dae9fc829bdfd67f",
+"title": "La meilleure fonctionnalité de sécurité de votre Android vient de bénéficier d'une mise à jour majeure, voici comment en profiter",
+"link": "https://www.zdnet.fr/actualites/la-meilleure-fonctionnalite-de-securite-de-votre-android-vient-de-beneficier-dune-mise-a-jour-majeure-voici-comment-en-profiter-509171.htm#xtor=RSS-1",
+"summary": "Avec la mise à jour Android 17 de décembre, Google a amélioré sa fonctionnalité « Protection avancée » afin de mieux protéger votre appareil contre les escrocs et autres menaces.",
+"source": "ZDNet France",
+"date": "2026-12-03T02:12:49+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-03T17:30:59+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "6ac03b793036b6e7",
+"title": "New TZRat Android malware silently livestreams victims’ screens",
+"link": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
+"summary": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar.",
+"source": "BleepingComputer",
+"date": "2026-12-02T20:57:23+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-03T17:30:59+00:00",
+"official": false,
+"lang": "en"
+},
+{
+"id": "19ff5de6735fcb7f",
+"title": "1,1 million de passages aux urgences évités en 2025 ? Le plaidoyer pro domo de Qare pour la téléconsultation",
+"link": "http://www.lequotidiendumedecin.fr/liberal-soins-de-ville/11-million-de-passages-aux-urgences-evites-en-2025-le-plaidoyer-pro-domo-de-qare-pour-la",
+"summary": "L'entreprise française de santé numérique spécialisée dans la téléconsultation médicale présentait ce mercredi les résultats de l'enquête commanditée par ses soins au bureau de conseils et étude en santé Cemka.",
+"source": "Le Quotidien du médecin",
+"date": "2026-12-02T18:02:22+00:00",
+"topics": [
+"sante"
+],
+"natures": [],
+"added": "2026-12-03T17:30:59+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "d062e01a5701096c",
+"title": "Paramount : des pirates pakistanais revendiquent un vol de données",
+"link": "https://www.zataz.com/paramount-des-pirates-pakistanais-revendiquent-un-vol-de-donnees/",
+"summary": "Des pirates pakistanais revendiquent le vol de 20 Go de données de Paramount et ciblent des entreprises françaises.",
+"source": "ZATAZ",
+"date": "2026-12-02T17:58:25+00:00",
+"topics": [
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-03T17:30:59+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "fa8ca7ef1aa8d707",
+"title": "Supermarchés : les pirates s’entraînent sur les frigos ?",
+"link": "https://www.zataz.com/supermarches-les-pirates-sentrainent-sur-les-frigos/",
+"summary": "Des pirates communiquent sur des équipements connectés des supermarchés. Faut-il craindre de nouveaux sabotages ?",
+"source": "ZATAZ",
+"date": "2026-12-02T17:48:38+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-03T17:30:59+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "ff3d3451d1a1c1b4",
+"title": "NoName : débranchés de Telegram, les pirates rebondissent",
+"link": "https://www.zataz.com/noname-debranches-de-telegram-les-pirates-rebondissent/",
+"summary": "NoName perd ses canaux Telegram, réactive ses communications et accélère sa migration vers des réseaux décentralisés.",
+"source": "ZATAZ",
+"date": "2026-12-02T17:21:55+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-03T17:30:59+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "a911a84d232e961e",
+"title": "Loyer de décembre, le piège du faux RIB",
+"link": "https://www.zataz.com/loyer-de-decembre-le-piege-du-faux-rib/",
+"summary": "La tentative d’arnaque repose sur une consigne familière pour un locataire, verser son loyer à la bonne échéance.",
+"source": "ZATAZ",
+"date": "2026-12-02T17:00:31+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-03T17:30:59+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "eec77e5451bcd184",
+"title": "pCloud confirms hackers accessed encrypted password vaults",
+"link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
+"summary": "pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack.",
+"source": "BleepingComputer",
+"date": "2026-12-02T16:06:23+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-03T17:30:59+00:00",
+"official": false,
+"lang": "en"
+},
+{
+"id": "176ef1493e791f9e",
+"title": "BRED Banque populaire suspend l’accès à son site Internet et à son appli après une attaque informatique et « une fuite de données »",
+"link": "https://www.lemonde.fr/pixels/article/2026/12/02/la-bred-suspend-l-acces-a-son-site-internet-et-a-son-appli-apres-avoir-ete-visee-par-une-attaque-informatique_6817572_4408996.html",
+"summary": "La BRED assure qu’« aucun impact financier ni aucune opération frauduleuse en lien avec cet incident n’a été identifié à ce stade » et qu’il n’y a « aucune comparaison » à faire avec la cyberattaque qui a touché la banque Arkéa.",
+"source": "Le Monde – Pixels",
+"date": "2026-12-02T15:53:50+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-03T17:30:59+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "40686c8f4e181a15",
+"title": "WhatsApp blocks logins on iPhones running older iOS versions",
+"link": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
+"summary": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices.",
+"source": "BleepingComputer",
+"date": "2026-12-02T13:05:42+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-03T17:30:59+00:00",
+"official": false,
+"lang": "en"
+},
+{
+"id": "c272feeffa908e68",
+"title": "Ransomware : n0n, cette nouvelle enseigne prolifique à qui très peu disent oui",
+"link": "https://www.lemagit.fr/actualites/366655639/Ransomware-n0n-cette-nouvelle-enseigne-prolifique-a-tres-peu-disent-oui",
+"summary": "L’enseigne de rançongiciel « n0n » est suivie depuis le mois de septembre. Depuis son apparition, elle a déjà revendiqué quelque 340 victimes, avec une pointe à rien de moins que 180 en novembre.",
+"source": "LeMagIT",
+"date": "2026-12-02T12:58:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-03T17:30:59+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "5995c0e7c3b24c61",
 "title": "Capacités offensives de l’IA : une « augmentation significative » en cours, avertit l’homologue britannique de l’Anssi",
 "link": "https://www.zdnet.fr/actualites/capacites-offensives-de-lia-une-augmentation-significative-en-cours-avertit-lhomologue-britannique-de-lanssi-509100.htm#xtor=RSS-1",
@@ -11,6 +349,37 @@
 ],
 "natures": [],
 "added": "2026-12-02T12:52:24+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "62950c1890f08e11",
+"title": "Sécurité pratique : peut-on mettre des AirTags dans ses bagages en toute sécurité ?",
+"link": "https://www.zdnet.fr/pratique/securite-pratique-peut-on-mettre-des-airtags-dans-ses-bagages-en-toute-securite-509062.htm#xtor=RSS-1",
+"summary": "Le traqueur d’Apple peut vous apporter une tranquillité d'esprit pendant la période de forte affluence touristique, et surtout si vous prenez l’avion, mais lui et d’autres produits de même type peuvent également affecter votre vie privée.",
+"source": "ZDNet France",
+"date": "2026-12-02T11:12:25+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [],
+"added": "2026-12-03T17:30:59+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "f6c9714b6ab07bab",
+"title": "Cloud de confiance : ServiceNow rejoint SAP et OpenText sur S3NS",
+"link": "https://www.lemagit.fr/actualites/366655617/Cloud-de-confiance-ServiceNow-rejoint-SAP-et-OpenText-sur-S3NS",
+"summary": "Thales gérera l’offre sur son infrastructure SecNumCloud. Pour ServiceNow, il s’agit d’une continuité logique de son approche mixte – cloud et on prem – et de ses partenariats souverains en Allemagne.",
+"source": "LeMagIT",
+"date": "2026-12-02T11:12:00+00:00",
+"topics": [
+"numerique"
+],
+"natures": [],
+"added": "2026-12-03T17:30:59+00:00",
 "official": false,
 "lang": "fr"
 },
@@ -91,6 +460,23 @@
 "added": "2026-12-02T12:52:24+00:00",
 "official": true,
 "lang": "en"
+},
+{
+"id": "bfd50a168a4031ed",
+"title": "Multiples vulnérabilités dans Mitel MiCollab et MiVoice Business Solution Virtual Instance (02 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
+"summary": "**[Mise à jour du 03 décembre 2026]** Le 02 décembre 2026, Mitel a publié un avis de sécurité concernant un risque critique.",
+"source": "CERT-FR – Alertes",
+"date": "2026-12-02T00:00:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [
+"Alerte"
+],
+"added": "2026-12-03T17:30:59+00:00",
+"official": true,
+"lang": "fr"
 },
 {
 "id": "31e2b69399d4feff",
@@ -1269,259 +1655,6 @@
 ],
 "natures": [],
 "added": "2026-11-27T06:45:26+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "368bf905ac5f8064",
-"title": "Les lunettes Meta dans le viseur de la justice néerlandaise",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-lunettes-meta-dans-le-viseur-de-la-justice-neerlandaise",
-"summary": "Deux associations néerlandaises demandent à la justice de suspendre la commercialisation des lunettes connectées de Meta et Ray-Ban.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-11-26T16:18:59+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-26T16:45:21+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "17ea7e9dd6a3abc4",
-"title": "Remus malware steals Gmail messages via fake Google Sheets extension",
-"link": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/",
-"summary": "The Remus infostealer is stealing Gmail messages through a stealthy malicious Chrome extension, a capability the malware operators marketed as a zero-day exploit in Google's email service.",
-"source": "BleepingComputer",
-"date": "2026-11-26T15:23:28+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-26T16:45:21+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "cee8b0cc5c9c5688",
-"title": "RGPD : le registre allégé pour les entreprises de moins de 1 000 salariés",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/rgpd-le-registre-allege-pour-les-entreprises-de-moins-de-1-000-salaries",
-"summary": "Les eurodéputés ont adopté une mesure de simplification qui dispense certaines entreprises de tenir un registre exhaustif de leurs traitements de données personnelles.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-11-26T14:39:32+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [],
-"added": "2026-11-26T16:45:21+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "e9dc606b587feefb",
-"title": "Cyberattaque : la FIFA confirme le vol de données personnelles et professionnelles",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-la-fifa-confirme-le-vol-de-donnees-personnelles-et-professionnelles",
-"summary": "La Fédération internationale de football (FIFA) a été victime d'une cyberattaque ayant permis à des pirates d'accéder à des informations personnelles et professionnelles. l'organisation assure que les documents liés à son projet controversé de cession d'une partie de ses activités commerciales n'ont pas été touchés.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-11-26T13:46:15+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-11-26T16:45:21+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "6af9cdef6caeffb7",
-"title": "Ordre du jour de la séance plénière du 26 novembre 2026",
-"link": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-26-novembre-2026",
-"summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 26 novembre 2026 à 9 h 30 avec l’ordre du jour suivant :",
-"source": "CNIL",
-"date": "2026-11-26T12:00:00+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-11-26T16:45:21+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "02e8297098b0803a",
-"title": "Cyberattaque chez Inmac Wstore : le site est fermé, les commandes et les livraisons sont perturbées",
-"link": "https://www.silicon.fr/cybersecurite-1371/cyberattaque-chez-inmac-wstore-le-site-est-ferme-les-commandes-et-les-livraisons-sont-perturbees-230685",
-"summary": "Le distributeur de matériel informatique pour les professionnels a isolé une partie de son système d'information après une attaque détectée le 24 novembre.",
-"source": "Silicon.fr",
-"date": "2026-11-26T11:07:47+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-11-26T11:47:09+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "0a9ef7b2dc31d0ed",
-"title": "1Password victime d'une intrusion via GitHub",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/1password-victime-d-une-intrusion-via-github",
-"summary": "Le gestionnaire de mots de passe a subi une compromission de ses systèmes internes à la suite du piratage d'un compte GitHub d'entreprise.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-11-26T10:28:36+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-26T11:47:09+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "c7a8cae0e2a54392",
-"title": "Danemark : une nouvelle fuite de données touche 11 000 personnes",
-"link": "https://www.lemonde.fr/pixels/article/2026/11/26/danemark-une-nouvelle-fuite-de-donnees-touche-11-000-personnes_6815509_4408996.html",
-"summary": "Pour le moment, l’auteur de la fuite n’a pas été identifié. Le nouvel incident s’inscrit dans un contexte de vigilance accrue lié à une hausse des piratages informatiques à travers l’Europe.",
-"source": "Le Monde – Pixels",
-"date": "2026-11-26T09:37:44+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-11-26T11:47:09+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "7d5dfac398ee8691",
-"title": "De faux tests de recrutement ciblent les développeurs .NET via NuGet",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/de-faux-tests-de-recrutement-ciblent-les-developpeurs-net-via-nuget",
-"summary": "Une campagne malveillante cible les développeurs .NET en diffusant de faux exercices techniques de recrutement contenant des dépendances NuGet compromises.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-11-26T08:15:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-26T11:47:09+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "eeb5bd15beaef262",
-"title": "Newsletter de novembre 2026",
-"link": "https://www.conseil-national.medecin.fr/publications/newsletter/newsletter-novembre-2026",
-"summary": "Newsletter de l'Ordre des médecins pour le mois de novembre 2026\nEn vue de la présidentielle 2027, l’Ordre des médecins formule 45 propositions concrètes pour transformer durablement notre système de santé dans son Livre blanc Le médecin en 2040 : son exercice au service des patients, dans un système de santé à…",
-"source": "Conseil national de l'Ordre des médecins",
-"date": "2026-11-26T08:00:00+00:00",
-"topics": [
-"sante"
-],
-"natures": [],
-"added": "2026-11-26T11:47:09+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "5d1eacda89f42025",
-"title": "☕️ L’Australie impose un devoir de vigilance numérique aux grandes plateformes",
-"link": "https://next.ink/brief-article/laustralie-impose-un-devoir-de-vigilance-numerique-aux-grandes-plateformes/",
-"summary": "Le parlement australien a voté le Digital Duty of Care Act (loi sur le devoir de vigilance numérique), équivalent local du règlement européen sur les services numériques (DSA).",
-"source": "Next",
-"date": "2026-11-26T07:56:54+00:00",
-"topics": [
-"numerique"
-],
-"natures": [],
-"added": "2026-11-26T08:12:29+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "05861889cfa7e8ae",
-"title": "Artex : les cyberattaquants intensifient l'utilisation d'agents IA offensifs",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-les-cyberattaquants-intensifient-l-utilisation-d-agents-ia-offensifs",
-"summary": "L’utilisation d’Artex, un framework de tests d’intrusion piloté par des agents d’intelligence artificielle, progresse dans les campagnes malveillantes.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-11-26T07:30:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-26T08:12:29+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "fa8e0f065526d380",
-"title": "1Password victime d’une intrusion et d’un vol de données clients",
-"link": "https://www.zdnet.fr/actualites/1password-victime-dune-intrusion-et-dun-vol-de-donnees-clients-508652.htm#xtor=RSS-1",
-"summary": "Des attaquants ont poussé du code malveillant sur des services internes du gestionnaire de mots de passe et téléchargé des données administratives de clients.",
-"source": "ZDNet France",
-"date": "2026-11-26T06:43:35+00:00",
-"topics": [
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-11-26T06:43:35+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "2ae3d9069745455d",
-"title": "Jean-Christophe Conticello, Giants, ADNEOM et Wemanity : La souveraineté numérique ne se décrète pas, elle s’achète",
-"link": "https://www.zdnet.fr/tribune/jean-christophe-conticello-giants-adneom-et-wemanity-la-souverainete-numerique-ne-se-decrete-pas-elle-sachete-508519.htm#xtor=RSS-1",
-"summary": "Le transfert des données de santé françaises vers Scaleway le prouve : un acteur européen peut héberger les données les plus sensibles.",
-"source": "ZDNet France",
-"date": "2026-11-26T05:11:29+00:00",
-"topics": [
-"numerique",
-"sante"
-],
-"natures": [],
-"added": "2026-11-26T16:45:21+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "a45f766462bb486c",
-"title": "« Cinq ans c'est trop court, il faut une loi de santé décennale », l'Ordre des médecins publie son très attendu Livre blanc",
-"link": "http://www.lequotidiendumedecin.fr/sante-societe/cinq-ans-cest-trop-court-il-faut-une-loi-de-sante-decennale-lordre-des-medecins-publie-son-tres",
-"summary": "Pas un énième Livre blanc de plus ! Le Cnom veut proposer une stratégie et une vraie politique de santé calée sur dix ans.",
-"source": "Le Quotidien du médecin",
-"date": "2026-11-25T17:11:12+00:00",
-"topics": [
-"sante"
-],
-"natures": [],
-"added": "2026-12-01T13:00:26+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "58fcdda1dda283b2",
-"title": "Black Friday : les cybermenaces dopées à l'IA mettent les distributeurs sous pression",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/black-friday-les-cybermenaces-dopees-a-l-ia-mettent-les-distributeurs-sous-pression",
-"summary": "À l'approche du Black Friday, les enseignes doivent se préparer à une hausse des attaques visant leurs sites, leurs comptes clients et leurs infrastructures de paiement.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-11-25T15:40:12+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-25T16:46:40+00:00",
 "official": false,
 "lang": "fr"
 }
