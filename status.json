@@ -75,7 +75,7 @@
 "name": "DSIH",
 "ok": true,
 "items": 30,
-"new": 1
+"new": 0
 },
 {
 "name": "Legalis",
@@ -117,7 +117,7 @@
 "name": "Le Monde – Pixels",
 "ok": true,
 "items": 20,
-"new": 0
+"new": 1
 },
 {
 "name": "Next",
@@ -170,31 +170,31 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 73,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 100,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 100,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
 "items": 25,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 16,
+"items": 42,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 24,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 24,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 8,
 "new": 0
 },
 {
@@ -206,13 +206,13 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 21,
+"items": 17,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 8,
+"items": 10,
 "new": 0
 }
 ]

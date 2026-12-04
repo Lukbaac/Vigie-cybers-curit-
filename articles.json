@@ -1,5 +1,20 @@
 [
 {
+"id": "ca21c29715292738",
+"title": "Où se cachent les vieux serveurs des datas centers pour mourir ? Plongée dans leur fin de vie, du recyclage à l’incinérateur",
+"link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/04/ou-se-cachent-les-vieux-serveurs-des-datas-centers-pour-mourir-plongee-dans-leur-fin-de-vie-du-recyclage-a-l-incinerateur_6818193_4355770.html",
+"summary": "« Black-out : la face cachée des data centers » (4/5). Ils durent cinq à sept ans en moyenne, voire moins pour ceux consacrés à l’IA.",
+"source": "Le Monde – Pixels",
+"date": "2026-12-04T07:00:13+00:00",
+"topics": [
+"sante"
+],
+"natures": [],
+"added": "2026-12-04T07:17:22+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "2010bf93f1a408f0",
 "title": "Responsabilité médicale : l’avis contraire de l’expert ne rend pas fautif le traitement validé par les recommandations",
 "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPLXo2U0ZiQTAzcENTb18xNGItbTNlZGRtNGtkTFViYkhCM3NtNHlpQ09ya1l3TTVMeUMtN0UydUNsZlhKeU5sYUhqYzlmdDd5VU5xb0M1UEdZZjdjMWg4Y2NoN3Roc18xcmVRNjYzQlppeW1iSDkyaFFwQnViNDhQUElRZ0xXQ2lLRk9lSURfOS11THpyZ2xPdmhTSmZuS2h2WHRVc3hoRmNHdVpVcEVhR3E4LU5mSzl4UzlmX0EzOVZsdG5qcTBDUGlqMXk?oc=5",
@@ -1674,20 +1689,5 @@
 "added": "2026-11-27T16:48:02+00:00",
 "official": false,
 "lang": "fr"
-},
-{
-"id": "d8645e7668dc9228",
-"title": "Call for Tenders - Online safety application",
-"link": "https://digital-strategy.ec.europa.eu/en/funding/call-tenders-online-safety-application",
-"summary": "",
-"source": "Commission européenne – Numérique",
-"date": "2026-11-27T07:00:00+00:00",
-"topics": [
-"numerique"
-],
-"natures": [],
-"added": "2026-11-27T11:44:07+00:00",
-"official": true,
-"lang": "en"
 }
 ]
