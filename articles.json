@@ -1,5 +1,20 @@
 [
 {
+"id": "524e2ebfc0379675",
+"title": "G.SKILL website hacked to distribute malware in software downloads",
+"link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+"summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices.",
+"source": "BleepingComputer",
+"date": "2026-12-04T21:56:42+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-04T22:45:10+00:00",
+"official": false,
+"lang": "en"
+},
+{
 "id": "20031fd0211e33bb",
 "title": "IA et cryptographie : l’ANSII appelle à accélérer la transition post-quantique",
 "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-et-cryptographie-l-anssi-maintient-le-cap-sur-2030",
@@ -1772,5 +1787,20 @@
 "added": "2026-11-28T16:29:19+00:00",
 "official": false,
 "lang": "en"
+},
+{
+"id": "4db1e1c838b9c1b0",
+"title": "Santé des femmes : dans « C’est dans votre tête », Salomé Saqué dévoile son dossier médical pour faire évoluer leur prise en charge",
+"link": "http://www.lequotidiendumedecin.fr/sante-societe/sante-des-femmes-dans-cest-dans-votre-tete-salome-saque-devoile-son-dossier-medical-pour-faire",
+"summary": "Dans son dernier livre, C'est dans votre tête, la journaliste Salomé Saqué revient sur son propre parcours médical et sur la longue errance diagnostique qui l'a marquée.",
+"source": "Le Quotidien du médecin",
+"date": "2026-11-28T09:00:00+00:00",
+"topics": [
+"sante"
+],
+"natures": [],
+"added": "2026-12-04T22:45:10+00:00",
+"official": false,
+"lang": "fr"
 }
 ]
