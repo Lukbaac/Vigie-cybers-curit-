@@ -1,5 +1,179 @@
 [
 {
+"id": "7eee6410dd9b422d",
+"title": "NIS 2 : la Bretagne mobilise ses experts cyber pour accompagner 1 700 établissements",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-la-bretagne-mobilise-ses-experts-cyber-pour-accompagner-1-700-etablissements",
+"summary": "Après l'adoption en première lecture du projet de loi Résilience par l'Assemblée nationale, Bretagne Cyber Alliance lance une série de cinq rendez-vous à travers la région.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-04T15:05:04+00:00",
+"topics": [
+"cyber"
+],
+"natures": [
+"Texte"
+],
+"added": "2026-12-04T15:25:06+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "89f0fedf826e8b38",
+"title": "AstraZeneca : des pirates revendiquent le vol de données de plus de 751 000 patients",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/astrazeneca-des-pirates-revendiquent-le-vol-de-donnees-de-plus-de-751-000-patients",
+"summary": "Le groupe cybercriminel Inception affirme avoir dérobé 35 Go de données au laboratoire pharmaceutique AstraZeneca, dont des informations médicales et des documents de recherche clinique confidentiels.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-04T14:53:52+00:00",
+"topics": [
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-04T15:25:06+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "da98e73ba22e9ad4",
+"title": "RSSI 2030 : après les remparts, l’arbitrage",
+"link": "https://www.silicon.fr/cybersecurite-1371/rssi-2030-apres-les-remparts-larbitrage-230884",
+"summary": "Que seront les RSSI en 2030 ? Quinze responsables de la cybersécurité de grands groupes français se sont projetés dans le rapport « Prospective – RSSI 2030 » du Campus Cyber.",
+"source": "Silicon.fr",
+"date": "2026-12-04T14:41:56+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-04T15:25:06+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "1d8e19e4666eaa51",
+"title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+"link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+"summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware.",
+"source": "BleepingComputer",
+"date": "2026-12-04T14:15:23+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-04T15:25:06+00:00",
+"official": false,
+"lang": "en"
+},
+{
+"id": "3d9e142dd923bb45",
+"title": "Un agent autonome a tenté de pirater Perplexity pour dérober des identifiants cloud",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/un-agent-autonome-a-tente-de-pirater-perplexity-pour-derober-des-identifiants-cloud",
+"summary": "Entre fin octobre et début novembre, Perplexity a été la cible d'une campagne de cyberattaque orchestrée par un agent autonome utilisant l’IA.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-04T13:44:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-04T15:25:06+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "0bb05cc47cca79d2",
+"title": "Le CHU de Bordeaux visé par une cyberattaque, les données personnelles de 4 millions de patients exposées",
+"link": "https://www.lemonde.fr/pixels/article/2026/12/04/le-chu-de-bordeaux-vise-par-une-cyberattaque-les-donnees-personnes-de-4-millions-de-patients-divulguees_6818243_4408996.html",
+"summary": "D’après le site spécialisé FrenchBreaches, les auteurs de la cyberattaque revendiquent l’extraction de près de 4 millions de fiches d’identité de patients, de plus de 71 millions de prescriptions médicales, de près de 22 millions d’enregistrements de séjours hospitaliers et de centaines de millions de résultats…",
+"source": "Le Monde – Pixels",
+"date": "2026-12-04T13:21:23+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [],
+"added": "2026-12-04T15:25:06+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "ffae6a2508c5dcba",
+"title": "Fuite de données : le champagne piraté avant Noël ?",
+"link": "https://www.zataz.com/fuite-de-donnees-le-champagne-pirate-avant-noel/",
+"summary": "Le 30 novembre 2026, le cybercriminel Chimera, précédemment connu sous le pseudonyme Chimeraz, a annoncé la diffusion de données présentées comme provenant de Champagne.fr.",
+"source": "ZATAZ",
+"date": "2026-12-04T12:45:03+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-04T15:25:06+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "82543f3d7628bf6b",
+"title": "☕️ Cybersécurité : sept mois après l’annonce, l’État précise la répartition des 200 millions",
+"link": "https://next.ink/brief-article/cybersecurite-sept-mois-apres-lannonce-letat-precise-la-repartition-des-200-millions/",
+"summary": "L’annonce était attendue depuis… le mois d’avril, après l’annonce de Sébastien Lecornu d’un plan pour renforcer la cybersécurité de l’État et essayer de stopper l’hémorragie des « fuites » de données.",
+"source": "Next",
+"date": "2026-12-04T12:30:30+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-04T15:25:06+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "1cec3f2244a40610",
+"title": "Journée RGPD à Poitiers : des échanges au cœur des enjeux numériques",
+"link": "https://www.cnil.fr/fr/retour-journee-rgpd-poitiers",
+"summary": "Plus de 200 professionnels se sont réunis à Poitiers pour la journée RGPD de la CNIL. Cet évènement a été l’occasion d’échanger sur les enjeux numériques liés à la cybersécurité, à l’intelligence artificielle ou à l’éducation, mais aussi sur l’évolution du rôle des DPO.",
+"source": "CNIL",
+"date": "2026-12-04T12:00:00+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [],
+"added": "2026-12-04T15:25:06+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "69625c425cecd9ec",
+"title": "Les craintes d'une IA capable de casser le chiffrement secouent les marchés financiers",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-craintes-d-une-ia-capable-de-casser-le-chiffrement-secouent-les-marches-financiers",
+"summary": "Les récentes découvertes en cryptographie et les avertissements des autorités américaines ébranlent les marchés des cryptoactifs et profitent aux valeurs de la cybersécurité.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-04T09:43:39+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-04T15:25:06+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "a49156969e62806b",
+"title": "Call for evidence on the Digital Services Act evaluation",
+"link": "https://digital-strategy.ec.europa.eu/en/consultations/call-evidence-digital-services-act-evaluation",
+"summary": "The Commission is seeking input for the evaluation of the Digital Services Act (DSA). This will help assess the extent to which the DSA has met its objectives and remains fit for purpose in ensuring a safe, predictable and trustworthy online environment in a rapidly evolving digital world.",
+"source": "Commission européenne – Numérique",
+"date": "2026-12-04T08:13:00+00:00",
+"topics": [
+"numerique"
+],
+"natures": [],
+"added": "2026-12-04T15:25:06+00:00",
+"official": true,
+"lang": "en"
+},
+{
 "id": "ca21c29715292738",
 "title": "Où se cachent les vieux serveurs des datas centers pour mourir ? Plongée dans leur fin de vie, du recyclage à l’incinérateur",
 "link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/04/ou-se-cachent-les-vieux-serveurs-des-datas-centers-pour-mourir-plongee-dans-leur-fin-de-vie-du-recyclage-a-l-incinerateur_6818193_4355770.html",
@@ -116,6 +290,21 @@
 ],
 "natures": [],
 "added": "2026-12-03T17:30:59+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "7d24d09657d5db1a",
+"title": "Ordre du jour de la séance plénière du 3 décembre 2026",
+"link": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-3-decembre-2026",
+"summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 3 décembre 2026 à 9 h 30 avec l’ordre du jour suivant :",
+"source": "CNIL",
+"date": "2026-12-03T12:00:00+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-04T15:25:06+00:00",
 "official": true,
 "lang": "fr"
 },
@@ -1470,218 +1659,6 @@
 "summary": "La réintégration du patron du leader mondial des puces électroniques, accusé d’avoir été manipulé par une Chinoise soupçonnée d’espionnage, est une « très mauvaise idée » pour la sécurité des Etats-Unis, explique, dans une tribune au « Monde », Charles Ferguson, investisseur et actionnaire de Nvidia.",
 "source": "Le Monde – Pixels",
 "date": "2026-11-27T16:00:01+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-27T16:48:02+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "026114624245300f",
-"title": "Cyberattaques en série, les systèmes IT sous pression",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-es-systemes-it-sous-pression",
-"summary": "Cloud militaire américain, infrastructures critiques suisses, administration britannique, SAP et AFP ont été touchés par des incidents de sécurité ces derniers jours.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-11-27T15:24:08+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-27T16:48:02+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "2778b393e6347199",
-"title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-"link": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-"summary": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department.",
-"source": "BleepingComputer",
-"date": "2026-11-27T15:09:40+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-27T16:48:02+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "b1269ba1a3acba04",
-"title": "SAP piraté : GitHub au cœur d’un incident de sécurité",
-"link": "https://www.silicon.fr/cybersecurite-1371/sap-pirate-github-au-coeur-dun-incident-de-securite-230722",
-"summary": "SAP confirme un incident de sécurité touchant son environnement de développement GitHub, sans preuve à ce stade d’accès non autorisé aux données de ses clients.",
-"source": "Silicon.fr",
-"date": "2026-11-27T15:02:20+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-27T16:48:02+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "8aa8e6d82d674d9e",
-"title": "Le Royaume-Uni rejette une pétition réclamant l’interdiction de nouveaux datacenters dédiés à l'IA",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/le-royaume-uni-rejette-une-petition-reclamant-l-interdiction-de-nouveaux-datacenters-dedies-a-l-ia",
-"summary": "Le gouvernement britannique a déclaré qu’il n’a “aucune intention” d'interdire la construction de nouveaux centres de données destinés à l'IA, malgré une pétition parlementaire dénonçant leur consommation de ressources et leurs conséquences environnementales.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-11-27T14:50:50+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-27T16:48:02+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "a2d3ec18780ada1d",
-"title": "PLFSS 2027 : les fédérations du grand âge s'opposent au transfert de 300 M€ de CSG aux départements",
-"link": "http://www.lequotidiendumedecin.fr/hopital/plfss-2027-les-federations-du-grand-age-sopposent-au-transfert-de-300-meu-de-csg-aux-departements",
-"summary": "Les fédérations du grand âge expriment leur inquiétude face au maintien de l'article 13 du projet de loi de financement de la Sécurité sociale (PLFSS) par les sénateurs qui prévoit l'affectation directe aux départements de 300 millions d'euros de contribution sociale généralisée, sur une enveloppe supplémentaire de…",
-"source": "Le Quotidien du médecin",
-"date": "2026-11-27T14:14:11+00:00",
-"topics": [
-"sante"
-],
-"natures": [
-"Texte"
-],
-"added": "2026-11-30T17:45:06+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "470ca27318bda0f6",
-"title": "Cybersécurité : les petites communes sont plus lucides mais peu outillées",
-"link": "https://www.silicon.fr/cybersecurite-1371/cybersecurite-les-petites-communes-sont-plus-lucides-mais-peu-outillees-230719",
-"summary": "Dans son 4ème baromètre sur la maturité cyber des collectivités françaises, Cybermalveillance.gouv.fr constate que la prise de conscience progresse mais que l’impréparation reste la règle.",
-"source": "Silicon.fr",
-"date": "2026-11-27T13:48:20+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-27T16:48:02+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "9fe23cca0fddef4a",
-"title": "IA en contexte de soins : accompagner le bon usage avec le guide CNIL et HAS",
-"link": "https://www.cnil.fr/fr/ia-en-soins-guide-has-cnil",
-"summary": "Avec la publication du guide « IA en contexte de soins : accompagner le bon usage » qu’elles ont conjointement élaboré, la Haute Autorité de santé (HAS) et la CNIL se mobilisent pour accompagner les acteurs de la santé en clarifiant les règles et les bonnes pratiques.",
-"source": "CNIL",
-"date": "2026-11-27T11:44:07+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-11-27T11:44:07+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "05052e2cee070d55",
-"title": "Binance rétablit les retraits après le piratage de 6,3 Md$ de crypto-actifs",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/binance-retablit-les-retraits-apres-le-piratage-de-6-3-md-de-crypto-actifs",
-"summary": "Près d’un mois après le vol de crypto-actifs survenu le 29 octobre, Binance annonce avoir achevé la remise en service des retraits sur sa plateforme.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-11-27T10:32:24+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-27T11:44:07+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "358fdfe6361a1076",
-"title": "Cybersécurité : les agents IA prennent le contrôle du cloud plus vite que les entreprises ne sécurisent leurs accès",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-les-agents-ia-prennent-le-controle-du-cloud-plus-vite-que-les-entreprises-ne-securisent-leurs-acces",
-"summary": "99 % des entreprises utilisent des agents IA dans leurs chaînes de développement. Mais leur capacité à modifier du codeet à intervenir en production progresse plus vite que les dispositifs de sécurité, selon une étude de Palo Alto Networks.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-11-27T09:56:54+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-27T11:44:07+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "05f4c13650df3f7c",
-"title": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
-"link": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
-"summary": "Microsoft has released an emergency hotpatch update to address Windows Server 2025 crashes triggered after installing this month's security hotpatch update (KB5131077).",
-"source": "BleepingComputer",
-"date": "2026-11-27T09:08:16+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-27T11:44:07+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "da133585068696c5",
-"title": "Cyberattaque chez SAP : des soupçons d'accès au code source sur GitHub",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-chez-sap-des-soupcons-d-acces-au-code-source-sur-github",
-"summary": "SAP a confirmé, le 27 novembre 2026, avoir détecté des activités suspectes dans son environnement informatique.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-11-27T09:08:03+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-27T11:44:07+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "55d9dc131445f9bb",
-"title": "Cyberattaque contre l'AFP : la plateforme AFP Forum mise hors ligne",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-contre-l-afp-la-plateforme-afp-forum-mise-hors-ligne",
-"summary": "L'Agence France-Presse (AFP) a été victime d'une cyberattaque dans la nuit du 25 au 26 novembre 2026. L'intrusion a conduit l'agence à suspendre temporairement l'accès à AFP Forum, une plateforme utilisée par ses clients pour consulter et télécharger ses contenus.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-11-27T08:27:48+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-27T11:44:07+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "5095449529cf2a47",
-"title": "MiniMax visé par des soupçons d'exposition de données, Apple retire Talkie de l'App Store",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/minimax-vise-par-des-soupcons-d-exposition-de-donnees-apple-retire-talkie-de-l-app-store",
-"summary": "Le groupe chinois MiniMax fait face à deux affaires distinctes. Selon une enquête de Dragos révélée par Reuters le 26 novembre 2026, des liens confidentiels transmis à ses modèles d'intelligence artificielle auraient été consultés par des parties non identifiées, malgré des demandes de non-conservation des données.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-11-27T08:00:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-27T08:10:30+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "aa2edb604a716904",
-"title": "Jules choisit une passerelle de sécurité souveraine pour ses magasins",
-"link": "https://www.lemagit.fr/etude/Jules-opte-pour-une-passerelle-de-securite-souveraine-pour-ses-magasins",
-"summary": "Victime d’une cyberattaque en 2022, l’enseigne de prêt-à-porter masculin a renforcé ses mesures de sécurité, mais s’est heurtée au manque de réactivité de son fournisseur de Gateway américain.",
-"source": "LeMagIT",
-"date": "2026-11-27T07:58:00+00:00",
 "topics": [
 "cyber"
 ],
