@@ -1,5 +1,80 @@
 [
 {
+"id": "20031fd0211e33bb",
+"title": "IA et cryptographie : l’ANSII appelle à accélérer la transition post-quantique",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-et-cryptographie-l-anssi-maintient-le-cap-sur-2030",
+"summary": "Les avancées de l'intelligence artificielle dans la résolution de problèmes mathématiques utilisés en cryptographie ne constituent pas, à ce stade, une menace opérationnelle immédiate, selon l'Anssi.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-04T18:04:33+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-04T19:31:15+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "541900309865f2a8",
+"title": "Données personnelles : Free met à jour ses conditions relatives à l’entraînement d’IA",
+"link": "https://next.ink/272314/donnees-personnelles-free-met-a-jour-ses-conditions-relatives-a-lentrainement-dia/",
+"summary": "Free a annoncé par mail à ses abonnés une mise à jour de la politique de confidentialité qui encadre l’utilisation de leurs données personnelles.",
+"source": "Next",
+"date": "2026-12-04T16:58:00+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-04T19:31:15+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "ad3d93a91fce7888",
+"title": "Cyberattaques en série, les systèmes IT sous pression",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-les-systemes-it-sous-pression",
+"summary": "Cloud militaire américain, infrastructures critiques suisses, administration britannique, SAP et AFP ont été touchés par des incidents de sécurité ces derniers jours.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-04T16:31:15+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-04T19:31:15+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "c2b397d7f101ba9d",
+"title": "La NSA et les géants de la tech alertent sur l'avenir du chiffrement Internet",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/la-nsa-et-les-geants-de-la-tech-alertent-sur-l-avenir-du-chiffrement-internet",
+"summary": "La NSA et plusieurs acteurs majeurs de la technologie américaine appellent à accélérer la migration vers des systèmes de chiffrement résistants aux ordinateurs quantiques.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-04T16:17:56+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-04T19:31:15+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "5af70b9a004220c7",
+"title": "Kubii et DoorDash victimes de fuites de données",
+"link": "https://next.ink/272319/kubii-et-doordash-victimes-de-fuites-de-donnees/",
+"summary": "Les fuites de données se suivent sans nécessairement se ressembler. Au tour de Kubii et DoorDash d’être touchés par des incidents de sécurité qui vont alimenter des campagnes de hameçonnage.",
+"source": "Next",
+"date": "2026-12-04T15:49:13+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-04T19:31:15+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "7eee6410dd9b422d",
 "title": "NIS 2 : la Bretagne mobilise ses experts cyber pour accompagner 1 700 établissements",
 "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-la-bretagne-mobilise-ses-experts-cyber-pour-accompagner-1-700-etablissements",
@@ -62,6 +137,21 @@
 "added": "2026-12-04T15:25:06+00:00",
 "official": false,
 "lang": "en"
+},
+{
+"id": "b531c552741537b0",
+"title": "En Europe, la souveraineté numérique reste un dilemme",
+"link": "https://www.lemagit.fr/actualites/366655488/En-Europe-la-souverainete-numerique-reste-un-dilemme",
+"summary": "Alors que les parties prenantes au sein des entreprises ont encore du mal à s’entendre sur la définition de la souveraineté numérique, lors du Built It Summit, les intervenants d’Eurostack, d’EuroCommons, de l’aDRI, de Scaleway, de Capgemini et de DSI de grands groupes sont revenus sur les leviers et les freins à…",
+"source": "LeMagIT",
+"date": "2026-12-04T13:52:00+00:00",
+"topics": [
+"numerique"
+],
+"natures": [],
+"added": "2026-12-04T19:31:15+00:00",
+"official": false,
+"lang": "fr"
 },
 {
 "id": "3d9e142dd923bb45",
@@ -128,6 +218,21 @@
 "lang": "fr"
 },
 {
+"id": "0ca4eff3f62cfcc6",
+"title": "Au Royaume-Uni, certaines organisations n’auront plus le droit de céder aux rançongiciels",
+"link": "https://www.lemagit.fr/actualites/366655716/Au-Royaume-Uni-certaines-organisations-nauront-plus-de-droit-de-ceder-aux-rancongiciels",
+"summary": "Les opérateurs d’infrastructures critiques, les hôpitaux, les conseils municipaux et les écoles seront parmi ceux à qui il sera interdit de céder aux demandes des cybercriminels.",
+"source": "LeMagIT",
+"date": "2026-12-04T12:08:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-04T19:31:15+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "1cec3f2244a40610",
 "title": "Journée RGPD à Poitiers : des échanges au cœur des enjeux numériques",
 "link": "https://www.cnil.fr/fr/retour-journee-rgpd-poitiers",
@@ -189,6 +294,22 @@
 "lang": "fr"
 },
 {
+"id": "90537fcb27224a9f",
+"title": "Alois Wolff, Watt & Well : Cyber Resilience Act : la cybersécurité, de la surcouche à la clé de voûte",
+"link": "https://www.zdnet.fr/tribune/alois-wolff-watt-well-cyber-resilience-act-la-cybersecurite-de-la-surcouche-a-la-cle-de-voute-508839.htm#xtor=RSS-1",
+"summary": "Après la cyberattaque ayant visé les systèmes de réfrigération de plusieurs centaines de supermarchés français, le Cyber Resilience Act impose de repenser la conception même des équipements connectés.",
+"source": "ZDNet France",
+"date": "2026-12-04T05:12:48+00:00",
+"topics": [
+"numerique",
+"cyber"
+],
+"natures": [],
+"added": "2026-12-04T19:31:15+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "2010bf93f1a408f0",
 "title": "Responsabilité médicale : l’avis contraire de l’expert ne rend pas fautif le traitement validé par les recommandations",
 "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPLXo2U0ZiQTAzcENTb18xNGItbTNlZGRtNGtkTFViYkhCM3NtNHlpQ09ya1l3TTVMeUMtN0UydUNsZlhKeU5sYUhqYzlmdDd5VU5xb0M1UEdZZjdjMWg4Y2NoN3Roc18xcmVRNjYzQlppeW1iSDkyaFFwQnViNDhQUElRZ0xXQ2lLRk9lSURfOS11THpyZ2xPdmhTSmZuS2h2WHRVc3hoRmNHdVpVcEVhR3E4LU5mSzl4UzlmX0EzOVZsdG5qcTBDUGlqMXk?oc=5",
@@ -215,6 +336,23 @@
 ],
 "natures": [],
 "added": "2026-12-03T17:30:59+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "e61b4a027d7eca5c",
+"title": "PLFSS 2027 : après le rejet en commission, Lecornu prêt à dégainer le 49.3",
+"link": "http://www.lequotidiendumedecin.fr/liberal-soins-de-ville/plfss-2027-apres-le-rejet-en-commission-lecornu-pret-degainer-le-493",
+"summary": "Le projet de loi de financement de la Sécurité sociale (PLFSS 2 027) a été rejeté dans son intégralité par la commission des affaires sociales de l'Assemblée nationale.",
+"source": "Le Quotidien du médecin",
+"date": "2026-12-03T14:25:03+00:00",
+"topics": [
+"sante"
+],
+"natures": [
+"Texte"
+],
+"added": "2026-12-04T19:31:15+00:00",
 "official": false,
 "lang": "fr"
 },
@@ -976,6 +1114,21 @@
 "lang": "fr"
 },
 {
+"id": "8d589ac8d35291be",
+"title": "Des pirates auraient modifié du code source SAP : que faire pour se protéger ?",
+"link": "https://www.lemagit.fr/actualites/366655548/Des-pirates-auraient-modifie-du-code-source-SAP-que-faire-pour-se-proteger",
+"summary": "Des attaquants auraient réussi à accéder à l’environnement GitHub de SAP. Le spécialiste de la cybersécurité Onapsis collabore avec l’éditeur et détaille les précautions à prendre côté clients.",
+"source": "LeMagIT",
+"date": "2026-12-01T09:28:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-04T19:31:15+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "ab8ee8b18d532c4e",
 "title": "Anthropic ralentit le développement de ses IA et prépare une annonce sur la cryptographie",
 "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-ralentit-le-developpement-de-ses-ia-et-prepare-une-annonce-sur-la-cryptographie",
@@ -1080,6 +1233,21 @@
 ],
 "natures": [],
 "added": "2026-12-01T13:00:26+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "f4cfbf02aafe69de",
+"title": "IA en contexte de soins : mode d’emploi !",
+"link": "https://dsih.fr/articles/6488/ia-en-contexte-de-soins-mode-demploi",
+"summary": "Le 18 novembre 2026, le Collège de la HAS a adopté le guide « IA en contexte de soins : accompagner le bon usage ».",
+"source": "DSIH",
+"date": "2026-12-01T00:00:00+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-04T19:31:15+00:00",
 "official": false,
 "lang": "fr"
 },
@@ -1604,67 +1772,5 @@
 "added": "2026-11-28T16:29:19+00:00",
 "official": false,
 "lang": "en"
-},
-{
-"id": "72cf1a5347d22a62",
-"title": "New Boston Scientific data breach exposes personal, medical info",
-"link": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-"summary": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm.",
-"source": "BleepingComputer",
-"date": "2026-11-27T18:57:42+00:00",
-"topics": [
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-11-28T06:43:18+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "4db1e1c838b9c1b0",
-"title": "Santé des femmes : dans « C’est dans votre tête », Salomé Saqué dévoile son dossier médical pour faire évoluer leur prise en charge",
-"link": "http://www.lequotidiendumedecin.fr/sante-societe/sante-des-femmes-dans-cest-dans-votre-tete-salome-saque-devoile-son-dossier-medical-pour-faire",
-"summary": "Dans son dernier livre, C'est dans votre tête, la journaliste Salomé Saqué revient sur son propre parcours médical et sur la longue errance diagnostique qui l'a marquée.",
-"source": "Le Quotidien du médecin",
-"date": "2026-11-27T17:38:28+00:00",
-"topics": [
-"sante"
-],
-"natures": [],
-"added": "2026-11-27T17:38:28+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "8b62149719af4472",
-"title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-"link": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
-"summary": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers.",
-"source": "BleepingComputer",
-"date": "2026-11-27T17:06:13+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-27T17:38:28+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "121216c961cc6863",
-"title": "Charles Ferguson, investisseur et actionnaire de Nvidia : « Jensen Huang est déconnecté de la réalité et son ego est totalement hors de contrôle »",
-"link": "https://www.lemonde.fr/idees/article/2026/11/27/jensen-huang-le-pdg-de-nvidia-est-deconnecte-de-la-realite-et-son-ego-est-totalement-hors-de-controle_6815895_3232.html",
-"summary": "La réintégration du patron du leader mondial des puces électroniques, accusé d’avoir été manipulé par une Chinoise soupçonnée d’espionnage, est une « très mauvaise idée » pour la sécurité des Etats-Unis, explique, dans une tribune au « Monde », Charles Ferguson, investisseur et actionnaire de Nvidia.",
-"source": "Le Monde – Pixels",
-"date": "2026-11-27T16:00:01+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-27T16:48:02+00:00",
-"official": false,
-"lang": "fr"
 }
 ]
