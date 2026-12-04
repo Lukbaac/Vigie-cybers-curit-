@@ -1,5 +1,20 @@
 [
 {
+"id": "2010bf93f1a408f0",
+"title": "Responsabilité médicale : l’avis contraire de l’expert ne rend pas fautif le traitement validé par les recommandations",
+"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPLXo2U0ZiQTAzcENTb18xNGItbTNlZGRtNGtkTFViYkhCM3NtNHlpQ09ya1l3TTVMeUMtN0UydUNsZlhKeU5sYUhqYzlmdDd5VU5xb0M1UEdZZjdjMWg4Y2NoN3Roc18xcmVRNjYzQlppeW1iSDkyaFFwQnViNDhQUElRZ0xXQ2lLRk9lSURfOS11THpyZ2xPdmhTSmZuS2h2WHRVc3hoRmNHdVpVcEVhR3E4LU5mSzl4UzlmX0EzOVZsdG5qcTBDUGlqMXk?oc=5",
+"summary": "",
+"source": "Dalloz Actualité",
+"date": "2026-12-03T23:03:32+00:00",
+"topics": [
+"sante"
+],
+"natures": [],
+"added": "2026-12-04T06:23:09+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "1325a015ae06b6dd",
 "title": "La NSA et huit géants de la tech pressent les entreprises de passer à la cryptographie post-quantique",
 "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-presse-les-organisations-d-accelerer-leur-migration",
@@ -116,6 +131,21 @@
 ],
 "natures": [],
 "added": "2026-12-03T17:30:59+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "993f8fc73f40886b",
+"title": "Point tech : comment distinguer vos câbles USB-C les uns des autres",
+"link": "https://www.zdnet.fr/pratique/point-tech-comment-distinguer-vos-cables-usb-c-les-uns-des-autres-509115.htm#xtor=RSS-1",
+"summary": "Il en existe de plusieurs types, et bien qu'ils puissent sembler identiques, leur puissance de recharge, leurs vitesses de transfert de données et leurs capacités vidéo varient considérablement.",
+"source": "ZDNet France",
+"date": "2026-12-03T11:12:24+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-04T06:23:09+00:00",
 "official": false,
 "lang": "fr"
 },
@@ -1644,35 +1674,5 @@
 "added": "2026-11-27T11:44:07+00:00",
 "official": true,
 "lang": "en"
-},
-{
-"id": "ac39ed945382dfa6",
-"title": "L’Agence France-Presse dit avoir été visée par une cyberattaque qui paralyse l’une de ses plateformes de mise à disposition des dépêches et des images",
-"link": "https://www.lemonde.fr/actualite-medias/article/2026/11/26/l-afp-dit-avoir-ete-visee-par-une-cyberattaque-qui-paralyse-l-une-de-ses-plateformes-de-mise-a-disposition-des-depeches-et-des-images_6815596_3236.html",
-"summary": "L’AFP a dit, jeudi soir, ne disposer « d’aucun élément sur l’identité des auteurs » de cette attaque. AFP Forum, l’un de ses principaux sites, est inaccessible.",
-"source": "Le Monde – Pixels",
-"date": "2026-11-26T19:38:05+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-27T06:45:26+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "8141dee0faaeb597",
-"title": "Données de santé : la Cour des comptes déplore l’absence de stratégie nationale",
-"link": "https://next.ink/270315/donnees-de-sante-la-cour-des-comptes-deplore-labsence-de-strategie-nationale/",
-"summary": "La Cour des comptes constate dans un rapport la multiplication des entrepôts de données de santé hospitaliers « sans véritable cohérence territoriale ».",
-"source": "Next",
-"date": "2026-11-26T19:00:00+00:00",
-"topics": [
-"sante"
-],
-"natures": [],
-"added": "2026-11-27T06:45:26+00:00",
-"official": false,
-"lang": "fr"
 }
 ]

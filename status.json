@@ -32,7 +32,7 @@
 {
 "name": "Sénat – Textes",
 "ok": true,
-"items": 46,
+"items": 42,
 "new": 0
 },
 {
@@ -170,7 +170,13 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 74,
+"items": 26,
+"new": 1
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 100,
 "new": 0
 },
 {
@@ -182,19 +188,13 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 24,
+"items": 60,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 6,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 6,
+"items": 8,
 "new": 0
 },
 {
@@ -206,13 +206,13 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 22,
+"items": 21,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 9,
+"items": 8,
 "new": 0
 }
 ]
