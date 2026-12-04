@@ -75,7 +75,7 @@
 "name": "DSIH",
 "ok": true,
 "items": 30,
-"new": 0
+"new": 1
 },
 {
 "name": "Legalis",
@@ -141,7 +141,7 @@
 "name": "ZDNet France",
 "ok": true,
 "items": 50,
-"new": 1
+"new": 0
 },
 {
 "name": "Le Monde Informatique – Sécurité",
@@ -164,14 +164,14 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 29,
+"items": 100,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 26,
-"new": 1
+"items": 73,
+"new": 0
 },
 {
 "name": "Google Actualités",
@@ -188,13 +188,13 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 60,
+"items": 25,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 8,
+"items": 16,
 "new": 0
 },
 {
