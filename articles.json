@@ -1,5 +1,40 @@
 [
 {
+"id": "47bf1304c983de9e",
+"title": "Opération Lotus, anatomie d’une fausse fuite de données",
+"link": "https://www.zataz.com/operation-lotus-anatomie-dune-fausse-fuite-de-donnees/",
+"summary": "Opération Lotus de ZATAZ révèle comment une fausse fuite de données passe des forums pirates aux alertes sur X.",
+"source": "ZATAZ",
+"date": "2026-12-05T12:28:06+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-05T14:43:59+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "cc28d0070c62a745",
+"title": "BrixHub, trois mises en examen pour des données volées",
+"link": "https://www.zataz.com/brixhub-trois-mises-en-examen-pour-des-donnees-volees/",
+"summary": "Affaire BrixHub : trois mises en examen. Les enquêtes de ZATAZ éclairent les usages des lookups et le risque de doxxing.",
+"source": "ZATAZ",
+"date": "2026-12-05T08:56:13+00:00",
+"topics": [
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-05T14:43:59+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "524e2ebfc0379675",
 "title": "G.SKILL website hacked to distribute malware in software downloads",
 "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
@@ -1787,20 +1822,5 @@
 "added": "2026-11-28T16:29:19+00:00",
 "official": false,
 "lang": "en"
-},
-{
-"id": "4db1e1c838b9c1b0",
-"title": "Santé des femmes : dans « C’est dans votre tête », Salomé Saqué dévoile son dossier médical pour faire évoluer leur prise en charge",
-"link": "http://www.lequotidiendumedecin.fr/sante-societe/sante-des-femmes-dans-cest-dans-votre-tete-salome-saque-devoile-son-dossier-medical-pour-faire",
-"summary": "Dans son dernier livre, C'est dans votre tête, la journaliste Salomé Saqué revient sur son propre parcours médical et sur la longue errance diagnostique qui l'a marquée.",
-"source": "Le Quotidien du médecin",
-"date": "2026-11-28T09:00:00+00:00",
-"topics": [
-"sante"
-],
-"natures": [],
-"added": "2026-12-04T22:45:10+00:00",
-"official": false,
-"lang": "fr"
 }
 ]

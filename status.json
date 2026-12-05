@@ -31,8 +31,9 @@
 },
 {
 "name": "Sénat – Textes",
-"ok": false,
-"error": "<urlopen error [Errno 101] Network is unreachable>"
+"ok": true,
+"items": 44,
+"new": 0
 },
 {
 "name": "CERT-FR – Alertes",
@@ -152,7 +153,7 @@
 "name": "ZATAZ",
 "ok": true,
 "items": 10,
-"new": 0
+"new": 2
 },
 {
 "name": "BleepingComputer",
@@ -169,7 +170,7 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 77,
+"items": 79,
 "new": 0
 },
 {
@@ -193,19 +194,19 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 14,
+"items": 16,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 1,
+"items": 2,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 24,
+"items": 23,
 "new": 0
 },
 {
