@@ -1807,20 +1807,5 @@
 "added": "2026-11-28T16:29:19+00:00",
 "official": false,
 "lang": "fr"
-},
-{
-"id": "2607e0272e790e8e",
-"title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-"link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-"summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware.",
-"source": "BleepingComputer",
-"date": "2026-11-28T15:32:49+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-28T16:29:19+00:00",
-"official": false,
-"lang": "en"
 }
 ]
