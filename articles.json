@@ -1,5 +1,20 @@
 [
 {
+"id": "af6bbfa027ecd5ce",
+"title": "FBI urges automated defenses against AI-powered cyberattacks",
+"link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+"summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks.",
+"source": "BleepingComputer",
+"date": "2026-12-06T17:23:14+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-06T18:57:48+00:00",
+"official": false,
+"lang": "en"
+},
+{
 "id": "3873e33ee28e048a",
 "title": "Monash IVF data breach exposes fertility, patient data",
 "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
