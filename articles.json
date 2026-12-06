@@ -1,5 +1,22 @@
 [
 {
+"id": "3873e33ee28e048a",
+"title": "Monash IVF data breach exposes fertility, patient data",
+"link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+"summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients.",
+"source": "BleepingComputer",
+"date": "2026-12-06T15:13:25+00:00",
+"topics": [
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-06T15:58:41+00:00",
+"official": false,
+"lang": "en"
+},
+{
 "id": "5426ef989597f3ab",
 "title": "Convaincre ou manipuler ? L'éthique du numérique à l'épreuve des urnes, le 16 novembre à la CNIL",
 "link": "https://linc.cnil.fr/convaincre-ou-manipuler-lethique-du-numerique-lepreuve-des-urnes-le-16-novembre-la-cnil",
@@ -913,6 +930,21 @@
 "added": "2026-12-02T09:15:32+00:00",
 "official": false,
 "lang": "en"
+},
+{
+"id": "7f5d7bb2d15492a0",
+"title": "Entretien - Sarah Lacoche : « il faut aller au bout de l’application du DSA » pour réguler les plateformes de e-commerce",
+"link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPam90SDBfRDZMTnJ5MkhFMkVIdEljd3hvdFowWGV5aU12S1NiZmRlUUV0ZzFkNnVmX0VIay1JX05fRFBSM0duTHhFNWxNejBZQXpEdUFqdTV4X0RNdXVOYm9HWWdURjZNcWFtZm5rM2dYVWZJT051ZlRUOHJzSDJNVU9QMFR0SkNaUllGTDRHemxpVms5YUt3WEI1ZWRJZ1B6QTZkUXZscHBOYVI1ODRDbkl6dllRSmtFMUltR1BHSDhwSUVyeWthWFFBR0w3NjBOZUhyMWVEZzR2THBER2ZLOWdBdw?oc=5",
+"summary": "",
+"source": "Contexte",
+"date": "2026-12-02T08:00:00+00:00",
+"topics": [
+"numerique"
+],
+"natures": [],
+"added": "2026-12-06T15:58:41+00:00",
+"official": false,
+"lang": "fr"
 },
 {
 "id": "b7a1dbc4e4c3d894",
