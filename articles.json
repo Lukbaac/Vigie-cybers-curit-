@@ -1747,35 +1747,5 @@
 "added": "2026-11-30T16:41:04+00:00",
 "official": true,
 "lang": "fr"
-},
-{
-"id": "efd756497fadcc75",
-"title": "Webz.io launches self-service dark web APIs with free monthly credits",
-"link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
-"summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations.",
-"source": "BleepingComputer",
-"date": "2026-11-29T14:20:29+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-11-29T16:27:36+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "e24cbc066e9b3192",
-"title": "« Les lunettes connectées posent une véritable question d’atteinte à la vie privée » : pourquoi ces objets inquiètent",
-"link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNSGJnMlZiWXV1Q1RCRGlwT2lUUFRMR2xLaGp0VFJTZmNNVzhCNE5STUVjbXhYUTRWRllVQW1Qb2VKcXJBcXRxV3FMaDQwQ1FwWmZzV21jeFA5dmpIRGRoOU45QlNsTFFObUs3NkZyUFY2RjBPN0ZORGRpRV9SdjJWdVhxSkoxQWdyVjFKanh6U1JmTS1lencta3Z2anhOYlUxcFJ5aXVmczJTc29yNlkwNWZPOG5VOXZWS2ZZTjZ6R1F1ZS1BSXgtRkZpaC1ESDZSWWYtdjlHYlBvY2J0eDVNYlhkS2ZhSk9tZnZRc0tKX01US2tWNlliY3pnQ0Q2aWhSLXVCUjI5XzNUbGVfR0phS2c0bw?oc=5",
-"summary": "",
-"source": "Ouest-France",
-"date": "2026-11-29T05:45:19+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-11-29T06:37:47+00:00",
-"official": false,
-"lang": "fr"
 }
 ]
