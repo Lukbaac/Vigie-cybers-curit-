@@ -1,5 +1,110 @@
 [
 {
+"id": "ad298c34a650bc96",
+"title": "Anthropic et OpenAI accélèrent leur migration post-quantique après des découvertes cryptographiques",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-et-openai-accelerent-leur-migration-post-quantique-apres-des-decouvertes-cryptographiques",
+"summary": "Grâce à des modèles d'IA encore inédits, Anthropic et OpenAI affirment avoir découvert, indépendamment, des faiblesses dans les fondements mathématiques de certains mécanismes cryptographiques.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-07T08:00:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-07T08:12:19+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "dd9531ad2d5cfbe3",
+"title": "Standard Chartered suspend ses services bancaires en ligne pour renforcer sa cybersécurité",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/standard-chartered-suspend-ses-services-bancaires-en-ligne-pour-renforcer-sa-cybersecurite",
+"summary": "La banque britannique Standard Chartered a temporairement interrompu ses services bancaires numériques dans plusieurs pays d'Asie, d'Afrique et du Moyen-Orient afin de déployer des mesures de sécurité supplémentaires.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-07T07:45:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-07T08:12:19+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "47bee16d935baa8b",
+"title": "☕️ Bruxelles pourrait enquêter sur OpenAI et Anthropic après les attaques de leurs agents IA",
+"link": "https://next.ink/brief-article/bruxelles-pourrait-enqueter-sur-openai-et-anthropic-apres-les-attaques-de-leurs-agents-ia/",
+"summary": "Les incidents ayant agité le petit monde de l’IA cet été, durant lesquels des agents IA ont attaqué des plateformes et des organisations, n’ont pas laissé la Commission européenne indifférente.",
+"source": "Next",
+"date": "2026-12-07T07:42:33+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-07T08:12:19+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "4db34a6fbcfcfd1f",
+"title": "Microsoft 365 : une campagne de phishing compromet 305 organisations",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-365-une-campagne-de-phishing-compromet-305-organisations",
+"summary": "Une campagne de phishing ciblant Microsoft 365 a conduit à 468 enregistrements frauduleux d'appareils dans Microsoft Entra ID en novembre 2026.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-07T07:30:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-07T08:12:19+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "76a07d1dce92d0fe",
+"title": "Artex aurait été utilisé pour pirater des systèmes de la CIA et du FBI",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-aurait-ete-utilise-pour-pirater-des-systemes-de-la-cia-et-du-fbi",
+"summary": "Des cyberattaquants liés à la Chine auraient exploité le framework d'IA agentique Artex pour compromettre plusieurs systèmes informatiques gouvernementaux américains, notamment ceux utilisés par la CIA, le FBI et le département de l'Agriculture.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-07T07:20:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-07T08:12:19+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "6a77d523659b3097",
+"title": "Binance engage 10 M$ pour préparer les cryptomonnaies au risque quantique",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/binance-engage-10-m-pour-preparer-les-cryptomonnaies-au-risque-quantique",
+"summary": "Binance lance un programme d'au moins 10 M$ pour financer la recherche et les outils nécessaires à la migration des blockchains vers la cryptographie post-quantique.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-07T07:00:01+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-07T08:12:19+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "632a4ed62d67f466",
+"title": "☕️ WhatsApp active les discussions de groupe avec les messageries tierces dans l’UE",
+"link": "https://next.ink/brief-article/whatsapp-active-les-discussions-de-groupe-avec-les-messageries-tierces-dans-lue/",
+"summary": "Depuis fin 2025, WhatsApp s’est ouvert aux autres messageries en Europe. Cela fait partie des obligations réglementaires liées au règlement sur les marchés numériques (DMA) ; Meta fait bien sûr partie du club des contrôleurs d’accès, et WhatsApp est considéré comme un « service de plateforme essentiel ».",
+"source": "Next",
+"date": "2026-12-07T06:46:17+00:00",
+"topics": [
+"numerique"
+],
+"natures": [],
+"added": "2026-12-07T08:12:19+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "af6bbfa027ecd5ce",
 "title": "FBI urges automated defenses against AI-powered cyberattacks",
 "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
@@ -1669,126 +1774,6 @@
 "date": "2026-11-30T09:49:51+00:00",
 "topics": [
 "sante"
-],
-"natures": [],
-"added": "2026-11-30T16:41:04+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "dfd52c1847329212",
-"title": "Anthropic, pourquoi sa faille post-quantique ne casse pas le chiffrement RSA",
-"link": "https://www.zdnet.fr/actualites/anthropic-pourquoi-sa-faille-post-quantique-ne-casse-pas-le-chiffrement-rsa-508941.htm#xtor=RSS-1",
-"summary": "Anthropic s'apprête à publier une annonce sur la sécurité du chiffrement post-quantique. Loin des rumeurs d'un cassage de l'algorithme RSA-2048, cette découverte cible les standards censés protéger les entreprises contre les futurs ordinateurs quantiques.",
-"source": "ZDNet France",
-"date": "2026-11-30T08:11:19+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-01T07:54:45+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "a274e6da5ec699f2",
-"title": "Commission accepts Meta’s commitments under the DSA to simplify reporting illegal content and challenging content moderation",
-"link": "https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging",
-"summary": "The European Commission secured commitments from Meta to empower EU users of Instagram and Facebook with easily accessible notice-and-action mechanisms and internal complaints handling systems, as required by the Digital Services Act (DSA).",
-"source": "Commission européenne – Numérique",
-"date": "2026-11-30T08:11:00+00:00",
-"topics": [
-"numerique"
-],
-"natures": [],
-"added": "2026-11-30T11:49:35+00:00",
-"official": true,
-"lang": "en"
-},
-{
-"id": "18aa0f860928e1f4",
-"title": "Cybersecurity Act : l’UE renoncerait à classer la Chine parmi les pays à risque",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurity-act-l-ue-renoncerait-a-classer-la-chine-parmi-les-pays-a-risque",
-"summary": "Les États membres de l’Union européenne auraient renoncé à désigner des pays tiers présentant un risque pour la cybersécurité dans le cadre de la révision du Cybersecurity Act.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-11-30T08:00:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-30T08:11:42+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "db786389d1561321",
-"title": "Artex : 8 choses à savoir sur l'IA agentique qui accélère les cyberattaques",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-8-choses-a-savoir-sur-l-ia-agentique-qui-accelere-les-cyberattaques",
-"summary": "Moins de trois heures pour obtenir des privilèges élevés, jusqu'à 1 500 dollars de frais d'IA pour certaines campagnes : le framework open source Artex accélère les opérations offensives.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-11-30T07:30:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-30T08:11:42+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "5808e1b829ea8cec",
-"title": "Laurent Galvani, Fidens by TVH Consulting : Cyber Monday : quand les collaborateurs deviennent la première ligne de défense face aux cybermenaces",
-"link": "https://www.zdnet.fr/tribune/laurent-galvani-fidens-by-tvh-consulting-cyber-monday-quand-les-collaborateurs-deviennent-la-premiere-ligne-de-defense-face-aux-cybermenaces-508639.htm#xtor=RSS-1",
-"summary": "Si le Cyber Monday fait le bonheur des acheteurs, il ouvre aussi une brèche dans l'entreprise : phishing chirurgical, fraude au virement, usurpation d'identité.",
-"source": "ZDNet France",
-"date": "2026-11-30T05:11:34+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-30T16:41:04+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "65f84aca9fe11c40",
-"title": "Piratage du CHU de Bordeaux : 30 Go de données exfiltrées",
-"link": "https://www.zdnet.fr/actualites/piratage-du-chu-de-bordeaux-30-go-de-donnees-exfiltrees-508915.htm#xtor=RSS-1",
-"summary": "Un nouveau gang vient de viser cet établissement de santé, les cybercriminels de « Scarlettgroup ». Six jours après l’intrusion malveillante repérée le 23 novembre, le CHU de Bordeaux vient de faire les comptes.",
-"source": "ZDNet France",
-"date": "2026-11-30T02:11:05+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-30T16:41:04+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "063738dfb8407fa7",
-"title": "DMP : Atos prend les commandes",
-"link": "https://dsih.fr/articles/6482/dmp-atos-prend-les-commandes",
-"summary": "Le groupement mené par Atos a terminé la reprise technique du Dossier médical partagé et son intégration au socle de Mon espace santé.",
-"source": "DSIH",
-"date": "2026-11-30T00:00:00+00:00",
-"topics": [
-"sante"
-],
-"natures": [],
-"added": "2026-11-30T11:49:35+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "e12a9abea7bde5cb",
-"title": "Bulletin d'actualité CERTFR-2026-ACT-050 (30 novembre 2026)",
-"link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-050/",
-"summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités.",
-"source": "CERT-FR – Actualités",
-"date": "2026-11-30T00:00:00+00:00",
-"topics": [
-"cyber"
 ],
 "natures": [],
 "added": "2026-11-30T16:41:04+00:00",

@@ -31,9 +31,8 @@
 },
 {
 "name": "Sénat – Textes",
-"ok": true,
-"items": 41,
-"new": 0
+"ok": false,
+"error": "<urlopen error [Errno 101] Network is unreachable>"
 },
 {
 "name": "CERT-FR – Alertes",
@@ -123,7 +122,7 @@
 "name": "Next",
 "ok": true,
 "items": 50,
-"new": 0
+"new": 2
 },
 {
 "name": "LeMagIT",
@@ -146,8 +145,8 @@
 {
 "name": "Le Monde Informatique – Sécurité",
 "ok": true,
-"items": 49,
-"new": 0
+"items": 50,
+"new": 5
 },
 {
 "name": "ZATAZ",
@@ -188,7 +187,7 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 40,
+"items": 52,
 "new": 0
 },
 {
@@ -206,7 +205,7 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 24,
+"items": 21,
 "new": 0
 },
 {
