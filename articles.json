@@ -1,5 +1,163 @@
 [
 {
+"id": "cfee0fa1eeb2844b",
+"title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+"link": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+"summary": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware.",
+"source": "BleepingComputer",
+"date": "2026-12-07T15:00:10+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-07T17:35:46+00:00",
+"official": false,
+"lang": "en"
+},
+{
+"id": "fb6894c29aa39b46",
+"title": "Les cyberattaques paralysent les usines et perturbent les opérations financières en Asie",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-cyberattaques-paralysent-les-usines-et-perturbent-les-operations-financieres-en-asie",
+"summary": "En Corée du Sud, LG Energy Solution a suspendu la production de ses quinze usines dans le monde à la suite d'une cyberattaque.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-07T13:18:58+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-07T17:35:46+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "c6a2f8f38b4f826e",
+"title": "DoorDash piraté avec l’aide de l’IA, des données clients dérobées",
+"link": "https://www.zataz.com/doordash-pirate-avec-laide-de-lia-des-donnees-clients-derobees/",
+"summary": "DoorDash a révélé le 3 décembre 2026 une fuite de données touchant des clients de sa plateforme de livraison. Selon l’entreprise, les pirates ont utilisé des outils automatisés d’intelligence artificielle pour accéder à ses systèmes.",
+"source": "ZATAZ",
+"date": "2026-12-07T12:45:03+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-07T17:35:46+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "da5c68d2be87bcc4",
+"title": "Handala revendique le piratage de prisons américaines",
+"link": "https://www.zataz.com/handala-revendique-le-piratage-de-prisons-americaines/",
+"summary": "Au Texas, en Oklahoma et dans l’Iowa, des responsables pénitentiaires ont confirmé l’affichage de menaces à la bombe sur des appareils confiés aux détenus.",
+"source": "ZATAZ",
+"date": "2026-12-07T11:52:22+00:00",
+"topics": [
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-07T17:35:46+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "317c5bc42a3224ef",
+"title": "Finance : peut-on vraiment confier son compte bancaire à une IA ?",
+"link": "https://www.zdnet.fr/actualites/finance-peut-on-vraiment-confier-son-compte-bancaire-a-une-ia-509363.htm#xtor=RSS-1",
+"summary": "Les transactions bancaires seront bientôt réalisées par des agents IA. Mais entre risques de fuite de données, hallucinations et détournement des autorisations, cette nouvelle forme d’automatisation soulève d’importants enjeux de cybersécurité.",
+"source": "ZDNet France",
+"date": "2026-12-07T10:12:55+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-07T17:35:46+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "c2e8f0e879f61f13",
+"title": "Assistant IA de Doctolib : pour en profiter, il faudra consentir",
+"link": "https://www.zdnet.fr/actualites/assistant-ia-de-doctolib-pour-en-profiter-il-faudra-consentir-509319.htm#xtor=RSS-1",
+"summary": "Doctolib revoit le recueil du consentement des utilisateurs pour manipuler leurs données de santé. Deux consentements sont demandés, dont l'un permettant d'accéder au futur assistant IA de la société.",
+"source": "ZDNet France",
+"date": "2026-12-07T10:12:12+00:00",
+"topics": [
+"sante"
+],
+"natures": [],
+"added": "2026-12-07T17:35:46+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "b234866ad17379e4",
+"title": "Microsoft Exchange : une faille zero-day critique activement exploitée",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-exchange-une-faille-zero-day-critique-activement-exploitee",
+"summary": "Microsoft a confirmé l’exploitation active d’une vulnérabilité critique dans l’interface de messagerie web de ses serveurs Exchange.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-07T09:12:29+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-07T17:35:46+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "22ebd1194704cdef",
+"title": "Un pirate revendique 29 publications de données « made in France » !",
+"link": "https://www.zataz.com/un-pirate-revendique-29-publications-de-donnees-made-in-france/",
+"summary": "Les annonces attribuées à ce pirate informatique repéré par ZATAZ cumulent 1 956 800 entrées revendiquées via 26 entreprises victimes et environ 26,94 Go de fichiers dont la taille est renseignée par le cybercriminel.",
+"source": "ZATAZ",
+"date": "2026-12-07T08:57:04+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-07T17:35:46+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "c5d9780466d367d9",
+"title": "☕️ Microsoft alerte sur une faille XSS au niveau d’Outlook Web Access (OWA)",
+"link": "https://next.ink/brief-article/microsoft-alerte-sur-une-faille-xss-au-niveau-doutlook-web-access-owa/",
+"summary": "Microsoft a dévoilé dimanche l’existence d’une vulnérabilité (CVE-2026-145693, notée à 9,3 sur l’échelle CVSS) affectant Outlook Web Access (OWA) pour les boîtes associées à Exchange Server Subscription Edition.",
+"source": "Next",
+"date": "2026-12-07T08:35:51+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-07T17:35:46+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "4a2a9a66590b206e",
+"title": "Google et Mozilla accélèrent l'abandon de P-256 après l'alerte de la NSA",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-et-mozilla-accelerent-l-abandon-de-p-256-apres-l-alerte-de-la-nsa",
+"summary": "Google et Mozilla accélèrent leur transition cryptographique après les avertissements de la NSA sur de récentes avancées en cryptanalyse.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-07T08:15:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-07T17:35:46+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "ad298c34a650bc96",
 "title": "Anthropic et OpenAI accélèrent leur migration post-quantique après des découvertes cryptographiques",
 "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-et-openai-accelerent-leur-migration-post-quantique-apres-des-decouvertes-cryptographiques",
@@ -101,6 +259,102 @@
 ],
 "natures": [],
 "added": "2026-12-07T08:12:19+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "2932e8781b882bd2",
+"title": "6 paramètres de sécurité de l'iPhone à activer dès que possible sous iOS 27, surtout si vous partez en voyage",
+"link": "https://www.zdnet.fr/actualites/6-parametres-de-securite-de-liphone-a-activer-des-que-possible-sous-ios-27-surtout-si-vous-partez-en-voyage-509416.htm#xtor=RSS-1",
+"summary": "La mise à jour iOS 27 d'Apple propose de nouvelles fonctionnalités pour protéger vos données personnelles, éviter les arnaques et vous prémunir contre le vol de votre appareil.",
+"source": "ZDNet France",
+"date": "2026-12-07T04:12:51+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [],
+"added": "2026-12-07T17:35:46+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "be76ac0343f8c45f",
+"title": "Cyberattaque des frigos : la France aurait riposté contre l'Iran, Paris dément",
+"link": "https://www.zdnet.fr/actualites/cyberattaque-des-frigos-la-france-aurait-riposte-contre-liran-paris-dement-509409.htm#xtor=RSS-1",
+"summary": "La France aurait mené une opération cyber secrète contre des infrastructures télécoms et énergétiques iraniennes sur l'île de Qeshm, trois semaines après le sabotage des réfrigérateurs de supermarchés.",
+"source": "ZDNet France",
+"date": "2026-12-07T03:12:40+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-07T17:35:46+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "47a640ae6b8ddb7c",
+"title": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
+"summary": "Le 06 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-145693 affectant Exchange Server Subscription Edition RTM.",
+"source": "CERT-FR – Alertes",
+"date": "2026-12-07T00:00:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [
+"Alerte"
+],
+"added": "2026-12-07T17:35:46+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "fac54ced4ba75faa",
+"title": "Bulletin d'actualité CERTFR-2026-ACT-051 (07 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-051/",
+"summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités.",
+"source": "CERT-FR – Actualités",
+"date": "2026-12-07T00:00:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-07T17:35:46+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "2006c63d2192dd3d",
+"title": "Cyberattaque du CHU de Bordeaux : près de quatre millions de personnes concernées par une fuite de données",
+"link": "https://dsih.fr/articles/6495/cyberattaque-du-chu-de-bordeaux-pres-de-quatre-millions-de-personnes-concernees-par-une-fuite-de-donnees",
+"summary": "Le CHU de Bordeaux a confirmé, vendredi 4 décembre, la publication sur le dark web de données issues de son dossier patient informatisé (DPI).",
+"source": "DSIH",
+"date": "2026-12-07T00:00:00+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-07T17:35:46+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "49f1d9a7ea3b18f7",
+"title": "HOP’EN 2 : 103 millions d’euros pour quelles priorités numériques à l’hôpital ?",
+"link": "https://dsih.fr/articles/6494/hopen-2-103-millions-deuros-pour-quelles-priorites-numeriques-a-lhopital",
+"summary": "Publiée au Bulletin officiel ce 7 décembre, la troisième et dernière circulaire tarifaire de 2026 consacre près de 103 millions d’euros au programme HOP’EN 2.",
+"source": "DSIH",
+"date": "2026-12-07T00:00:00+00:00",
+"topics": [
+"sante"
+],
+"natures": [],
+"added": "2026-12-07T17:35:46+00:00",
 "official": false,
 "lang": "fr"
 },
@@ -736,6 +990,21 @@
 ],
 "natures": [],
 "added": "2026-12-03T17:30:59+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "749e309d71c6b75e",
+"title": "Les États-Unis sonnent l’alerte générale sur le chiffrement… sans dire pourquoi",
+"link": "https://next.ink/271829/les-etats-unis-sonnent-lalerte-generale-sur-le-chiffrement-sans-dire-pourquoi/",
+"summary": "Entreprises privées et institutions publiques des États-Unis s’unissent pour mettre en garde contre les avancées de l’IA sur la cybersécurité et…",
+"source": "Next",
+"date": "2026-12-03T10:52:54+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-07T17:35:46+00:00",
 "official": false,
 "lang": "fr"
 },
@@ -1613,171 +1882,18 @@
 "lang": "fr"
 },
 {
-"id": "2d0c3e9dfeeb6207",
-"title": "☕️ Flock : partenariat de Stockholm entre presse et IA",
-"link": "https://next.ink/brief-article/flock-partenariat-de-stockholm-entre-presse-et-ia/",
-"summary": "La fin de vie pour la presse ressemble-t-elle à une sédation profonde et indolore ? Une solution à un problème insoluble qui ne manquera pas de cachets.",
-"source": "Next",
-"date": "2026-11-30T16:55:21+00:00",
-"topics": [
-"sante"
-],
-"natures": [],
-"added": "2026-11-30T17:45:06+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "43b959ff29434965",
-"title": "Ransomware : un affidé Rhysida s'est également mis à l'IA",
-"link": "https://www.lemagit.fr/actualites/366655545/Ransomware-un-affide-Rhysida-sest-egalement-mis-a-lIA",
-"summary": "Le nombre d'enseignes de rançongiciels dont des affidés utilisent l'IA pour conduire leurs attaques continue de progresser.",
-"source": "LeMagIT",
-"date": "2026-11-30T16:53:00+00:00",
+"id": "6c2b20e168ed8071",
+"title": "Le CHU de Bordeaux victime d'une cyberattaque, des données médicales exfiltrées",
+"link": "http://www.lequotidiendumedecin.fr/hopital/le-chu-de-bordeaux-victime-dune-cyberattaque-des-donnees-medicales-exfiltrees",
+"summary": "Le CHU de Bordeaux a été hacké le 23 novembre, a indiqué l'établissement dans un communiqué. Selon le site spécialisé FrenchBreaches, le groupe cybercriminel aurait extorqué des informations médicales, ce que ne précise pas l'hôpital, qui « poursuit ses investigations ».",
+"source": "Le Quotidien du médecin",
+"date": "2026-11-30T17:37:18+00:00",
 "topics": [
 "cyber"
 ],
 "natures": [],
-"added": "2026-12-01T07:54:45+00:00",
+"added": "2026-12-07T17:35:46+00:00",
 "official": false,
-"lang": "fr"
-},
-{
-"id": "6a898b30e6760f97",
-"title": "Numérique, données et cybersécurité : quels textes européens s'appliquent vraiment à votre entreprise ? Par Valérie Chazaud, Avocate.",
-"link": "https://www.village-justice.com/articles/quels-textes-europeens-appliquent-vraiment-votre-entreprise,60336.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
-"summary": "Huit textes européens sur le numérique, les données et la cybersécurité s'appliquent par étapes aux entreprises.",
-"source": "Village de la Justice",
-"date": "2026-11-30T16:41:04+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-30T16:41:04+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "852a324e96efe69b",
-"title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-"link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-"summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites.",
-"source": "BleepingComputer",
-"date": "2026-11-30T16:20:14+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-30T16:41:04+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "ea9bf7b90686fa99",
-"title": "Meta simplifie le signalement de contenus illégaux pour échapper à une sanction européenne",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/meta-simplifie-le-signalement-de-contenus-illegaux-pour-echapper-a-une-sanction-europeenne",
-"summary": "Facebook et Instagram vont réduire à deux clics l'accès aux outils de signalement de contenus illicites dans l'Union européenne.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-11-30T16:06:08+00:00",
-"topics": [
-"cyber"
-],
-"natures": [
-"Sanction"
-],
-"added": "2026-11-30T16:41:04+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "7c93db7035e663fe",
-"title": "pCloud Pass victime d'une cyberattaque, des données utilisateurs exposées",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/pcloud-pass-victime-d-une-cyberattaque-des-donnees-utilisateurs-exposees",
-"summary": "L'éditeur suisse pCloud a confirmé une intrusion visant son gestionnaire de mots de passe, après des alertes de connexions inhabituelles reçues par plusieurs utilisateurs.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-11-30T14:28:18+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-30T16:41:04+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "f1773ac28c229fe7",
-"title": "Cyberattaque au CHU de Bordeaux : 30 Go de données volés",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-au-chu-de-bordeaux-30-go-de-donnees-voles",
-"summary": "Le CHU de Bordeaux a été victime d'une intrusion informatique détectée le 23 novembre. Selon les premières investigations, près de 30 Go de données ont été consultés et exfiltrés, dont une partie provient du dossier patient informatisé.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-11-30T14:09:17+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-11-30T16:41:04+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "e431f48221a18cf9",
-"title": "Identité numérique : Docaposte lance Wallet Ready",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/identite-numerique-docaposte-lance-wallet-ready",
-"summary": "Disponible dès maintenant, cette plateforme permet de vérifier et d'émettre des attestations certifiées, en prévision de l'entrée en vigueur des nouvelles obligations européennes à partir de décembre 2026.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-11-30T12:52:19+00:00",
-"topics": [
-"numerique",
-"cyber"
-],
-"natures": [],
-"added": "2026-11-30T16:41:04+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "514c8d31a84d3c77",
-"title": "Quand la cyberattaque commence dans les systèmes industriels",
-"link": "https://www.lemagit.fr/actualites/366655567/Quand-la-cyberattaque-commence-dans-les-systemes-industriels",
-"summary": "Un cybercriminel associé à l’enseigne de ransomware Booba Project a commencé par s’infiltrer dans le réseau de contrôle de l’eau d’une ville, avant de remonter à ses systèmes d’information.",
-"source": "LeMagIT",
-"date": "2026-11-30T12:40:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-01T07:54:45+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "4b5d5f72d745322e",
-"title": "Comment Arquus prépare le déploiement de son ERP sur un cloud souverain",
-"link": "https://www.lemagit.fr/actualites/366655582/Comment-Arquus-prepare-le-deploiement-de-son-ERP-sur-un-cloud-souverain",
-"summary": "L’industriel de la défense ne pouvait pas attendre S3NS et Bleu pour lancer son projet d’ERP hébergé dans un environnement SecNumCloud.",
-"source": "LeMagIT",
-"date": "2026-11-30T10:14:00+00:00",
-"topics": [
-"numerique"
-],
-"natures": [],
-"added": "2026-11-30T16:41:04+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "4ff5998eb8095e06",
-"title": "Certification périodique : le Cnom salue l’ouverture de Ma Certif’ Pro Santé",
-"link": "https://www.conseil-national.medecin.fr/publications/communiques-presse/certification-periodique-cnom-salue-louverture-certif-pro-sante",
-"summary": "Le Conseil national de l’Ordre des médecins salue l’ouverture du téléservice Ma Certif’ Pro Santé, qui constitue une étape importante dans la mise en œuvre concrète de la certification périodique des médecins.",
-"source": "Conseil national de l'Ordre des médecins",
-"date": "2026-11-30T09:49:51+00:00",
-"topics": [
-"sante"
-],
-"natures": [],
-"added": "2026-11-30T16:41:04+00:00",
-"official": true,
 "lang": "fr"
 }
 ]
