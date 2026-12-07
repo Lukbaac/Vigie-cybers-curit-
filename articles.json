@@ -359,6 +359,23 @@
 "lang": "fr"
 },
 {
+"id": "aed2d28d20a6af93",
+"title": "Liberty Mutual investigates data breach after hackers email customers",
+"link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+"summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information.",
+"source": "BleepingComputer",
+"date": "2026-12-06T21:01:30+00:00",
+"topics": [
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-07T20:16:12+00:00",
+"official": false,
+"lang": "en"
+},
+{
 "id": "af6bbfa027ecd5ce",
 "title": "FBI urges automated defenses against AI-powered cyberattacks",
 "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
@@ -1784,116 +1801,5 @@
 "added": "2026-12-01T07:54:45+00:00",
 "official": false,
 "lang": "en"
-},
-{
-"id": "27fa8715511d346a",
-"title": "Grenoble : un accès à un pare-feu Fortinet mis en vente",
-"link": "https://www.zataz.com/grenoble-un-acces-a-un-pare-feu-fortinet-mis-en-vente/",
-"summary": "Un pirate informatique vend des accès Fortinet et revendique plusieurs intrusions, dont deux entreprises françaises.",
-"source": "ZATAZ",
-"date": "2026-11-30T19:43:35+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-01T07:54:45+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "4437ee80bc19d63b",
-"title": "Cyberattaque en Tchéquie : trois services publics suspendus",
-"link": "https://www.zataz.com/cyberattaque-en-tchequie-trois-services-publics-suspendus/",
-"summary": "Les autorités tchèques ont temporairement désactivé trois plateformes numériques gouvernementales après la détection d’une tentative de cyberattaque, le 29 novembre 2026.",
-"source": "ZATAZ",
-"date": "2026-11-30T19:07:09+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-01T07:54:45+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "960e769c2e0cd121",
-"title": "CHU de Bordeaux : le pirate diffuse les données volées",
-"link": "https://www.zataz.com/chu-de-bordeaux-le-pirate-diffuse-les-donnees-volees/",
-"summary": "ScarlettGroup annonce la divulgation des données dérobées au CHU de Bordeaux. Le pirate revendique près de quatre millions de fiches patients et conteste le bilan officiel.",
-"source": "ZATAZ",
-"date": "2026-11-30T18:39:56+00:00",
-"topics": [
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-12-01T07:54:45+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "3d8affc7ef65e927",
-"title": "Cyberattaque à la DSAC, fuite de données de paiement",
-"link": "https://www.zataz.com/cyberattaque-a-la-dsac-fuite-de-donnees-de-paiement/",
-"summary": "Cyberattaque du portail DSAC en novembre 2026. Des données d’usagers, de commandes et de cartes partielles ont fuité.",
-"source": "ZATAZ",
-"date": "2026-11-30T18:20:08+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-12-01T07:54:45+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "ea66797e724f1027",
-"title": "Alabama, le portail des retraites coupé par précaution",
-"link": "https://www.zataz.com/alabama-le-portail-des-retraites-coupe-par-precaution/",
-"summary": "Les Retirement Systems of Alabama (RSA) ont détecté une tentative de cyberattaque tôt le lundi 30 novembre 2026.",
-"source": "ZATAZ",
-"date": "2026-11-30T18:00:12+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-01T07:54:45+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "f252eb66381e0d7e",
-"title": "Identité numérique : l’atelier ZATAZ avec 3 600 élèves",
-"link": "https://www.zataz.com/identite-numerique-latelier-zataz-avec-3-600-eleves/",
-"summary": "Un cadeau dans un jeu vidéo, une vidéo virale, un compte piraté. Avec plus de 3 600 élèves, ZATAZ a travaillé sur les décisions qui changent la suite.",
-"source": "ZATAZ",
-"date": "2026-11-30T17:39:36+00:00",
-"topics": [
-"numerique",
-"cyber"
-],
-"natures": [],
-"added": "2026-11-30T17:45:06+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "6c2b20e168ed8071",
-"title": "Le CHU de Bordeaux victime d'une cyberattaque, des données médicales exfiltrées",
-"link": "http://www.lequotidiendumedecin.fr/hopital/le-chu-de-bordeaux-victime-dune-cyberattaque-des-donnees-medicales-exfiltrees",
-"summary": "Le CHU de Bordeaux a été hacké le 23 novembre, a indiqué l'établissement dans un communiqué. Selon le site spécialisé FrenchBreaches, le groupe cybercriminel aurait extorqué des informations médicales, ce que ne précise pas l'hôpital, qui « poursuit ses investigations ».",
-"source": "Le Quotidien du médecin",
-"date": "2026-11-30T17:37:18+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-07T17:35:46+00:00",
-"official": false,
-"lang": "fr"
 }
 ]

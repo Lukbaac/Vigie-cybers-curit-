@@ -39,13 +39,13 @@
 "name": "CERT-FR – Alertes",
 "ok": true,
 "items": 40,
-"new": 1
+"new": 0
 },
 {
 "name": "CERT-FR – Actualités",
 "ok": true,
 "items": 40,
-"new": 1
+"new": 0
 },
 {
 "name": "Cybermalveillance.gouv.fr",
@@ -75,7 +75,7 @@
 "name": "DSIH",
 "ok": true,
 "items": 30,
-"new": 2
+"new": 0
 },
 {
 "name": "Legalis",
@@ -99,7 +99,7 @@
 "name": "Le Quotidien du médecin",
 "ok": true,
 "items": 50,
-"new": 1
+"new": 0
 },
 {
 "name": "What's up Doc",
@@ -123,7 +123,7 @@
 "name": "Next",
 "ok": true,
 "items": 50,
-"new": 2
+"new": 0
 },
 {
 "name": "LeMagIT",
@@ -141,19 +141,19 @@
 "name": "ZDNet France",
 "ok": true,
 "items": 50,
-"new": 4
+"new": 0
 },
 {
 "name": "Le Monde Informatique – Sécurité",
 "ok": true,
 "items": 50,
-"new": 3
+"new": 0
 },
 {
 "name": "ZATAZ",
 "ok": true,
 "items": 10,
-"new": 3
+"new": 0
 },
 {
 "name": "BleepingComputer",
@@ -163,9 +163,8 @@
 },
 {
 "name": "Google Actualités",
-"ok": true,
-"items": 100,
-"new": 0
+"ok": false,
+"error": "HTTP Error 429: Too Many Requests"
 },
 {
 "name": "Google Actualités",
@@ -176,7 +175,7 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 0,
+"items": 100,
 "new": 0
 },
 {
@@ -188,14 +187,13 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 48,
+"items": 51,
 "new": 0
 },
 {
 "name": "Google Actualités",
-"ok": true,
-"items": 13,
-"new": 0
+"ok": false,
+"error": "HTTP Error 429: Too Many Requests"
 },
 {
 "name": "Google Actualités",
