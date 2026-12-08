@@ -1,5 +1,35 @@
 [
 {
+"id": "7487c4e4811f333a",
+"title": "New macOS malware hides remote access behind virtual display",
+"link": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+"summary": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers.",
+"source": "BleepingComputer",
+"date": "2026-12-08T18:55:03+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-08T19:07:16+00:00",
+"official": false,
+"lang": "en"
+},
+{
+"id": "032368f92379bee8",
+"title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
+"link": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
+"summary": "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features.",
+"source": "BleepingComputer",
+"date": "2026-12-08T18:41:02+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-08T19:07:16+00:00",
+"official": false,
+"lang": "en"
+},
+{
 "id": "e1f1b7a25ce53f81",
 "title": "A Paris, la clinique Bizet en partie paralysée après une cyberattaque",
 "link": "https://www.lemonde.fr/pixels/article/2026/12/08/a-paris-la-clinique-bizet-en-partie-paralysee-apres-une-cyberattaque_6819513_4408996.html",
@@ -1692,50 +1722,5 @@
 "added": "2026-12-02T07:52:19+00:00",
 "official": false,
 "lang": "fr"
-},
-{
-"id": "d1816d2f56962ad9",
-"title": "Conférence-séminaire de danah boyd à la CNIL - mercredi 13 janvier 2027",
-"link": "https://linc.cnil.fr/conference-seminaire-de-danah-boyd-la-cnil-mercredi-13-janvier-2027",
-"summary": "De la Fabrique à la protection des données lors d'un recensement, la chercheuse danah boyh sera à la CNIL le mercredi 13 janvier pour présenter et discuter son dernier ouvrage : La Fabrique des données.",
-"source": "LINC (CNIL)",
-"date": "2026-12-01T18:40:20+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-01T18:40:20+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "26f75b91b1605293",
-"title": "La fabrique des IA open source",
-"link": "https://linc.cnil.fr/la-fabrique-des-ia-open-source",
-"summary": "La récente levée de fonds de Mistral AI, largement mise en avant dans les médias français, rappelle que l’open source demeure un mode de production stratégique dans l’industrie de l’intelligence artificielle.",
-"source": "LINC (CNIL)",
-"date": "2026-12-01T18:40:20+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-01T18:40:20+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "5e84e990510ace5b",
-"title": "Canada says AI-driven attack breached its export permit system",
-"link": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
-"summary": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools.",
-"source": "BleepingComputer",
-"date": "2026-12-01T18:07:57+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-02T09:15:32+00:00",
-"official": false,
-"lang": "en"
 }
 ]

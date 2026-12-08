@@ -3,7 +3,7 @@
 "name": "CNIL",
 "ok": true,
 "items": 10,
-"new": 1
+"new": 0
 },
 {
 "name": "CEPD (EDPB)",
@@ -21,7 +21,7 @@
 "name": "Commission européenne – Numérique",
 "ok": true,
 "items": 10,
-"new": 1
+"new": 0
 },
 {
 "name": "Arcom",
@@ -32,7 +32,7 @@
 {
 "name": "Sénat – Textes",
 "ok": true,
-"items": 48,
+"items": 50,
 "new": 0
 },
 {
@@ -99,7 +99,7 @@
 "name": "Le Quotidien du médecin",
 "ok": true,
 "items": 50,
-"new": 1
+"new": 0
 },
 {
 "name": "What's up Doc",
@@ -117,13 +117,13 @@
 "name": "Le Monde – Pixels",
 "ok": true,
 "items": 20,
-"new": 2
+"new": 0
 },
 {
 "name": "Next",
 "ok": true,
 "items": 50,
-"new": 1
+"new": 0
 },
 {
 "name": "LeMagIT",
@@ -135,31 +135,31 @@
 "name": "Silicon.fr",
 "ok": true,
 "items": 50,
-"new": 1
+"new": 0
 },
 {
 "name": "ZDNet France",
 "ok": true,
 "items": 50,
-"new": 1
+"new": 0
 },
 {
 "name": "Le Monde Informatique – Sécurité",
 "ok": true,
 "items": 50,
-"new": 3
+"new": 0
 },
 {
 "name": "ZATAZ",
 "ok": true,
 "items": 10,
-"new": 4
+"new": 0
 },
 {
 "name": "BleepingComputer",
 "ok": true,
 "items": 15,
-"new": 1
+"new": 2
 },
 {
 "name": "Google Actualités",
@@ -170,7 +170,7 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 72,
+"items": 73,
 "new": 0
 },
 {
@@ -188,13 +188,13 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 50,
+"items": 53,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 12,
+"items": 13,
 "new": 0
 },
 {
@@ -206,7 +206,7 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 24,
+"items": 23,
 "new": 0
 },
 {
