@@ -1,5 +1,50 @@
 [
 {
+"id": "d1816d2f56962ad9",
+"title": "Conférence-séminaire de danah boyd à la CNIL - mercredi 13 janvier 2027",
+"link": "https://linc.cnil.fr/conference-seminaire-de-danah-boyd-la-cnil-mercredi-13-janvier-2027",
+"summary": "De la Fabrique à la protection des données lors d'un recensement, la chercheuse danah boyh sera à la CNIL le mercredi 13 janvier pour présenter et discuter son dernier ouvrage : La Fabrique des données.",
+"source": "LINC (CNIL)",
+"date": "2026-12-08T22:09:18+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-08T22:09:18+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "26f75b91b1605293",
+"title": "La fabrique des IA open source",
+"link": "https://linc.cnil.fr/la-fabrique-des-ia-open-source",
+"summary": "La récente levée de fonds de Mistral AI, largement mise en avant dans les médias français, rappelle que l’open source demeure un mode de production stratégique dans l’industrie de l’intelligence artificielle.",
+"source": "LINC (CNIL)",
+"date": "2026-12-08T22:09:18+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-08T22:09:18+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "4cbac8b793340025",
+"title": "Microsoft releases Windows 10 KB5134642 extended security update",
+"link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
+"summary": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes.",
+"source": "BleepingComputer",
+"date": "2026-12-08T19:55:16+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-08T22:09:18+00:00",
+"official": false,
+"lang": "en"
+},
+{
 "id": "7487c4e4811f333a",
 "title": "New macOS malware hides remote access behind virtual display",
 "link": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
@@ -1705,21 +1750,6 @@
 ],
 "natures": [],
 "added": "2026-12-04T06:44:24+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "31e2b69399d4feff",
-"title": "Emmanuel Macron appelle à réduire la forte dépendance de l’Europe envers Nvidia",
-"link": "https://www.lemonde.fr/politique/article/2026/12/01/emmanuel-macron-appelle-a-reduire-la-forte-dependance-de-l-europe-envers-nvidia_6817281_823448.html",
-"summary": "Alors que le géant américain fait face à un scandale impliquant son patron, le président français a assuré qu’il n’y avait « aucun risque de sécurité [avec Nvidia] en ce qui concernait la France ».",
-"source": "Le Monde – Pixels",
-"date": "2026-12-01T19:21:52+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-02T07:52:19+00:00",
 "official": false,
 "lang": "fr"
 }
