@@ -1,5 +1,250 @@
 [
 {
+"id": "e1f1b7a25ce53f81",
+"title": "A Paris, la clinique Bizet en partie paralysée après une cyberattaque",
+"link": "https://www.lemonde.fr/pixels/article/2026/12/08/a-paris-la-clinique-bizet-en-partie-paralysee-apres-une-cyberattaque_6819513_4408996.html",
+"summary": "L’attaque a rendu inaccessible les logiciels et les serveurs de cet établissement privé du groupe Hexagone Santé, situé dans le XVIᵉ arrondissement et traitant des dizaines de patients chaque jour.",
+"source": "Le Monde – Pixels",
+"date": "2026-12-08T16:00:14+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-08T17:13:27+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "9cffdd4645022df0",
+"title": "Copyright : le New York Times attaque SpaceX pour l’entrainement de Grok",
+"link": "https://next.ink/272891/copyright-le-new-york-times-attaque-spacex-pour-lentrainement-de-grok/",
+"summary": "Après avoir attaqué OpenAI, Microsoft, Perplexity ou encore Brave, le New York Times dépose plainte contre SpaceXSI pour l’entrainement de Grok sur ses contenus sans son accord.",
+"source": "Next",
+"date": "2026-12-08T15:44:15+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-08T17:13:27+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "02d9e4e0324b11e5",
+"title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+"link": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+"summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available.",
+"source": "BleepingComputer",
+"date": "2026-12-08T15:01:11+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-08T17:13:27+00:00",
+"official": false,
+"lang": "en"
+},
+{
+"id": "82f1e4d6f7deaff7",
+"title": "Cloud : l’UE soumet AWS et Azure au DMA",
+"link": "https://www.silicon.fr/cloud-1370/cloud-lue-soumet-aws-et-azure-au-dma-230963",
+"summary": "La Commission européenne a désigné ce mardi 8 décembre Amazon et Microsoft comme « contrôleurs d’accès » pour leurs services cloud Amazon Web Services (AWS) et Microsoft Azure.",
+"source": "Silicon.fr",
+"date": "2026-12-08T14:56:00+00:00",
+"topics": [
+"numerique"
+],
+"natures": [],
+"added": "2026-12-08T17:13:27+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "d25ccefec1797ea6",
+"title": "Anthropic et OpenAI : le New York Times révèle des faiblesses mathématiques dans la cryptographie ECC",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-et-openai-le-new-york-times-revele-des-faiblesses-mathematiques-dans-la-cryptographie-ecc",
+"summary": "Selon le New York Times, Anthropic et OpenAI ont identifié, à l’aide de leurs modèles d’intelligence artificielle, des faiblesses mathématiques dans la cryptographie sur les courbes elliptiques (ECC).",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-08T14:47:50+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-08T17:13:27+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "f43bd64c8c272c5e",
+"title": "Autoconservation ovocytaire, DPI-A, GPA… : le CCNE fixe le cadre pour la nouvelle loi de bioéthique",
+"link": "http://www.lequotidiendumedecin.fr/actu-medicale/autoconservation-ovocytaire-dpi-gpa-le-ccne-fixe-le-cadre-pour-la-nouvelle-loi-de-bioethique",
+"summary": "Dans son nouvel avis, le Comité consultatif national d’éthique (CCNE) présente ses propositions en vue de la révision de la loi de bioéthique, attendue en 2028, après les échéances électorales de 2027.",
+"source": "Le Quotidien du médecin",
+"date": "2026-12-08T14:24:22+00:00",
+"topics": [
+"sante"
+],
+"natures": [],
+"added": "2026-12-08T17:13:27+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "18f6393a6102b781",
+"title": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
+"link": "https://www.cnil.fr/fr/paname",
+"summary": "À l’occasion de la journée Evaluation et sécurité de l’IA de l’INESIA du 7 décembre 2026, la CNIL, Inria, le PEReN et l’ANSSI annoncent la publication de la première version de PANAME, un outil standardisé d’audit des risques de mémorisation de données personnelles pour les chercheurs, industriels et régulateurs.",
+"source": "CNIL",
+"date": "2026-12-08T12:00:00+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [],
+"added": "2026-12-08T17:13:27+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "8cfc4811356a9789",
+"title": "Cybersécurité : Okta alerte sur la prolifération des agents IA en entreprise",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-okta-alerte-sur-la-proliferation-des-agents-ia-en-entreprise",
+"summary": "Dans ses prévisions pour 2027, Okta place la gestion des identités non humaines parmi les principaux défis des entreprises.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-08T10:09:28+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-08T17:13:27+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "7654e536fa5abf5e",
+"title": "Cybersécurité : 130 M€ fléchés vers l’IA défensive dans le plan de 200 millions de l’État",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-130-m-fleches-vers-l-ia-defensive-dans-le-plan-de-200-millions-de-l-etat",
+"summary": "Sur les 200 M€ annoncés pour renforcer la cybersécurité française, près des deux tiers seront consacrés à l’IA appliquée à la défense numérique.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-08T09:43:14+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-08T17:13:27+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "c7ccdf82657a6dfd",
+"title": "NRG Energy divulgue un vol de données clients",
+"link": "https://www.zataz.com/nrg-energy-divulgue-un-vol-de-donnees-clients/",
+"summary": "NRG Energy signale un vol de données de clients et de prospects. Ses centrales électriques restent opérationnelles.",
+"source": "ZATAZ",
+"date": "2026-12-08T09:00:10+00:00",
+"topics": [
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-08T17:13:27+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "64c6b2cd42a10df3",
+"title": "LG Energy Solution relance ses usines après une attaque",
+"link": "https://www.zataz.com/lg-energy-solution-relance-ses-usines-apres-une-attaque/",
+"summary": "Après une cyberattaque, LG Energy Solution a arrêté ses usines de batteries et reprend sa production après contrôle.",
+"source": "ZATAZ",
+"date": "2026-12-08T08:37:35+00:00",
+"topics": [
+"cyber"
+],
+"natures": [
+"Texte"
+],
+"added": "2026-12-08T17:13:27+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "018e26780b6e12e9",
+"title": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
+"link": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
+"summary": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act baertal Tue, 12/08/2026 - 09:16 The European Commission has today designated the first gatekeepers for cloud computing services under the Digital Markets Act (DMA): Amazon, with respect to Amazon Web Services (AWS), and…",
+"source": "Commission européenne – Numérique",
+"date": "2026-12-08T08:16:28+00:00",
+"topics": [
+"numerique"
+],
+"natures": [],
+"added": "2026-12-08T17:13:27+00:00",
+"official": true,
+"lang": "en"
+},
+{
+"id": "8786648870c3e108",
+"title": "Des failles dans des pilotes NVIDIA secondent des pirates",
+"link": "https://www.zataz.com/des-failles-dans-des-pilotes-nvidia-secondent-des-pirates/",
+"summary": "L’hébergeur sud-coréen NHN Cloud confirme un accès non autorisé et l’installation d’un logiciel malveillant dans son infrastructure de Gwangju.",
+"source": "ZATAZ",
+"date": "2026-12-08T08:14:16+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-08T17:13:27+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "5f2788f9bd239e4c",
+"title": "Des domaines suspects imitent des sites éducatifs",
+"link": "https://www.zataz.com/des-domaines-suspects-imitent-des-sites-educatifs/",
+"summary": "ZATAZ repère des domaines proches de sites éducatifs. Quels risques de phishing et comment vérifier un courriel ?",
+"source": "ZATAZ",
+"date": "2026-12-08T07:13:33+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-08T17:13:27+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "8b8f4665cf3ee316",
+"title": "« Une coupure temporaire d’Internet pourrait devoir être envisagée si trop de systèmes essentiels étaient déclarés vulnérables »",
+"link": "https://www.lemonde.fr/idees/article/2026/12/08/une-coupure-temporaire-d-internet-pourrait-devoir-etre-envisagee-si-trop-de-systemes-essentiels-etaient-declares-vulnerables_6819431_3232.html",
+"summary": "Des membres de l’équipe cybersécurité et cryptographie de Télécom Paris alertent, dans une tribune au « Monde », sur les dangers que fait peser l’intelligence artificielle sur la sécurité de la cryptologie, clé de voûte des échanges numériques.",
+"source": "Le Monde – Pixels",
+"date": "2026-12-08T06:00:03+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-08T17:13:27+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "1c21fc62d38f5341",
+"title": "Grâce à Claude, j'ai visionné deux heures d'enregistrements de vidéosurveillance en trois minutes – après avoir entendu frapper à la porte au milieu de la nuit",
+"link": "https://www.zdnet.fr/actualites/grace-a-claude-jai-visionne-deux-heures-denregistrements-de-videosurveillance-en-trois-minutes-apres-avoir-entendu-frapper-a-la-porte-au-milieu-de-la-nuit-509500.htm#xtor=RSS-1",
+"summary": "La demande d'un policier a mis à l'épreuve les compétences de Claude en matière d'analyse vidéo. J'ai ensuite tenté une fouille dans le jardin, qui a pris une tournure tout à fait inattendue.",
+"source": "ZDNet France",
+"date": "2026-12-08T04:12:49+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-08T17:13:27+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "cfee0fa1eeb2844b",
 "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
 "link": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
@@ -1492,239 +1737,5 @@
 "added": "2026-12-02T09:15:32+00:00",
 "official": false,
 "lang": "en"
-},
-{
-"id": "2e63a5c83f0febf8",
-"title": "Robert Reich : « Trump a fait passer la Bourse et sa propre fortune avant la sécurité nationale »",
-"link": "https://www.lemonde.fr/idees/article/2026/12/01/robert-reich-trump-a-fait-passer-la-bourse-et-sa-propre-fortune-avant-la-securite-nationale_6817257_3232.html",
-"summary": "Pour l’ancien secrétaire au travail de Bill Clinton, ce que la démission puis la réintégration au sein de Nvidia de son PDG, Jensen Huang, raconte, c’est qu’aujourd’hui, aux Etats-Unis, si vous êtes très riche, très bien introduit et essentiel au marché boursier, vous bénéficiez d’un passe-droit pour enfreindre la loi.",
-"source": "Le Monde – Pixels",
-"date": "2026-12-01T17:00:10+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-01T17:32:00+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "b4b53d95b57b074f",
-"title": "Victime d’une cyberattaque, l’AFP ne rouvrira pas l’une de ses principales plateformes avant le 7 décembre",
-"link": "https://www.lemonde.fr/economie/article/2026/12/01/victime-d-une-cyberattaque-l-afp-ne-rouvrira-pas-l-une-de-ses-principales-plateformes-avant-le-7-decembre_6817246_3234.html",
-"summary": "L’Agence France-Presse travaille à la sécurisation de la plateforme de diffusion de dépêches et d’images AFP Forum, qui a subi une intrusion hostile dans la nuit du 26 au 27 novembre.",
-"source": "Le Monde – Pixels",
-"date": "2026-12-01T16:15:03+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-01T17:32:00+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "e7cc222a91a1def9",
-"title": "Google lets users opt out of AI training on Search activity without disabling Search history",
-"link": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
-"summary": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely.",
-"source": "BleepingComputer",
-"date": "2026-12-01T16:10:33+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-01T17:32:00+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "61209818faef07ea",
-"title": "Japan's largest power company JERA hacked, operations unaffected",
-"link": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
-"summary": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data.",
-"source": "BleepingComputer",
-"date": "2026-12-01T14:18:36+00:00",
-"topics": [
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-12-01T17:32:00+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "e2bc5ed2370d57b9",
-"title": "AI Act, NIS2, lanceurs d'alerte : les priorités juridiques à préparer pour 2027.",
-"link": "https://www.village-justice.com/articles/act-nis2-lanceurs-alerte-les-priorites-juridiques-preparer-pour-2027,60369.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
-"summary": "Entre l'application progressive de l'AI Act, la transposition de NIS2 et l'évaluation de la directive européenne sur la protection des lanceurs d'alerte, plusieurs évolutions réglementaires mobilisent les directions juridiques.",
-"source": "Village de la Justice",
-"date": "2026-12-01T13:00:00+00:00",
-"topics": [
-"numerique",
-"cyber"
-],
-"natures": [
-"Texte"
-],
-"added": "2026-12-01T13:00:26+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "b82b3e5525f9eaf4",
-"title": "AI Act : dès mercredi, ChatGPT, Claude ou encore Gemini passent au filigrane obligatoire en Europe",
-"link": "https://www.zdnet.fr/actualites/ai-act-des-mercredi-chatgpt-claude-ou-encore-gemini-passent-au-filigrane-obligatoire-en-europe-508979.htm#xtor=RSS-1",
-"summary": "Le 2 décembre 2026, le sursis accordé aux géants de l'IA générative expire. L'Union européenne impose le marquage invisible sur tous les contenus produits par ChatGPT, Claude, Gemini ou Le Chat.",
-"source": "ZDNet France",
-"date": "2026-12-01T11:12:35+00:00",
-"topics": [
-"numerique"
-],
-"natures": [],
-"added": "2026-12-01T13:00:26+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "29001f8b8f4941da",
-"title": "CISA warns of hackers using AI tools to target federal agencies",
-"link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
-"summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks.",
-"source": "BleepingComputer",
-"date": "2026-12-01T10:47:28+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-01T13:00:26+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "627823cdf0c77405",
-"title": "Microsoft Agent Framework : deux versions piégées sur PyPI",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-agent-framework-deux-versions-piegees-sur-pypi",
-"summary": "Deux versions compromises de Microsoft Agent Framework ont été distribuées sur le registre de paquets Python PyPI.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-01T10:39:25+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-01T13:00:26+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "7261810b54961219",
-"title": "GDPRhub Academy: noyb launches GDPR learning platform",
-"link": "https://noyb.eu/en/gdprhub-academy-noyb-launches-gdpr-learning-platform",
-"summary": "Today, noyb is launching GDPRhub Academy: a brand-new data protection learning platform created by professionals, for professionals.",
-"source": "noyb",
-"date": "2026-12-01T10:00:00+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-01T13:00:26+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "1faef0f25b9fcc03",
-"title": "Cryptographie post-quantique : Anthropic explore de nouvelles pistes d’attaque avec Claude",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-anthropic-explore-de-nouvelles-pistes-d-attaque-avec-claude",
-"summary": "Après plusieurs jours de spéculations autour d’une possible compromission de RSA-2048, Anthropic a dévoilé, le 30 novembre, quatre travaux de recherche consacrés à la cryptographie sur réseaux euclidiens.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-01T09:49:16+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-01T13:00:26+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "7f1e56cc74da6daa",
-"title": "☕️ Après quatre ans, Free Pro obtient sa qualification SecNumCloud 3.2 de l’ANSSI",
-"link": "https://next.ink/brief-article/apres-quatre-ans-free-pro-obtient-sa-qualification-secnumcloud-3-2-de-lanssi/",
-"summary": "Dans un communiqué, iliad annonce que sa branche Free Pro « obtient ce jour la qualification SecNumCloud 3.2, délivrée par l’Agence nationale de la sécurité des systèmes d’information (ANSSI) pour son offre Dedicated Secure Cloud ».",
-"source": "Next",
-"date": "2026-12-01T09:39:28+00:00",
-"topics": [
-"numerique",
-"cyber"
-],
-"natures": [],
-"added": "2026-12-01T13:00:26+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "8d589ac8d35291be",
-"title": "Des pirates auraient modifié du code source SAP : que faire pour se protéger ?",
-"link": "https://www.lemagit.fr/actualites/366655548/Des-pirates-auraient-modifie-du-code-source-SAP-que-faire-pour-se-proteger",
-"summary": "Des attaquants auraient réussi à accéder à l’environnement GitHub de SAP. Le spécialiste de la cybersécurité Onapsis collabore avec l’éditeur et détaille les précautions à prendre côté clients.",
-"source": "LeMagIT",
-"date": "2026-12-01T09:28:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-04T19:31:15+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "ab8ee8b18d532c4e",
-"title": "Anthropic ralentit le développement de ses IA et prépare une annonce sur la cryptographie",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-ralentit-le-developpement-de-ses-ia-et-prepare-une-annonce-sur-la-cryptographie",
-"summary": "Anthropic reporte d'au moins six semaines le préentraînement de son prochain modèle d'intelligence artificielle et instaure un délai de sécurité pour encadrer l'utilisation de ses systèmes les plus avancés dans le développement de leurs successeurs.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-01T07:30:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-01T07:54:45+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "a0a74c34ee1b28e3",
-"title": "Sécurité pratique : renforcez la protection de votre compte 1Password ou d’autres concurrents",
-"link": "https://www.zdnet.fr/pratique/securite-pratique-renforcez-la-protection-de-votre-compte-1password-ou-dautres-concurrents-508966.htm#xtor=RSS-1",
-"summary": "Vous vous inquiétez suite aux informations faisant état d'une récente fuite de données dans ce fameux gestionnaire de mots de passe?",
-"source": "ZDNet France",
-"date": "2026-12-01T07:12:33+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-12-01T17:32:00+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "78370653d76de3f3",
-"title": "☕️ L’Arcom met en demeure Meta, Telegram et X de bloquer des comptes russes sous sanctions UE",
-"link": "https://next.ink/brief-article/larcom-met-en-demeure-meta-telegram-et-x-de-bloquer-des-comptes-russes-sous-sanctions-ue/",
-"summary": "L’Arcom passe à l’action contre Meta, Telegram et X (anciennement Twitter) et exige le blocage de plusieurs comptes appartenant à des individus et des médias russes soumis à des sanctions européennes.",
-"source": "Next",
-"date": "2026-12-01T06:24:00+00:00",
-"topics": [
-"numerique"
-],
-"natures": [],
-"added": "2026-12-01T07:54:45+00:00",
-"official": false,
-"lang": "fr"
 }
 ]
