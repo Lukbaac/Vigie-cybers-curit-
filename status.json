@@ -159,12 +159,13 @@
 "name": "BleepingComputer",
 "ok": true,
 "items": 15,
-"new": 1
+"new": 0
 },
 {
 "name": "Google Actualités",
-"ok": false,
-"error": "HTTP Error 429: Too Many Requests"
+"ok": true,
+"items": 100,
+"new": 0
 },
 {
 "name": "Google Actualités",
@@ -187,24 +188,25 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 51,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": false,
-"error": "HTTP Error 429: Too Many Requests"
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 2,
+"items": 52,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 29,
+"items": 10,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 0,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 28,
 "new": 0
 },
 {

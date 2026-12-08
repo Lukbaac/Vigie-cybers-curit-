@@ -1754,52 +1754,5 @@
 "added": "2026-12-01T07:54:45+00:00",
 "official": false,
 "lang": "fr"
-},
-{
-"id": "103ea66b0e34a334",
-"title": "PulseLife obtient la certification dispositif médical de classe IIb, une première pour une IA française souveraine d’aide à la décision clinique",
-"link": "https://dsih.fr/articles/6489/pulselife-obtient-la-certification-dispositif-medical-de-classe-iib-une-premiere-pour-une-ia-francaise-souveraine-daide-a-la-decision-clinique",
-"summary": "PulseLife annonce la certification de Pulse AI, son système d’intelligence artificielle d’aide à la décision médicale, en tant que dispositif médical de classe IIb au titre du règlement européen MDR 2017/745.",
-"source": "DSIH",
-"date": "2026-12-01T00:00:00+00:00",
-"topics": [
-"sante"
-],
-"natures": [],
-"added": "2026-12-01T13:00:26+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "f4cfbf02aafe69de",
-"title": "IA en contexte de soins : mode d’emploi !",
-"link": "https://dsih.fr/articles/6488/ia-en-contexte-de-soins-mode-demploi",
-"summary": "Le 18 novembre 2026, le Collège de la HAS a adopté le guide « IA en contexte de soins : accompagner le bon usage ».",
-"source": "DSIH",
-"date": "2026-12-01T00:00:00+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-04T19:31:15+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "673003d00ddaad4f",
-"title": "German drugstore dm discloses Bazaarvoice customer data breach",
-"link": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
-"summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews.",
-"source": "BleepingComputer",
-"date": "2026-11-30T20:18:59+00:00",
-"topics": [
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-12-01T07:54:45+00:00",
-"official": false,
-"lang": "en"
 }
 ]
