@@ -65,6 +65,23 @@
 "lang": "fr"
 },
 {
+"id": "615ac2f8fed830af",
+"title": "NRG Energy discloses data breach exposing customer information",
+"link": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+"summary": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers.",
+"source": "BleepingComputer",
+"date": "2026-12-07T11:18:27+00:00",
+"topics": [
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-08T04:38:21+00:00",
+"official": false,
+"lang": "en"
+},
+{
 "id": "317c5bc42a3224ef",
 "title": "Finance : peut-on vraiment confier son compte bancaire à une IA ?",
 "link": "https://www.zdnet.fr/actualites/finance-peut-on-vraiment-confier-son-compte-bancaire-a-une-ia-509363.htm#xtor=RSS-1",
@@ -1722,36 +1739,6 @@
 ],
 "natures": [],
 "added": "2026-12-01T17:32:00+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "73d2cb06bfefde77",
-"title": "Au Canada, le gouvernement dit avoir été victime d’une cyberattaque menée avec « des outils assistés par l’IA »",
-"link": "https://www.lemonde.fr/international/article/2026/12/01/au-canada-le-gouvernement-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia_6816979_3210.html",
-"summary": "La ministre des affaires étrangères a notamment fait état d’une « faille de cybersécurité » portant atteinte au portail de contrôle des licences d’exportations d’armes.",
-"source": "Le Monde – Pixels",
-"date": "2026-12-01T04:25:26+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-01T07:54:45+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "3809269ff181c412",
-"title": "IA : Anthropic assure avoir ralenti le rythme de développement de son nouveau modèle pour davantage vérifier sa sécurité",
-"link": "https://www.lemonde.fr/pixels/article/2026/12/01/ia-anthropic-annonce-ralentir-de-six-semaines-le-rythme-de-developpement-de-son-nouveau-modele_6816814_4408996.html",
-"summary": "Ce report est prévu jusqu’à janvier 2027, fait savoir le PDG de l’entreprise, Dario Amodei, qui précise que cette décision n’est pas liée à des incidents.",
-"source": "Le Monde – Pixels",
-"date": "2026-12-01T01:41:27+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-01T07:54:45+00:00",
 "official": false,
 "lang": "fr"
 }
