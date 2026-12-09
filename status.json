@@ -25,21 +25,20 @@
 },
 {
 "name": "Arcom",
-"ok": true,
-"items": 10,
-"new": 0
+"ok": false,
+"error": "HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error messag"
 },
 {
 "name": "Sénat – Textes",
 "ok": true,
-"items": 50,
+"items": 52,
 "new": 0
 },
 {
 "name": "CERT-FR – Alertes",
 "ok": true,
 "items": 40,
-"new": 0
+"new": 1
 },
 {
 "name": "CERT-FR – Actualités",
@@ -75,7 +74,7 @@
 "name": "DSIH",
 "ok": true,
 "items": 30,
-"new": 0
+"new": 2
 },
 {
 "name": "Legalis",
@@ -99,7 +98,7 @@
 "name": "Le Quotidien du médecin",
 "ok": true,
 "items": 50,
-"new": 1
+"new": 0
 },
 {
 "name": "What's up Doc",
@@ -117,13 +116,13 @@
 "name": "Le Monde – Pixels",
 "ok": true,
 "items": 20,
-"new": 0
+"new": 1
 },
 {
 "name": "Next",
 "ok": true,
 "items": 50,
-"new": 0
+"new": 1
 },
 {
 "name": "LeMagIT",
@@ -135,7 +134,7 @@
 "name": "Silicon.fr",
 "ok": true,
 "items": 50,
-"new": 0
+"new": 1
 },
 {
 "name": "ZDNet France",
@@ -147,7 +146,7 @@
 "name": "Le Monde Informatique – Sécurité",
 "ok": true,
 "items": 50,
-"new": 0
+"new": 3
 },
 {
 "name": "ZATAZ",
@@ -159,6 +158,18 @@
 "name": "BleepingComputer",
 "ok": true,
 "items": 15,
+"new": 2
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 100,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 73,
 "new": 0
 },
 {
@@ -170,31 +181,19 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 71,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
 "items": 100,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 100,
+"items": 52,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 51,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 15,
+"items": 14,
 "new": 0
 },
 {
@@ -206,13 +205,13 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 23,
+"items": 21,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 9,
+"items": 11,
 "new": 0
 }
 ]
