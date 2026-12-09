@@ -1612,20 +1612,5 @@
 "added": "2026-12-03T17:30:59+00:00",
 "official": false,
 "lang": "fr"
-},
-{
-"id": "6ac03b793036b6e7",
-"title": "New TZRat Android malware silently livestreams victims’ screens",
-"link": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
-"summary": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar.",
-"source": "BleepingComputer",
-"date": "2026-12-02T20:57:23+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-03T17:30:59+00:00",
-"official": false,
-"lang": "en"
 }
 ]

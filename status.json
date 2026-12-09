@@ -25,8 +25,9 @@
 },
 {
 "name": "Arcom",
-"ok": false,
-"error": "HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error messag"
+"ok": true,
+"items": 10,
+"new": 0
 },
 {
 "name": "Sénat – Textes",
@@ -38,7 +39,7 @@
 "name": "CERT-FR – Alertes",
 "ok": true,
 "items": 40,
-"new": 1
+"new": 0
 },
 {
 "name": "CERT-FR – Actualités",
@@ -74,7 +75,7 @@
 "name": "DSIH",
 "ok": true,
 "items": 30,
-"new": 2
+"new": 0
 },
 {
 "name": "Legalis",
@@ -116,13 +117,13 @@
 "name": "Le Monde – Pixels",
 "ok": true,
 "items": 20,
-"new": 1
+"new": 0
 },
 {
 "name": "Next",
 "ok": true,
 "items": 50,
-"new": 1
+"new": 0
 },
 {
 "name": "LeMagIT",
@@ -134,7 +135,7 @@
 "name": "Silicon.fr",
 "ok": true,
 "items": 50,
-"new": 1
+"new": 0
 },
 {
 "name": "ZDNet France",
@@ -146,7 +147,7 @@
 "name": "Le Monde Informatique – Sécurité",
 "ok": true,
 "items": 50,
-"new": 3
+"new": 0
 },
 {
 "name": "ZATAZ",
@@ -158,7 +159,7 @@
 "name": "BleepingComputer",
 "ok": true,
 "items": 15,
-"new": 2
+"new": 0
 },
 {
 "name": "Google Actualités",
@@ -174,20 +175,18 @@
 },
 {
 "name": "Google Actualités",
-"ok": true,
-"items": 100,
-"new": 0
+"ok": false,
+"error": "HTTP Error 429: Too Many Requests"
+},
+{
+"name": "Google Actualités",
+"ok": false,
+"error": "HTTP Error 429: Too Many Requests"
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 100,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 52,
+"items": 51,
 "new": 0
 },
 {
@@ -198,9 +197,8 @@
 },
 {
 "name": "Google Actualités",
-"ok": true,
-"items": 0,
-"new": 0
+"ok": false,
+"error": "HTTP Error 429: Too Many Requests"
 },
 {
 "name": "Google Actualités",
@@ -211,7 +209,7 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 11,
+"items": 10,
 "new": 0
 }
 ]
