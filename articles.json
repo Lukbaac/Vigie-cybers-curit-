@@ -1,5 +1,20 @@
 [
 {
+"id": "dfc49212c98e4535",
+"title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+"link": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+"summary": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution.",
+"source": "BleepingComputer",
+"date": "2026-12-08T22:26:09+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-09T01:27:48+00:00",
+"official": false,
+"lang": "en"
+},
+{
 "id": "d1816d2f56962ad9",
 "title": "Conférence-séminaire de danah boyd à la CNIL - mercredi 13 janvier 2027",
 "link": "https://linc.cnil.fr/conference-seminaire-de-danah-boyd-la-cnil-mercredi-13-janvier-2027",
@@ -1701,55 +1716,6 @@
 ],
 "natures": [],
 "added": "2026-12-02T07:52:19+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "d8f58644d8321804",
-"title": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material",
-"link": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
-"summary": "The Commission is collecting feedback on a draft addendum to the guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material.",
-"source": "Commission européenne – Numérique",
-"date": "2026-12-02T01:00:00+00:00",
-"topics": [
-"numerique"
-],
-"natures": [
-"Doctrine"
-],
-"added": "2026-12-02T12:52:24+00:00",
-"official": true,
-"lang": "en"
-},
-{
-"id": "bfd50a168a4031ed",
-"title": "Multiples vulnérabilités dans Mitel MiCollab et MiVoice Business Solution Virtual Instance (02 décembre 2026)",
-"link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
-"summary": "**[Mise à jour du 03 décembre 2026]** Le 02 décembre 2026, Mitel a publié un avis de sécurité concernant un risque critique.",
-"source": "CERT-FR – Alertes",
-"date": "2026-12-02T00:00:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [
-"Alerte"
-],
-"added": "2026-12-03T17:30:59+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "321ff54df02eb7db",
-"title": "Entrepôts de données de santé hospitaliers : la Cour des comptes pose la question de leur pérennité",
-"link": "https://dsih.fr/articles/6490/entrepots-de-donnees-de-sante-hospitaliers-la-cour-des-comptes-pose-la-question-de-leur-perennite",
-"summary": "Avec 54 entrepôts de données de santé hospitaliers recensés en mai 2026 et 75 millions d’euros de financements publics mobilisés pour leur développement, la France a franchi une étape importante dans la valorisation des données hospitalières.",
-"source": "DSIH",
-"date": "2026-12-02T00:00:00+00:00",
-"topics": [
-"sante"
-],
-"natures": [],
-"added": "2026-12-04T06:44:24+00:00",
 "official": false,
 "lang": "fr"
 }
