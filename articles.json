@@ -1,5 +1,20 @@
 [
 {
+"id": "dc25e1487f354b2b",
+"title": "Presight AI, le vendeur de logiciels de surveillance par IA préféré de la France",
+"link": "https://www.lemonde.fr/pixels/article/2026/12/10/presight-ai-le-vendeur-de-logiciels-de-surveillance-par-ia-prefere-de-la-france_6820217_4408996.html",
+"summary": "La société émiratie, filiale du groupe G42, vend des solutions de vidéosurveillance au Kazakhstan et investit en France, avec la bénédiction du gouvernement.",
+"source": "Le Monde – Pixels",
+"date": "2026-12-10T05:00:29+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-10T05:57:06+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "12d8af473231873d",
 "title": "« Tout ce qu’on pouvait craindre s’est matérialisé » : avis de tempête sur la cybersécurité, confrontée aux progrès de l’IA",
 "link": "https://www.lemonde.fr/pixels/article/2026/12/09/tout-ce-qu-on-pouvait-craindre-s-est-materialise-avis-de-tempete-sur-la-cybersecurite-confrontee-aux-progres-de-l-ia_6819834_4408996.html",
@@ -1577,39 +1592,6 @@
 "Sanction"
 ],
 "added": "2026-12-03T18:29:19+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "63a318386287b971",
-"title": "Cyberattaque à la BRED : une fuite de données confirmée",
-"link": "https://www.zataz.com/cyberattaque-a-la-bred-une-fuite-de-donnees-confirmee/",
-"summary": "La BRED Banque Populaire a suspendu sa banque en ligne et certaines opérations après une fuite de données. Ses premières vérifications n’ont révélé aucune transaction frauduleuse liée à l’attaque.",
-"source": "ZATAZ",
-"date": "2026-12-03T05:32:25+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-12-03T17:30:59+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "dae9fc829bdfd67f",
-"title": "La meilleure fonctionnalité de sécurité de votre Android vient de bénéficier d'une mise à jour majeure, voici comment en profiter",
-"link": "https://www.zdnet.fr/actualites/la-meilleure-fonctionnalite-de-securite-de-votre-android-vient-de-beneficier-dune-mise-a-jour-majeure-voici-comment-en-profiter-509171.htm#xtor=RSS-1",
-"summary": "Avec la mise à jour Android 17 de décembre, Google a amélioré sa fonctionnalité « Protection avancée » afin de mieux protéger votre appareil contre les escrocs et autres menaces.",
-"source": "ZDNet France",
-"date": "2026-12-03T02:12:49+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-03T17:30:59+00:00",
 "official": false,
 "lang": "fr"
 }
