@@ -1,5 +1,219 @@
 [
 {
+"id": "687df5bb18594cce",
+"title": "Prenez date ! 8 juin 2027 : 6e Journée de recherche sur la vie privée",
+"link": "https://linc.cnil.fr/prenez-date-8-juin-2027-6e-journee-de-recherche-sur-la-vie-privee",
+"summary": "La sixième édition du Privacy Research Day aura lieu le 8 juin 2027. Dans quelques semaines, la CNIL publiera un appel à communication invitant la communauté scientifique internationale à présenter ses travaux sur le thème de la protection de la vie privée et des données personnelles.",
+"source": "LINC (CNIL)",
+"date": "2026-12-10T21:25:41+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-10T21:25:41+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "ec87db216ebde29d",
+"title": "[Privacy Research Day 2026] Retours sur les ateliers",
+"link": "https://linc.cnil.fr/privacy-research-day-2026-retours-sur-les-ateliers",
+"summary": "Comme lors des éditions précédentes, la journée suivant le Privacy Research Day est l’occasion de présenter les activités de la CNIL et d’échanger avec les intervenants de la conférence lors d’une série d’ateliers.",
+"source": "LINC (CNIL)",
+"date": "2026-12-10T21:25:41+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-10T21:25:41+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "3961b2b8fcc97b53",
+"title": "[Privacy Research Day 2026] Retour sur la conférence",
+"link": "https://linc.cnil.fr/privacy-research-day-2026-retour-sur-la-conference",
+"summary": "La CNIL a organisé la 5ème édition de sa journée de recherche sur la protection de la vie privée le 24 juin 2026.",
+"source": "LINC (CNIL)",
+"date": "2026-12-10T21:25:41+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-10T21:25:41+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "c20bf70373fdf74d",
+"title": "Prouver n'est pas créer : les limites de la blockchain en droit d'auteur. Par Kawtar Aziz, Doctorante en Droit et Soumaya Akkour, Professeure.",
+"link": "https://www.village-justice.com/articles/prouver-est-pas-creer-les-limites-blockchain-droit-auteur,60562.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
+"summary": "En reconnaissant la valeur probatoire de constats d'horodatage blockchain dans un litige relatif à la contrefaçon de créations vestimentaires, le tribunal judiciaire de Marseille, dans son jugement du 20 mars 2025 , ouvre une perspective intéressante pour la protection des œuvres à l'ère numérique.",
+"source": "Village de la Justice",
+"date": "2026-12-10T18:00:00+00:00",
+"topics": [
+"numerique"
+],
+"natures": [
+"Jurisprudence"
+],
+"added": "2026-12-10T21:25:41+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "f1652d28f54a6a89",
+"title": "Jouets dotés d’IA : la haut-commissaire à l’enfance, Sarah El Haïry, va saisir la Commission européenne et la CNIL",
+"link": "https://www.lemonde.fr/pixels/article/2026/12/10/jouets-dotes-d-ia-la-haut-commissaire-a-l-enfance-sarah-el-hairy-va-saisir-la-commission-europeenne-et-la-cnil_6820359_4408996.html",
+"summary": "Mme El Haïry avait déjà alerté, le 1ᵉʳ décembre, « sur les risques que représentent les jouets conversationnels avec IA pour les enfants » et demandé que les plateformes suspendent leur vente « tant que leur innocuité pour les enfants n’est pas démontrée ».",
+"source": "Le Monde – Pixels",
+"date": "2026-12-10T16:58:08+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-10T21:25:41+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "9b96093f0dcc0348",
+"title": "Cyberattaques contre le fisc : la CNIL dénonce les faiblesses de Bercy",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-contre-le-fisc-la-cnil-denonce-les-faiblesses-de-bercy",
+"summary": "L’autorité de protection des données met en demeure le ministère de l’Action et des Comptes publics après deux cyberattaques ayant exposé les informations de plus d'un million de personnes.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-10T15:18:32+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [],
+"added": "2026-12-10T21:25:41+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "0aae8429b3f8cf61",
+"title": "HashiCorp suspend Terraform SaaS : une dépendance remise en lumière par une cyberattaque",
+"link": "https://www.silicon.fr/cybersecurite-1371/hashicorp-terraform-cyberattaque-231028",
+"summary": "HashiCorp a suspendu HCP Terraform après un accès non autorisé à son environnement. L’incident touche également les processus de distribution de plusieurs produits.",
+"source": "Silicon.fr",
+"date": "2026-12-10T12:34:25+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-10T21:25:41+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "eed87b9d46037f6a",
+"title": "Le ministère des Comptes publics épinglé et mis en demeure par la CNIL",
+"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPLWVkSUYzdXBTUVhISVVNbFVYdWFPRFYtWWVJM0RSQlczOTd4UTlyeFI3QVZuRHUxaHUtX1U1QUQwemtZeDNZTzhKcGhwMG1KSkJLbldxZnFZd1BjcUR1b3ZYWm51YktLYjdINDVEb05tUHhSRjJGM3RONUstVUtFRjBWRW01WlJ3SFVlZTZHYTh5TXpPeTRPdTRqNDR0aVJlaWdjUlRGS3dwRlloaFRMM3RhYXRrUmNCSEVBRklkTVhoaWpkVFE?oc=5",
+"summary": "",
+"source": "Alliancy",
+"date": "2026-12-10T12:05:20+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-10T21:25:41+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "e2e34349e868a319",
+"title": "Ordre du jour de la séance plénière du 10 décembre 2026",
+"link": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-10-decembre-2026",
+"summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 10 décembre 2026 à 9 h 30 avec l’ordre du jour suivant :",
+"source": "CNIL",
+"date": "2026-12-10T12:00:00+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-10T21:25:41+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "fc897af6d3281ea3",
+"title": "Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFIP)",
+"link": "https://www.cnil.fr/fr/mise-en-demeure-dgfip",
+"summary": "Faisant suite à ses investigations sur les violations de données du service des impôts et du cadastre, la CNIL met publiquement en demeure le ministère de l’action et des comptes publics d’assurer la sécurité de ses fichiers.",
+"source": "CNIL",
+"date": "2026-12-10T12:00:00+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [],
+"added": "2026-12-10T21:25:41+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "96da0957a2011c90",
+"title": "Impôts : la CNIL met en demeure le fisc de sécuriser ses fichiers après les fuites de l'été et les « nombreux manquements », partiellement résolus",
+"link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQZTFQMXB0ZUhIc0JTRXB5Vm5qaHh3V2ZsNTItSjFvQlNLeDRramVsZUdLakRhWlVqcWZUYzYzcHRBTXNBRFJzd1JSZFl3UW5Fby1yYk94ckVQbzZYbXBPTlpyM0JhdXQ5ZVBrVHVwZXN5YS1MQ0NVRUJxeVE1NmsyTm1fQzBzTzB6bURkM0lLRVJBVVhLX3ZvQkJFeGZiNnBHWXRyV29EblN5eGk3M1lSSnJQUTdJWm9jemlDMkZYQnpQcUZPenhRNzdHUHJJU3o4dlhwaDdESktnbFBaOTNqOEtRbUtqU185ZWY1SjhRTkp6TlI4cE5EeVduMUloUlVCaDhTazlpQUlNRGcwSnR6OWJTYzNsb0k?oc=5",
+"summary": "",
+"source": "Les Echos",
+"date": "2026-12-10T09:58:00+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-10T21:25:41+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "0eef9accc7003a9e",
+"title": "Nvidia : Jensen Huang réduit sa rémunération à un dollar alors que les enquêtes s'étendent",
+"link": "https://www.zdnet.fr/actualites/nvidia-jensen-huang-reduit-sa-remuneration-a-un-dollar-alors-que-les-enquetes-setendent-509787.htm#xtor=RSS-1",
+"summary": "Dans ses comptes déposés in extremis, Nvidia détaille les enquêtes visant son patron et ses clients, et reconnaît des failles dans ses contrôles internes.",
+"source": "ZDNet France",
+"date": "2026-12-10T09:12:50+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-10T21:25:41+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "e25416299ef791a7",
+"title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+"link": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+"summary": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday.",
+"source": "BleepingComputer",
+"date": "2026-12-10T07:35:31+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-10T21:25:41+00:00",
+"official": false,
+"lang": "en"
+},
+{
+"id": "65655ac55d0736b8",
+"title": "Cyberattaques : le modèle ouvert Kimi K3.1 Pro rivalise avec Claude Mythos 5",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-le-modele-ouvert-kimi-k3-1-pro-rivalise-avec-claude-mythos-5",
+"summary": "Le modèle d'intelligence artificielle Kimi K3.1 Pro, développé par le chinois Moonshot AI, affiche des capacités offensives comparables à celles de Claude Mythos 5 d'Anthropic dans plusieurs simulations de cyberattaques.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-10T06:42:44+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-10T21:25:41+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "dc25e1487f354b2b",
 "title": "Presight AI, le vendeur de logiciels de surveillance par IA préféré de la France",
 "link": "https://www.lemonde.fr/pixels/article/2026/12/10/presight-ai-le-vendeur-de-logiciels-de-surveillance-par-ia-prefere-de-la-france_6820217_4408996.html",
@@ -11,6 +225,54 @@
 ],
 "natures": [],
 "added": "2026-12-10T05:57:06+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "49f78ba78d19ebb3",
+"title": "Piratage de la DGFiP : ce que la Cnil reproche au fisc",
+"link": "https://www.zdnet.fr/actualites/piratage-de-la-dgfip-ce-que-la-cnil-reproche-au-fisc-509862.htm#xtor=RSS-1",
+"summary": "Le gardien français des données personnelles vient de mettre en demeure le ministère de l’action et de comptes publics après les deux piratages retentissants de cet été.",
+"source": "ZDNet France",
+"date": "2026-12-10T02:12:16+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [],
+"added": "2026-12-10T21:25:41+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "eda4ea016d9806f8",
+"title": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/",
+"summary": "Le 9 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131530. Celle-ci affecte Secure Email Gateway et permet à un attaquant non authentifié d'exécuter du code arbitraire à distance avec les droits *root*.",
+"source": "CERT-FR – Alertes",
+"date": "2026-12-10T00:00:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [
+"Alerte"
+],
+"added": "2026-12-10T21:25:41+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "b2133247afb29aa9",
+"title": "Données de santé : les établissements face à un changement d’échelle d’ici 2029",
+"link": "https://dsih.fr/articles/6503/donnees-de-sante-les-etablissements-face-a-un-changement-dechelle-dici-2029",
+"summary": "À l’approche de la mise en œuvre de l’Espace européen des données de santé (EEDS), la Plateforme des données de santé (PDS) estime que le nombre annuel de projets de recherche mobilisant des données de santé pourrait passer de 2 856 en 2025 à 5 000 à 8 000 en 2029.",
+"source": "DSIH",
+"date": "2026-12-10T00:00:00+00:00",
+"topics": [
+"sante"
+],
+"natures": [],
+"added": "2026-12-10T21:25:41+00:00",
 "official": false,
 "lang": "fr"
 },
@@ -183,6 +445,23 @@
 "natures": [],
 "added": "2026-12-09T19:28:10+00:00",
 "official": false,
+"lang": "fr"
+},
+{
+"id": "b21369048237924c",
+"title": "Vulnérabilité dans Fortinet FortiManager et FortiAnalyzer (09 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-021/",
+"summary": "Le 09 décembre 2026, Fortinet a publié un avis de sécurité relatif à la vulnérabilité CVE-2026-147577 affectant FortiManager et FortiAnalyzer.",
+"source": "CERT-FR – Alertes",
+"date": "2026-12-09T00:00:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [
+"Alerte"
+],
+"added": "2026-12-10T21:25:41+00:00",
+"official": true,
 "lang": "fr"
 },
 {
@@ -1363,235 +1642,6 @@
 ],
 "natures": [],
 "added": "2026-12-04T06:23:09+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "1325a015ae06b6dd",
-"title": "La NSA et huit géants de la tech pressent les entreprises de passer à la cryptographie post-quantique",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-presse-les-organisations-d-accelerer-leur-migration",
-"summary": "Après la divulgation de découvertes affectant la sécurité de certains systèmes cryptographiques, la NSA appelle à accélérer la transition vers la cryptographie post-quantique.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-03T16:52:52+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-03T17:30:59+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "e61b4a027d7eca5c",
-"title": "PLFSS 2027 : après le rejet en commission, Lecornu prêt à dégainer le 49.3",
-"link": "http://www.lequotidiendumedecin.fr/liberal-soins-de-ville/plfss-2027-apres-le-rejet-en-commission-lecornu-pret-degainer-le-493",
-"summary": "Le projet de loi de financement de la Sécurité sociale (PLFSS 2 027) a été rejeté dans son intégralité par la commission des affaires sociales de l'Assemblée nationale.",
-"source": "Le Quotidien du médecin",
-"date": "2026-12-03T14:25:03+00:00",
-"topics": [
-"sante"
-],
-"natures": [
-"Texte"
-],
-"added": "2026-12-04T19:31:15+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "aee3105fdb0ad521",
-"title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
-"link": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
-"summary": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations.",
-"source": "BleepingComputer",
-"date": "2026-12-03T14:14:17+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-03T17:30:59+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "565bcf8233c91cab",
-"title": "Rumeur « d’ingérences étrangères » favorables à David Lisnard : le poison du soupçon",
-"link": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/03/rumeur-d-ingerences-etrangeres-favorables-a-david-lisnard-le-poison-du-soupcon_6817886_6205049.html",
-"summary": "Le candidat de Nouvelle Energie à l’élection présidentielle a saisi l’Arcom, après des propos d’un journaliste de France Inter relayant des accusations d’ingérences étrangères bénéficiant à sa campagne.",
-"source": "Le Monde – Pixels",
-"date": "2026-12-03T14:00:09+00:00",
-"topics": [
-"numerique"
-],
-"natures": [],
-"added": "2026-12-03T17:30:59+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "166460a6219c8596",
-"title": "Cyberattaques : le Royaume-Uni interdit aux écoles et aux hôpitaux de payer des rançons",
-"link": "https://www.lemonde.fr/international/article/2026/12/03/cyberattaques-le-royaume-uni-interdit-aux-ecoles-et-aux-hopitaux-de-payer-des-rancons_6817883_3210.html",
-"summary": "L’annonce du gouvernement britannique s’inscrit dans un plan plus large de lutte contre la cybercriminalité, qui sera dévoilé plus tard en décembre.",
-"source": "Le Monde – Pixels",
-"date": "2026-12-03T13:30:52+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-03T17:30:59+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "fdb259b3318b0be9",
-"title": "NVIDIA : INC Ransom revendique le vol de 650 Go de données",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-inc-ransom-revendique-le-vol-de-650-go-de-donnees",
-"summary": "Le groupe cybercriminel INC Ransom affirme avoir dérobé près de 650 Go de données appartenant à NVIDIA. Les informations revendiquées concerneraient notamment des documents de conception de puces, des logiciels propriétaires et des projets liés à la plateforme Vera Rubin.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-03T13:17:04+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-03T17:30:59+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "1886f2603693438f",
-"title": "[Rediffusion] Evènement air 2026 : L'éthique du numérique à l'épreuve des urnes",
-"link": "https://www.cnil.fr/fr/air2026",
-"summary": "Protection des droits des électeurs, ingérences étrangères… Le lundi 16 novembre 2026, la CNIL a organisé un événement dédié aux enjeux éthiques associés aux communications politiques et aux ingérences.",
-"source": "CNIL",
-"date": "2026-12-03T12:00:00+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-03T17:30:59+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "7d24d09657d5db1a",
-"title": "Ordre du jour de la séance plénière du 3 décembre 2026",
-"link": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-3-decembre-2026",
-"summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 3 décembre 2026 à 9 h 30 avec l’ordre du jour suivant :",
-"source": "CNIL",
-"date": "2026-12-03T12:00:00+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-04T15:25:06+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "0042b773395af905",
-"title": "UK announces ransomware payment ban for public sector orgs",
-"link": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
-"summary": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks.",
-"source": "BleepingComputer",
-"date": "2026-12-03T11:33:14+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-03T17:30:59+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "b05f0d99667a7700",
-"title": "IA et cybersécurité : dans les outils comme dans le travail, quelles perspectives d'avenir ?",
-"link": "https://www.zdnet.fr/publicite/ia-et-cybersecurite-dans-les-outils-comme-dans-le-travail-quelles-perspectives-davenir-509197.htm#xtor=RSS-1",
-"summary": "L’IA accélère les attaques et s’installe dans les outils censés protéger l’entreprise. Cofondateur et président de l’éditeur rennais GLIMPS, Cyrille Vignon défend la maîtrise de ses modèles et s’alarme d’une rupture dont la classe politique ne mesure pas toujours les effets.",
-"source": "ZDNet France",
-"date": "2026-12-03T11:12:46+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-03T17:30:59+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "993f8fc73f40886b",
-"title": "Point tech : comment distinguer vos câbles USB-C les uns des autres",
-"link": "https://www.zdnet.fr/pratique/point-tech-comment-distinguer-vos-cables-usb-c-les-uns-des-autres-509115.htm#xtor=RSS-1",
-"summary": "Il en existe de plusieurs types, et bien qu'ils puissent sembler identiques, leur puissance de recharge, leurs vitesses de transfert de données et leurs capacités vidéo varient considérablement.",
-"source": "ZDNet France",
-"date": "2026-12-03T11:12:24+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-04T06:23:09+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "c26d6df22f99df9e",
-"title": "Cybersécurité : face aux attaques dopées à l’IA, AWS veut automatiser la riposte",
-"link": "https://www.zdnet.fr/actualites/cybersecurite-face-aux-attaques-dopees-a-lia-aws-veut-automatiser-la-riposte-509186.htm#xtor=RSS-1",
-"summary": "AWS alerte sur l’accélération des cyberattaques sous l’effet de l’intelligence artificielle. Le géant du cloud préconise d’automatiser la gestion des vulnérabilités, tout en renforçant le contrôle des agents IA en entreprise.",
-"source": "ZDNet France",
-"date": "2026-12-03T11:12:19+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-03T17:30:59+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "749e309d71c6b75e",
-"title": "Les États-Unis sonnent l’alerte générale sur le chiffrement… sans dire pourquoi",
-"link": "https://next.ink/271829/les-etats-unis-sonnent-lalerte-generale-sur-le-chiffrement-sans-dire-pourquoi/",
-"summary": "Entreprises privées et institutions publiques des États-Unis s’unissent pour mettre en garde contre les avancées de l’IA sur la cybersécurité et…",
-"source": "Next",
-"date": "2026-12-03T10:52:54+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-07T17:35:46+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "77a447b57de95a5c",
-"title": "Présidentielle 2027 : « Ce serait un recul démocratique que certains vidéastes, par crainte des sanctions de l’autorité de régulation des médias, renoncent à parler de politique »",
-"link": "https://www.lemonde.fr/idees/article/2026/12/03/presidentielle-2027-ce-serait-un-recul-democratique-que-certains-videastes-par-crainte-des-sanctions-de-l-autorite-de-regulation-des-medias-renoncent-a-parler-de-politique_6817855_3232.html",
-"summary": "La décision de l’Arcom d’imposer le pluralisme politique aux créateurs de contenus numériques en amont du scrutin risque d’être contre-productive, car leur audience dépend avant tout d’algorithmes qu’il faudrait réguler, expliquent trois experts du débat public dans une tribune au « Monde ».",
-"source": "Le Monde – Pixels",
-"date": "2026-12-03T10:00:07+00:00",
-"topics": [
-"numerique"
-],
-"natures": [],
-"added": "2026-12-03T17:30:59+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "066dd2f8449141c3",
-"title": "DSA : Bruxelles accuse Meta de laisser proliférer les arnaques publicitaires sur Facebook et Instagram",
-"link": "https://www.zdnet.fr/actualites/dsa-bruxelles-accuse-meta-de-laisser-proliferer-les-arnaques-publicitaires-sur-facebook-et-instagram-509227.htm#xtor=RSS-1",
-"summary": "La Commission européenne reproche à Meta de manquer à ses obligations de protection contre la fraude publicitaire sur ses plateformes.",
-"source": "ZDNet France",
-"date": "2026-12-03T07:12:00+00:00",
-"topics": [
-"numerique"
-],
-"natures": [
-"Sanction"
-],
-"added": "2026-12-03T18:29:19+00:00",
 "official": false,
 "lang": "fr"
 }
