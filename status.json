@@ -117,7 +117,7 @@
 "name": "Le Monde – Pixels",
 "ok": true,
 "items": 20,
-"new": 1
+"new": 0
 },
 {
 "name": "Next",
@@ -206,13 +206,13 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 21,
+"items": 20,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 10,
+"items": 9,
 "new": 0
 }
 ]
