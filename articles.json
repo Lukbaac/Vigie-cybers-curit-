@@ -1,5 +1,35 @@
 [
 {
+"id": "2a67482d8c89ecf2",
+"title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+"link": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+"summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks.",
+"source": "BleepingComputer",
+"date": "2026-12-10T23:15:51+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-10T23:35:31+00:00",
+"official": false,
+"lang": "en"
+},
+{
+"id": "5e68968e1c4f5a10",
+"title": "New TurnTag ICS malware changed settings in attacks on water utilities",
+"link": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+"summary": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers.",
+"source": "BleepingComputer",
+"date": "2026-12-10T21:38:10+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-10T23:35:31+00:00",
+"official": false,
+"lang": "en"
+},
+{
 "id": "687df5bb18594cce",
 "title": "Prenez date ! 8 juin 2027 : 6e Journée de recherche sur la vie privée",
 "link": "https://linc.cnil.fr/prenez-date-8-juin-2027-6e-journee-de-recherche-sur-la-vie-privee",
@@ -553,6 +583,23 @@
 "added": "2026-12-08T19:07:16+00:00",
 "official": false,
 "lang": "en"
+},
+{
+"id": "edc8b86346430119",
+"title": "PLFSS 2027 : Comme attendu, Sébastien Lecornu passe par le 49-3... la censure du gouvernement est-elle possible ?",
+"link": "http://www.lequotidiendumedecin.fr/liberal-soins-de-ville/plfss-2027-comme-attendu-sebastien-lecornu-passe-par-le-49-3-la-censure-du-gouvernement-est-elle",
+"summary": "Le Premier ministre Sébastien Lecornu a engagé ce mardi la responsabilité du gouvernement sur le budget de la Sécurité sociale, le premier 49-3 d'une longue série pour faire adopter les textes budgétaires avant Noël.",
+"source": "Le Quotidien du médecin",
+"date": "2026-12-08T18:00:07+00:00",
+"topics": [
+"sante"
+],
+"natures": [
+"Texte"
+],
+"added": "2026-12-10T23:35:31+00:00",
+"official": false,
+"lang": "fr"
 },
 {
 "id": "e1f1b7a25ce53f81",
@@ -1627,21 +1674,6 @@
 ],
 "natures": [],
 "added": "2026-12-04T19:31:15+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "2010bf93f1a408f0",
-"title": "Responsabilité médicale : l’avis contraire de l’expert ne rend pas fautif le traitement validé par les recommandations",
-"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPLXo2U0ZiQTAzcENTb18xNGItbTNlZGRtNGtkTFViYkhCM3NtNHlpQ09ya1l3TTVMeUMtN0UydUNsZlhKeU5sYUhqYzlmdDd5VU5xb0M1UEdZZjdjMWg4Y2NoN3Roc18xcmVRNjYzQlppeW1iSDkyaFFwQnViNDhQUElRZ0xXQ2lLRk9lSURfOS11THpyZ2xPdmhTSmZuS2h2WHRVc3hoRmNHdVpVcEVhR3E4LU5mSzl4UzlmX0EzOVZsdG5qcTBDUGlqMXk?oc=5",
-"summary": "",
-"source": "Dalloz Actualité",
-"date": "2026-12-03T23:03:32+00:00",
-"topics": [
-"sante"
-],
-"natures": [],
-"added": "2026-12-04T06:23:09+00:00",
 "official": false,
 "lang": "fr"
 }
