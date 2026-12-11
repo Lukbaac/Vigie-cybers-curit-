@@ -3,7 +3,7 @@
 "name": "CNIL",
 "ok": true,
 "items": 10,
-"new": 1
+"new": 0
 },
 {
 "name": "CEPD (EDPB)",
@@ -33,7 +33,7 @@
 "name": "Sénat – Textes",
 "ok": true,
 "items": 50,
-"new": 1
+"new": 0
 },
 {
 "name": "CERT-FR – Alertes",
@@ -75,7 +75,7 @@
 "name": "DSIH",
 "ok": true,
 "items": 30,
-"new": 1
+"new": 0
 },
 {
 "name": "Legalis",
@@ -123,7 +123,7 @@
 "name": "Next",
 "ok": true,
 "items": 50,
-"new": 2
+"new": 0
 },
 {
 "name": "LeMagIT",
@@ -135,7 +135,7 @@
 "name": "Silicon.fr",
 "ok": true,
 "items": 50,
-"new": 2
+"new": 0
 },
 {
 "name": "ZDNet France",
@@ -147,30 +147,18 @@
 "name": "Le Monde Informatique – Sécurité",
 "ok": true,
 "items": 50,
-"new": 4
+"new": 0
 },
 {
 "name": "ZATAZ",
 "ok": true,
 "items": 10,
-"new": 3
+"new": 0
 },
 {
 "name": "BleepingComputer",
 "ok": true,
 "items": 15,
-"new": 3
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 100,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 76,
 "new": 0
 },
 {
@@ -182,19 +170,31 @@
 {
 "name": "Google Actualités",
 "ok": true,
+"items": 75,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
 "items": 100,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 57,
+"items": 100,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 44,
+"items": 56,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 43,
 "new": 0
 },
 {
@@ -206,7 +206,7 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 39,
+"items": 38,
 "new": 0
 },
 {
