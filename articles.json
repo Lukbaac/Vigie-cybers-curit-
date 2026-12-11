@@ -1645,36 +1645,5 @@
 "added": "2026-12-04T15:25:06+00:00",
 "official": true,
 "lang": "en"
-},
-{
-"id": "ca21c29715292738",
-"title": "Où se cachent les vieux serveurs des datas centers pour mourir ? Plongée dans leur fin de vie, du recyclage à l’incinérateur",
-"link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/04/ou-se-cachent-les-vieux-serveurs-des-datas-centers-pour-mourir-plongee-dans-leur-fin-de-vie-du-recyclage-a-l-incinerateur_6818193_4355770.html",
-"summary": "« Black-out : la face cachée des data centers » (4/5). Ils durent cinq à sept ans en moyenne, voire moins pour ceux consacrés à l’IA.",
-"source": "Le Monde – Pixels",
-"date": "2026-12-04T07:00:13+00:00",
-"topics": [
-"sante"
-],
-"natures": [],
-"added": "2026-12-04T07:17:22+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "90537fcb27224a9f",
-"title": "Alois Wolff, Watt & Well : Cyber Resilience Act : la cybersécurité, de la surcouche à la clé de voûte",
-"link": "https://www.zdnet.fr/tribune/alois-wolff-watt-well-cyber-resilience-act-la-cybersecurite-de-la-surcouche-a-la-cle-de-voute-508839.htm#xtor=RSS-1",
-"summary": "Après la cyberattaque ayant visé les systèmes de réfrigération de plusieurs centaines de supermarchés français, le Cyber Resilience Act impose de repenser la conception même des équipements connectés.",
-"source": "ZDNet France",
-"date": "2026-12-04T05:12:48+00:00",
-"topics": [
-"numerique",
-"cyber"
-],
-"natures": [],
-"added": "2026-12-04T19:31:15+00:00",
-"official": false,
-"lang": "fr"
 }
 ]
