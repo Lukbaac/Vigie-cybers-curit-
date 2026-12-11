@@ -188,7 +188,7 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 56,
+"items": 55,
 "new": 0
 },
 {
@@ -199,20 +199,18 @@
 },
 {
 "name": "Google Actualités",
-"ok": true,
-"items": 3,
-"new": 0
+"ok": false,
+"error": "HTTP Error 429: Too Many Requests"
+},
+{
+"name": "Google Actualités",
+"ok": false,
+"error": "HTTP Error 429: Too Many Requests"
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 53,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 12,
+"items": 13,
 "new": 0
 }
 ]
