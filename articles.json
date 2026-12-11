@@ -1,5 +1,272 @@
 [
 {
+"id": "4de1312a6e4ea174",
+"title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+"link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+"summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers.",
+"source": "BleepingComputer",
+"date": "2026-12-11T20:16:48+00:00",
+"topics": [
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-11T22:27:35+00:00",
+"official": false,
+"lang": "en"
+},
+{
+"id": "3dc86ab79ec490e7",
+"title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+"link": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+"summary": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown.",
+"source": "BleepingComputer",
+"date": "2026-12-11T17:09:20+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-11T22:27:35+00:00",
+"official": false,
+"lang": "en"
+},
+{
+"id": "e7d9fe4217df9a77",
+"title": "Printemps et Le Five : des données personnelles en vente, par un pirate informatique ?",
+"link": "https://www.zataz.com/printemps-et-le-five-des-donnees-personnelles-en-vente-par-un-pirate-informatique/",
+"summary": "Printemps.com et LeFive.fr : un pirate informatique revendique la vente de centaines de milliers de données personnelles en France.",
+"source": "ZATAZ",
+"date": "2026-12-11T16:24:22+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [],
+"added": "2026-12-11T22:27:35+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "17a6132f412235ff",
+"title": "NIS 2 et DORA : un accord parlementaire débloque la transposition française",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-et-dora-un-accord-parlementaire-debloque-la-transposition-francaise",
+"summary": "Après plusieurs mois d'impasse, députés et sénateurs sont parvenus à un compromis sur le projet de loi relatif à la résilience des infrastructures critiques et à la cybersécurité.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-11T14:58:19+00:00",
+"topics": [
+"cyber"
+],
+"natures": [
+"Texte"
+],
+"added": "2026-12-11T22:27:35+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "2cd56270e8fa7b3e",
+"title": "Résilience des infrastructures critiques et renforcement de la cybersécurité - texte de la commission N° 267",
+"link": "http://www.senat.fr/leg/pjl26-267.html",
+"summary": "Projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité : texte de la commission N° 267 déposé le 10 décembre 2026",
+"source": "Sénat – Textes",
+"date": "2026-12-11T14:55:08+00:00",
+"topics": [
+"cyber"
+],
+"natures": [
+"Texte"
+],
+"added": "2026-12-11T22:27:35+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "8ed90557dfb18c4f",
+"title": "Fuites à la DGFiP : six mois pour répondre à la CNIL",
+"link": "https://www.zataz.com/fuites-a-la-dgfip-six-mois-pour-repondre-a-la-cnil/",
+"summary": "Fuites à la DGFiP : la CNIL impose six mois de mise en conformité. Décryptage des manquements et des priorités.",
+"source": "ZATAZ",
+"date": "2026-12-11T14:46:32+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-11T22:27:35+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "cf58a1d49f90b5f5",
+"title": "Deux systèmes du Cyber Command américain ont été infiltrés par des pirates étrangers",
+"link": "https://next.ink/273751/deux-systemes-du-cyber-command-americain-ont-ete-infiltres-par-des-pirates-etrangers/",
+"summary": "Deux réseaux du Cyber Command des États-Unis ont été piratés récemment par « un adversaire étranger », sans qu’on sache les conséquences réelles.",
+"source": "Next",
+"date": "2026-12-11T14:39:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-11T22:27:35+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "837fdc61dd60f6b2",
+"title": "Microsoft publie un correctif d'urgence pour une faille exploitée dans IIS",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-publie-un-correctif-d-urgence-pour-une-faille-exploitee-dans-iis",
+"summary": "Microsoft a diffusé une mise à jour de sécurité hors cycle pour corriger une vulnérabilité critique dans Internet Information Services (IIS).",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-11T13:52:02+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-11T22:27:35+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "99874dab03a6fa53",
+"title": "☕️ Le vol de données du FBI par ShinyHunters concernerait 100 000 personnes",
+"link": "https://next.ink/brief-article/le-vol-de-donnees-du-fbi-par-shinyhunters-concernerait-100-000-personnes/",
+"summary": "En septembre, le groupe de pirates ShinyHunters avait revendiqué le vol de données de plusieurs milliers d’employés du FBI qu’il n’avait finalement pas publiées après pourtant avoir posé un ultimatum.",
+"source": "Next",
+"date": "2026-12-11T13:24:54+00:00",
+"topics": [
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-11T22:27:35+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "8fba3a2e44bdb3cf",
+"title": "Vshell, des serveurs pirates exposent leurs cibles",
+"link": "https://www.zataz.com/vshell-des-serveurs-pirates-exposent-leurs-cibles/",
+"summary": "Des consoles Vshell révèlent des cibles en Afrique, en Asie et en Amérique latine. Cet article Vshell, des serveurs pirates exposent leurs cibles est apparu en premier sur ZATAZ.COM .",
+"source": "ZATAZ",
+"date": "2026-12-11T12:50:36+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-11T22:27:35+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "00ae8070d0635707",
+"title": "Algorithmes et décisions : comment savoir si les règles relatives aux décisions automatisées s’appliquent ?",
+"link": "https://www.cnil.fr/fr/decisions-automatisees-quelles-regles",
+"summary": "Vous utilisez un logiciel pour trier des candidatures, attribuer des aides ou orienter des usagers ? Le RGPD encadre les décisions prises sans intervention humaine significative lorsqu’elles ont des conséquences importantes pour une personne.",
+"source": "CNIL",
+"date": "2026-12-11T12:00:00+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-11T22:27:35+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "9cd220fbed0c3294",
+"title": "Données de santé : la CNIL autorise l’entrepôt de Vivalto Santé",
+"link": "https://www.silicon.fr/cloud-1370/donnees-de-sante-la-cnil-autorise-l-entrepot-de-vivalto-231080",
+"summary": "Vivalto Santé, troisième acteur de l'hospitalisation privée en France, a obtenu de la CNIL l'autorisation d'exploiter pour dix ans un entrepôt de données de santé.",
+"source": "Silicon.fr",
+"date": "2026-12-11T11:33:02+00:00",
+"topics": [
+"rgpd",
+"sante"
+],
+"natures": [],
+"added": "2026-12-11T22:27:35+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "e126a3d84934a23b",
+"title": "Cybersécurité : accord en CMP pour transposer NIS 2, DORA et REC",
+"link": "https://www.silicon.fr/cybersecurite-1371/cybersecurite-accord-en-cmp-pour-transposer-nis-2-dora-et-231078",
+"summary": "Députés et sénateurs se sont accordés sur la loi qui transpose NIS 2, DORA et REC. Reste le vote définitif d'un texte qui fixe les obligations cyber des entités régulées et de leurs dirigeants.",
+"source": "Silicon.fr",
+"date": "2026-12-11T11:30:28+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-11T22:27:35+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "66a252309adcfac1",
+"title": "GitHub says hackers breached 4,300 internal repos in May incident",
+"link": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+"summary": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident.",
+"source": "BleepingComputer",
+"date": "2026-12-11T10:58:58+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-11T22:27:35+00:00",
+"official": false,
+"lang": "en"
+},
+{
+"id": "0e446c8fe1f5207e",
+"title": "Télémétrie industrielle : Flare révèle des milliers d'équipements exposés sur Internet",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/telemetrie-industrielle-flare-revele-des-milliers-d-equipements-exposes-sur-internet",
+"summary": "Une étude de Flare met en évidence les risques liés à l'exposition sur Internet de milliers de dispositifs de télémétrie utilisés dans la surveillance des crues, la gestion de l'eau et le positionnement de précision.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-11T10:14:15+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-11T22:27:35+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "099a13afde84ad54",
+"title": "Tesla : sa conduite assistée divise les Européens avant un vote décisif",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/tesla-sa-conduite-assistee-divise-les-europeens-avant-un-vote-decisif",
+"summary": "Alors que l'Union européenne pourrait autoriser le déploiement du logiciel Tesla Assisted Driving le 15 décembre, seuls 52 % des Européens interrogés dans six pays soutiennent son arrivée.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-11T08:12:30+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-11T22:27:35+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "c011acdaaa3f2a5b",
+"title": "DMP : un décret précise les règles de transmission des lettres de liaison et d’accès aux données",
+"link": "https://dsih.fr/articles/6504/dmp-un-decret-precise-les-regles-de-transmission-des-lettres-de-liaison-et-dacces-aux-donnees",
+"summary": "Publié au Journal officiel du 10 décembre 2026, le décret n° 2026-1145 du 8 décembre modifie plusieurs dispositions relatives au dossier médical partagé (DMP).",
+"source": "DSIH",
+"date": "2026-12-11T00:00:00+00:00",
+"topics": [
+"sante"
+],
+"natures": [
+"Texte"
+],
+"added": "2026-12-11T22:27:35+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "2a67482d8c89ecf2",
 "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
 "link": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
@@ -1349,285 +1616,6 @@
 "Fuite de données"
 ],
 "added": "2026-12-05T14:43:59+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "524e2ebfc0379675",
-"title": "G.SKILL website hacked to distribute malware in software downloads",
-"link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-"summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices.",
-"source": "BleepingComputer",
-"date": "2026-12-04T21:56:42+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-04T22:45:10+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "20031fd0211e33bb",
-"title": "IA et cryptographie : l’ANSII appelle à accélérer la transition post-quantique",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-et-cryptographie-l-anssi-maintient-le-cap-sur-2030",
-"summary": "Les avancées de l'intelligence artificielle dans la résolution de problèmes mathématiques utilisés en cryptographie ne constituent pas, à ce stade, une menace opérationnelle immédiate, selon l'Anssi.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-04T18:04:33+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-04T19:31:15+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "541900309865f2a8",
-"title": "Données personnelles : Free met à jour ses conditions relatives à l’entraînement d’IA",
-"link": "https://next.ink/272314/donnees-personnelles-free-met-a-jour-ses-conditions-relatives-a-lentrainement-dia/",
-"summary": "Free a annoncé par mail à ses abonnés une mise à jour de la politique de confidentialité qui encadre l’utilisation de leurs données personnelles.",
-"source": "Next",
-"date": "2026-12-04T16:58:00+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-04T19:31:15+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "ad3d93a91fce7888",
-"title": "Cyberattaques en série, les systèmes IT sous pression",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-les-systemes-it-sous-pression",
-"summary": "Cloud militaire américain, infrastructures critiques suisses, administration britannique, SAP et AFP ont été touchés par des incidents de sécurité ces derniers jours.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-04T16:31:15+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-04T19:31:15+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "c2b397d7f101ba9d",
-"title": "La NSA et les géants de la tech alertent sur l'avenir du chiffrement Internet",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/la-nsa-et-les-geants-de-la-tech-alertent-sur-l-avenir-du-chiffrement-internet",
-"summary": "La NSA et plusieurs acteurs majeurs de la technologie américaine appellent à accélérer la migration vers des systèmes de chiffrement résistants aux ordinateurs quantiques.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-04T16:17:56+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-04T19:31:15+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "5af70b9a004220c7",
-"title": "Kubii et DoorDash victimes de fuites de données",
-"link": "https://next.ink/272319/kubii-et-doordash-victimes-de-fuites-de-donnees/",
-"summary": "Les fuites de données se suivent sans nécessairement se ressembler. Au tour de Kubii et DoorDash d’être touchés par des incidents de sécurité qui vont alimenter des campagnes de hameçonnage.",
-"source": "Next",
-"date": "2026-12-04T15:49:13+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-04T19:31:15+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "7eee6410dd9b422d",
-"title": "NIS 2 : la Bretagne mobilise ses experts cyber pour accompagner 1 700 établissements",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-la-bretagne-mobilise-ses-experts-cyber-pour-accompagner-1-700-etablissements",
-"summary": "Après l'adoption en première lecture du projet de loi Résilience par l'Assemblée nationale, Bretagne Cyber Alliance lance une série de cinq rendez-vous à travers la région.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-04T15:05:04+00:00",
-"topics": [
-"cyber"
-],
-"natures": [
-"Texte"
-],
-"added": "2026-12-04T15:25:06+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "89f0fedf826e8b38",
-"title": "AstraZeneca : des pirates revendiquent le vol de données de plus de 751 000 patients",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/astrazeneca-des-pirates-revendiquent-le-vol-de-donnees-de-plus-de-751-000-patients",
-"summary": "Le groupe cybercriminel Inception affirme avoir dérobé 35 Go de données au laboratoire pharmaceutique AstraZeneca, dont des informations médicales et des documents de recherche clinique confidentiels.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-04T14:53:52+00:00",
-"topics": [
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-12-04T15:25:06+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "da98e73ba22e9ad4",
-"title": "RSSI 2030 : après les remparts, l’arbitrage",
-"link": "https://www.silicon.fr/cybersecurite-1371/rssi-2030-apres-les-remparts-larbitrage-230884",
-"summary": "Que seront les RSSI en 2030 ? Quinze responsables de la cybersécurité de grands groupes français se sont projetés dans le rapport « Prospective – RSSI 2030 » du Campus Cyber.",
-"source": "Silicon.fr",
-"date": "2026-12-04T14:41:56+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-04T15:25:06+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "1d8e19e4666eaa51",
-"title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-"link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-"summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware.",
-"source": "BleepingComputer",
-"date": "2026-12-04T14:15:23+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-04T15:25:06+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "b531c552741537b0",
-"title": "En Europe, la souveraineté numérique reste un dilemme",
-"link": "https://www.lemagit.fr/actualites/366655488/En-Europe-la-souverainete-numerique-reste-un-dilemme",
-"summary": "Alors que les parties prenantes au sein des entreprises ont encore du mal à s’entendre sur la définition de la souveraineté numérique, lors du Built It Summit, les intervenants d’Eurostack, d’EuroCommons, de l’aDRI, de Scaleway, de Capgemini et de DSI de grands groupes sont revenus sur les leviers et les freins à…",
-"source": "LeMagIT",
-"date": "2026-12-04T13:52:00+00:00",
-"topics": [
-"numerique"
-],
-"natures": [],
-"added": "2026-12-04T19:31:15+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "3d9e142dd923bb45",
-"title": "Un agent autonome a tenté de pirater Perplexity pour dérober des identifiants cloud",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/un-agent-autonome-a-tente-de-pirater-perplexity-pour-derober-des-identifiants-cloud",
-"summary": "Entre fin octobre et début novembre, Perplexity a été la cible d'une campagne de cyberattaque orchestrée par un agent autonome utilisant l’IA.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-04T13:44:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-04T15:25:06+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "0bb05cc47cca79d2",
-"title": "Le CHU de Bordeaux visé par une cyberattaque, les données personnelles de 4 millions de patients exposées",
-"link": "https://www.lemonde.fr/pixels/article/2026/12/04/le-chu-de-bordeaux-vise-par-une-cyberattaque-les-donnees-personnes-de-4-millions-de-patients-divulguees_6818243_4408996.html",
-"summary": "D’après le site spécialisé FrenchBreaches, les auteurs de la cyberattaque revendiquent l’extraction de près de 4 millions de fiches d’identité de patients, de plus de 71 millions de prescriptions médicales, de près de 22 millions d’enregistrements de séjours hospitaliers et de centaines de millions de résultats…",
-"source": "Le Monde – Pixels",
-"date": "2026-12-04T13:21:23+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [],
-"added": "2026-12-04T15:25:06+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "ffae6a2508c5dcba",
-"title": "Fuite de données : le champagne piraté avant Noël ?",
-"link": "https://www.zataz.com/fuite-de-donnees-le-champagne-pirate-avant-noel/",
-"summary": "Le 30 novembre 2026, le cybercriminel Chimera, précédemment connu sous le pseudonyme Chimeraz, a annoncé la diffusion de données présentées comme provenant de Champagne.fr.",
-"source": "ZATAZ",
-"date": "2026-12-04T12:45:03+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-12-04T15:25:06+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "82543f3d7628bf6b",
-"title": "☕️ Cybersécurité : sept mois après l’annonce, l’État précise la répartition des 200 millions",
-"link": "https://next.ink/brief-article/cybersecurite-sept-mois-apres-lannonce-letat-precise-la-repartition-des-200-millions/",
-"summary": "L’annonce était attendue depuis… le mois d’avril, après l’annonce de Sébastien Lecornu d’un plan pour renforcer la cybersécurité de l’État et essayer de stopper l’hémorragie des « fuites » de données.",
-"source": "Next",
-"date": "2026-12-04T12:30:30+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-04T15:25:06+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "0ca4eff3f62cfcc6",
-"title": "Au Royaume-Uni, certaines organisations n’auront plus le droit de céder aux rançongiciels",
-"link": "https://www.lemagit.fr/actualites/366655716/Au-Royaume-Uni-certaines-organisations-nauront-plus-de-droit-de-ceder-aux-rancongiciels",
-"summary": "Les opérateurs d’infrastructures critiques, les hôpitaux, les conseils municipaux et les écoles seront parmi ceux à qui il sera interdit de céder aux demandes des cybercriminels.",
-"source": "LeMagIT",
-"date": "2026-12-04T12:08:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-04T19:31:15+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "1cec3f2244a40610",
-"title": "Journée RGPD à Poitiers : des échanges au cœur des enjeux numériques",
-"link": "https://www.cnil.fr/fr/retour-journee-rgpd-poitiers",
-"summary": "Plus de 200 professionnels se sont réunis à Poitiers pour la journée RGPD de la CNIL. Cet évènement a été l’occasion d’échanger sur les enjeux numériques liés à la cybersécurité, à l’intelligence artificielle ou à l’éducation, mais aussi sur l’évolution du rôle des DPO.",
-"source": "CNIL",
-"date": "2026-12-04T12:00:00+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [],
-"added": "2026-12-04T15:25:06+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "69625c425cecd9ec",
-"title": "Les craintes d'une IA capable de casser le chiffrement secouent les marchés financiers",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-craintes-d-une-ia-capable-de-casser-le-chiffrement-secouent-les-marches-financiers",
-"summary": "Les récentes découvertes en cryptographie et les avertissements des autorités américaines ébranlent les marchés des cryptoactifs et profitent aux valeurs de la cybersécurité.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-04T09:43:39+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-04T15:25:06+00:00",
 "official": false,
 "lang": "fr"
 }
