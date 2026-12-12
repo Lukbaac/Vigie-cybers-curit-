@@ -32,7 +32,7 @@
 {
 "name": "Sénat – Textes",
 "ok": true,
-"items": 50,
+"items": 47,
 "new": 0
 },
 {
@@ -170,7 +170,7 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 75,
+"items": 73,
 "new": 0
 },
 {
@@ -188,14 +188,13 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 56,
+"items": 54,
 "new": 0
 },
 {
 "name": "Google Actualités",
-"ok": true,
-"items": 43,
-"new": 0
+"ok": false,
+"error": "HTTP Error 429: Too Many Requests"
 },
 {
 "name": "Google Actualités",
@@ -206,13 +205,13 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 38,
+"items": 34,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 15,
+"items": 20,
 "new": 0
 }
 ]
