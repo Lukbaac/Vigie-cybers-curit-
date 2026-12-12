@@ -170,7 +170,7 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 73,
+"items": 72,
 "new": 0
 },
 {
@@ -188,13 +188,14 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 54,
+"items": 59,
 "new": 0
 },
 {
 "name": "Google Actualités",
-"ok": false,
-"error": "HTTP Error 429: Too Many Requests"
+"ok": true,
+"items": 45,
+"new": 0
 },
 {
 "name": "Google Actualités",
@@ -205,13 +206,13 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 34,
+"items": 33,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 20,
+"items": 19,
 "new": 0
 }
 ]
