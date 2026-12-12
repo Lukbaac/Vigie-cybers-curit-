@@ -1,5 +1,37 @@
 [
 {
+"id": "27a613f910e27da6",
+"title": "Les ministères de la santé, du travail et de l’économie visés par des cyberattaques, sans vol de données",
+"link": "https://www.lemonde.fr/pixels/article/2026/12/12/les-ministeres-de-la-sante-du-travail-et-de-l-economie-vises-par-des-cyberattaques-sans-vol-de-donnees_6821192_4408997.html",
+"summary": "Jeudi, la Commission nationale de l’informatique et des libertés avait mis en demeure la direction générale des finances publiques pour « de nombreux manquements », après deux intrusions cet été qui ont conduit au vol des données de près de 1 million de particuliers et professionnels.",
+"source": "Le Monde – Pixels",
+"date": "2026-12-12T20:39:54+00:00",
+"topics": [
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-12T21:05:37+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "ce76145040e8ca4d",
+"title": "Agence de communication piratée, journalistes ciblés",
+"link": "https://www.zataz.com/agence-de-communication-piratee-journalistes-cibles/",
+"summary": "Le 8 décembre 2026, une agence de communication française piratée a servi de relais à un hameçonnage ciblant des journalistes.",
+"source": "ZATAZ",
+"date": "2026-12-12T09:50:51+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-12T21:05:37+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "4de1312a6e4ea174",
 "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
 "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
@@ -1582,41 +1614,6 @@
 "natures": [],
 "added": "2026-12-05T22:28:55+00:00",
 "official": true,
-"lang": "fr"
-},
-{
-"id": "47bf1304c983de9e",
-"title": "Opération Lotus, anatomie d’une fausse fuite de données",
-"link": "https://www.zataz.com/operation-lotus-anatomie-dune-fausse-fuite-de-donnees/",
-"summary": "Opération Lotus de ZATAZ révèle comment une fausse fuite de données passe des forums pirates aux alertes sur X.",
-"source": "ZATAZ",
-"date": "2026-12-05T12:28:06+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-12-05T14:43:59+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "cc28d0070c62a745",
-"title": "BrixHub, trois mises en examen pour des données volées",
-"link": "https://www.zataz.com/brixhub-trois-mises-en-examen-pour-des-donnees-volees/",
-"summary": "Affaire BrixHub : trois mises en examen. Les enquêtes de ZATAZ éclairent les usages des lookups et le risque de doxxing.",
-"source": "ZATAZ",
-"date": "2026-12-05T08:56:13+00:00",
-"topics": [
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-12-05T14:43:59+00:00",
-"official": false,
 "lang": "fr"
 }
 ]
