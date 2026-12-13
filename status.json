@@ -15,7 +15,7 @@
 "name": "LINC (CNIL)",
 "ok": true,
 "items": 10,
-"new": 1
+"new": 0
 },
 {
 "name": "Commission européenne – Numérique",
@@ -170,7 +170,7 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 67,
+"items": 68,
 "new": 0
 },
 {
@@ -194,7 +194,7 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 47,
+"items": 46,
 "new": 0
 },
 {
@@ -211,8 +211,7 @@
 },
 {
 "name": "Google Actualités",
-"ok": true,
-"items": 22,
-"new": 0
+"ok": false,
+"error": "HTTP Error 429: Too Many Requests"
 }
 ]
