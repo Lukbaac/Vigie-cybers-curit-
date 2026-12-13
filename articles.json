@@ -47,6 +47,23 @@
 "lang": "fr"
 },
 {
+"id": "d39a5d4bbfae4ef8",
+"title": "EVE Online data breach exposes players' real-world identities",
+"link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+"summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities.",
+"source": "BleepingComputer",
+"date": "2026-12-12T17:50:56+00:00",
+"topics": [
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-13T22:19:42+00:00",
+"official": false,
+"lang": "en"
+},
+{
 "id": "ce76145040e8ca4d",
 "title": "Agence de communication piratée, journalistes ciblés",
 "link": "https://www.zataz.com/agence-de-communication-piratee-journalistes-cibles/",
@@ -1550,22 +1567,5 @@
 "added": "2026-12-07T17:35:46+00:00",
 "official": false,
 "lang": "fr"
-},
-{
-"id": "aed2d28d20a6af93",
-"title": "Liberty Mutual investigates data breach after hackers email customers",
-"link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-"summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information.",
-"source": "BleepingComputer",
-"date": "2026-12-06T21:01:30+00:00",
-"topics": [
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-12-07T20:16:12+00:00",
-"official": false,
-"lang": "en"
 }
 ]
