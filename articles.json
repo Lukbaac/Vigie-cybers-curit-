@@ -1,5 +1,20 @@
 [
 {
+"id": "1df7dbce5b6ee666",
+"title": "Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions",
+"link": "https://www.zataz.com/nouvelle-cyber-attaque-au-finistere-des-finances-lia-accelere-les-intrusions/",
+"summary": "Bercy suspend ses services informatiques après une cyberattaque. Microsoft confirme l’usage d’ARTEX contre NemesIIS.",
+"source": "ZATAZ",
+"date": "2026-12-13T07:32:24+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-13T20:24:51+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "5426ef989597f3ab",
 "title": "Convaincre ou manipuler ? L'éthique du numérique à l'épreuve des urnes, le 16 novembre à la CNIL",
 "link": "https://linc.cnil.fr/convaincre-ou-manipuler-lethique-du-numerique-lepreuve-des-urnes-le-16-novembre-la-cnil",
@@ -1550,38 +1565,6 @@
 "Fuite de données"
 ],
 "added": "2026-12-07T20:16:12+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "af6bbfa027ecd5ce",
-"title": "FBI urges automated defenses against AI-powered cyberattacks",
-"link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-"summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks.",
-"source": "BleepingComputer",
-"date": "2026-12-06T17:23:14+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-06T18:57:48+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "3873e33ee28e048a",
-"title": "Monash IVF data breach exposes fertility, patient data",
-"link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
-"summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients.",
-"source": "BleepingComputer",
-"date": "2026-12-06T15:13:25+00:00",
-"topics": [
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-12-06T15:58:41+00:00",
 "official": false,
 "lang": "en"
 }
