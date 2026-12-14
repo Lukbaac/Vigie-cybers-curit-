@@ -3,7 +3,7 @@
 "name": "CNIL",
 "ok": true,
 "items": 10,
-"new": 0
+"new": 1
 },
 {
 "name": "CEPD (EDPB)",
@@ -32,7 +32,7 @@
 {
 "name": "Sénat – Textes",
 "ok": true,
-"items": 45,
+"items": 46,
 "new": 0
 },
 {
@@ -45,7 +45,7 @@
 "name": "CERT-FR – Actualités",
 "ok": true,
 "items": 40,
-"new": 0
+"new": 1
 },
 {
 "name": "Cybermalveillance.gouv.fr",
@@ -57,7 +57,7 @@
 "name": "Conseil national de l'Ordre des médecins",
 "ok": true,
 "items": 10,
-"new": 0
+"new": 10
 },
 {
 "name": "noyb",
@@ -75,7 +75,7 @@
 "name": "DSIH",
 "ok": true,
 "items": 30,
-"new": 0
+"new": 3
 },
 {
 "name": "Legalis",
@@ -99,7 +99,7 @@
 "name": "Le Quotidien du médecin",
 "ok": true,
 "items": 50,
-"new": 0
+"new": 1
 },
 {
 "name": "What's up Doc",
@@ -117,13 +117,13 @@
 "name": "Le Monde – Pixels",
 "ok": true,
 "items": 20,
-"new": 0
+"new": 3
 },
 {
 "name": "Next",
 "ok": true,
 "items": 50,
-"new": 0
+"new": 2
 },
 {
 "name": "LeMagIT",
@@ -135,30 +135,42 @@
 "name": "Silicon.fr",
 "ok": true,
 "items": 50,
-"new": 0
+"new": 1
 },
 {
 "name": "ZDNet France",
 "ok": true,
 "items": 50,
-"new": 0
+"new": 2
 },
 {
 "name": "Le Monde Informatique – Sécurité",
 "ok": true,
 "items": 50,
-"new": 0
+"new": 6
 },
 {
 "name": "ZATAZ",
 "ok": true,
 "items": 10,
-"new": 0
+"new": 2
 },
 {
 "name": "BleepingComputer",
 "ok": true,
 "items": 15,
+"new": 4
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 100,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 76,
 "new": 0
 },
 {
@@ -170,49 +182,36 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 66,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
 "items": 100,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 100,
+"items": 60,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": false,
+"error": "HTTP Error 429: Too Many Requests"
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 3,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 61,
+"items": 34,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 48,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 2,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 31,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 20,
+"items": 24,
 "new": 0
 }
 ]
