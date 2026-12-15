@@ -62,8 +62,8 @@
 {
 "name": "noyb",
 "ok": true,
-"items": 295,
-"new": 0
+"items": 296,
+"new": 1
 },
 {
 "name": "Lexing Alain Bensoussan",
@@ -75,7 +75,7 @@
 "name": "DSIH",
 "ok": true,
 "items": 30,
-"new": 0
+"new": 1
 },
 {
 "name": "Legalis",
@@ -117,7 +117,7 @@
 "name": "Le Monde – Pixels",
 "ok": true,
 "items": 20,
-"new": 0
+"new": 1
 },
 {
 "name": "Next",
@@ -170,7 +170,7 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 77,
+"items": 79,
 "new": 0
 },
 {
@@ -183,12 +183,6 @@
 "name": "Google Actualités",
 "ok": true,
 "items": 100,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 61,
 "new": 0
 },
 {
@@ -200,13 +194,19 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 3,
+"items": 50,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 33,
+"items": 4,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 32,
 "new": 0
 },
 {

@@ -1,5 +1,56 @@
 [
 {
+"id": "911e4f27c0081ad2",
+"title": "noyb takes Luxembourgish and Austrian DPAs to court for shielding Amazon",
+"link": "https://noyb.eu/en/noyb-takes-luxembourgish-and-austrian-dpas-court-shielding-amazon",
+"summary": "Data Subject Rights Almost 8 years ago (!), noyb filed a relatively simple complaint against Amazon, because it failed to fully answer a user’s access request (Article 15 GDPR).",
+"source": "noyb",
+"date": "2026-12-15T06:00:00+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-15T08:07:28+00:00",
+"official": false,
+"lang": "en"
+},
+{
+"id": "46f9ebe783e02d65",
+"title": "Données confidentielles et relations amoureuses au travail : que dit le droit français ?",
+"link": "https://www.lemonde.fr/vie-au-travail/article/2026/12/15/donnees-confidentielles-et-relations-amoureuses-au-travail-que-dit-le-droit-francais_6821774_6768900.html",
+"summary": "Après l’affaire Nvidia, le juriste Jean-Emmanuel Ray analyse dans sa chronique ce que risque un salarié à l’origine d’une fuite de données, notamment du fait d’une relation.",
+"source": "Le Monde – Pixels",
+"date": "2026-12-15T05:00:12+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-15T08:07:28+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "75bdfd6997e02590",
+"title": "Réutilisation des données de santé : la fin de la zone grise, place à la conformité by design !",
+"link": "https://dsih.fr/articles/6511/reutilisation-des-donnees-de-sante-la-fin-de-la-zone-grise-place-a-la-conformite-by-design",
+"summary": "Longtemps perçue comme une zone grise, la réutilisation des données de santé (« secondary use ») bénéficie aujourd'hui en France d'un cadre bien balisé, le référentiel relatif aux entrepôts de données de santé et la jurisprudence de sanctions en précisant concrètement les exigences.",
+"source": "DSIH",
+"date": "2026-12-15T00:00:00+00:00",
+"topics": [
+"sante"
+],
+"natures": [
+"Jurisprudence",
+"Doctrine"
+],
+"added": "2026-12-15T08:07:28+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "2faabebd9cf9a5f6",
 "title": "Procédure d'autorisation d'exercice des PADHUE (Liste B)",
 "link": "https://www.conseil-national.medecin.fr/publications/documentation/fiches-pratiques/procedure-dautorisation-dexercice-padhue-liste-0",
@@ -1725,51 +1776,6 @@
 "date": "2026-12-08T08:14:16+00:00",
 "topics": [
 "cyber"
-],
-"natures": [],
-"added": "2026-12-08T17:13:27+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "5f2788f9bd239e4c",
-"title": "Des domaines suspects imitent des sites éducatifs",
-"link": "https://www.zataz.com/des-domaines-suspects-imitent-des-sites-educatifs/",
-"summary": "ZATAZ repère des domaines proches de sites éducatifs. Quels risques de phishing et comment vérifier un courriel ?",
-"source": "ZATAZ",
-"date": "2026-12-08T07:13:33+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-08T17:13:27+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "8b8f4665cf3ee316",
-"title": "« Une coupure temporaire d’Internet pourrait devoir être envisagée si trop de systèmes essentiels étaient déclarés vulnérables »",
-"link": "https://www.lemonde.fr/idees/article/2026/12/08/une-coupure-temporaire-d-internet-pourrait-devoir-etre-envisagee-si-trop-de-systemes-essentiels-etaient-declares-vulnerables_6819431_3232.html",
-"summary": "Des membres de l’équipe cybersécurité et cryptographie de Télécom Paris alertent, dans une tribune au « Monde », sur les dangers que fait peser l’intelligence artificielle sur la sécurité de la cryptologie, clé de voûte des échanges numériques.",
-"source": "Le Monde – Pixels",
-"date": "2026-12-08T06:00:03+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-08T17:13:27+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "1c21fc62d38f5341",
-"title": "Grâce à Claude, j'ai visionné deux heures d'enregistrements de vidéosurveillance en trois minutes – après avoir entendu frapper à la porte au milieu de la nuit",
-"link": "https://www.zdnet.fr/actualites/grace-a-claude-jai-visionne-deux-heures-denregistrements-de-videosurveillance-en-trois-minutes-apres-avoir-entendu-frapper-a-la-porte-au-milieu-de-la-nuit-509500.htm#xtor=RSS-1",
-"summary": "La demande d'un policier a mis à l'épreuve les compétences de Claude en matière d'analyse vidéo. J'ai ensuite tenté une fouille dans le jardin, qui a pris une tournure tout à fait inattendue.",
-"source": "ZDNet France",
-"date": "2026-12-08T04:12:49+00:00",
-"topics": [
-"rgpd"
 ],
 "natures": [],
 "added": "2026-12-08T17:13:27+00:00",
