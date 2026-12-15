@@ -383,6 +383,23 @@
 "lang": "fr"
 },
 {
+"id": "35d88e5af934db76",
+"title": "Deloitte discloses data breach affecting employee payroll info",
+"link": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+"summary": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September.",
+"source": "BleepingComputer",
+"date": "2026-12-14T10:40:07+00:00",
+"topics": [
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-15T02:26:26+00:00",
+"official": false,
+"lang": "en"
+},
+{
 "id": "54b074501fcf0631",
 "title": "Le Royaume-Uni accuse la Russie d’avoir cyberattaqué son secteur énergétique",
 "link": "https://next.ink/273866/le-royaume-uni-accuse-la-russie-davoir-cyberattaque-son-secteur-energetique/",
@@ -409,6 +426,21 @@
 ],
 "natures": [],
 "added": "2026-12-14T23:31:59+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "641291873c57f97b",
+"title": "France / Algérie : un pirate revendique des vols de données",
+"link": "https://www.zataz.com/algerie-un-pirate-revendique-des-vols-de-donnees/",
+"summary": "Un pirate revendique des vols de données d’entreprises, notamment en Algérie. ZATAZ analyse la piste des accès NumiditCloud.",
+"source": "ZATAZ",
+"date": "2026-12-14T08:47:54+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-15T02:26:26+00:00",
 "official": false,
 "lang": "fr"
 },
