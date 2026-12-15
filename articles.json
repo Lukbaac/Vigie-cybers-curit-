@@ -1,5 +1,164 @@
 [
 {
+"id": "bdddc502fa7d0873",
+"title": "Article 2/3 : Jeux de données et Expérimentations",
+"link": "https://linc.cnil.fr/article-23-jeux-de-donnees-et-experimentations",
+"summary": "Afin de réaliser leurs expériences de détections, le PEReN a d’abord dû créer un jeu de données de deepfakes possédant certaines caractéristiques.",
+"source": "LINC (CNIL)",
+"date": "2026-12-15T12:13:08+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-15T12:13:08+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "5163397cbe93eed5",
+"title": "Rapport social unique",
+"link": "https://www.cnil.fr/fr/rapport-social-unique",
+"summary": "Le rapport social unique (RSU) rassemble les données essentielles sur l’emploi, la formation, les rémunérations et l’égalité professionnelle au sein de la CNIL.",
+"source": "CNIL",
+"date": "2026-12-15T12:00:00+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-15T12:13:08+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "79acdf60b95c501c",
+"title": "Cyberattaques contre 700 supermarchés : l'UE sanctionne une unité iranienne",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-contre-700-supermarches-l-ue-sanctionne-une-unite-iranienne",
+"summary": "Après les cyberattaques ayant perturbé les installations frigorifiques de 700 supermarchés français, l'Union européenne sanctionne trois ressortissants iraniens et une unité cyber-offensive liée aux Gardiens de la révolution islamique.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-15T12:00:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [
+"Sanction"
+],
+"added": "2026-12-15T12:13:08+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "b95594f903117639",
+"title": "NIS2 et fuites de données : ce que change le texte",
+"link": "https://www.zataz.com/nis2-et-fuites-de-donnees-ce-que-change-le-texte/",
+"summary": "Le projet de loi Résilience transpose NIS2 et précise l’information du public face aux risques après une fuite de données.",
+"source": "ZATAZ",
+"date": "2026-12-15T10:41:15+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [
+"Texte",
+"Fuite de données"
+],
+"added": "2026-12-15T12:13:08+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "604eb10ca9c3ad14",
+"title": "iLovePDF victime d'une fuite de données après une intrusion",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ilovepdf-victime-d-une-fuite-de-donnees-apres-une-intrusion",
+"summary": "Le service de traitement de fichiers PDF iLovePDF a confirmé un accès non autorisé à une partie de ses systèmes informatiques.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-15T10:17:02+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-15T12:13:08+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "d6ed376aaa92fd59",
+"title": "Cybersécurité : Red Hat corrige plus de 1 000 failles inconnues pour contrer les menaces liées à l’IA",
+"link": "https://www.zdnet.fr/actualites/cybersecurite-red-hat-corrige-plus-de-1-000-failles-inconnues-pour-contrer-les-menaces-liees-a-lia-510115.htm#xtor=RSS-1",
+"summary": "Avec Lightwell, Red Hat et IBM accélèrent la détection et la correction des vulnérabilités non divulguées dans les environnements logiciels d’entreprise.",
+"source": "ZDNet France",
+"date": "2026-12-15T10:12:12+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-15T12:13:08+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "241332acbef28f3a",
+"title": "Apple Safari 27 bloque les identifiants publicitaires alternatifs aux cookies tiers",
+"link": "https://www.zdnet.fr/actualites/apple-safari-27-bloque-les-identifiants-publicitaires-alternatifs-aux-cookies-tiers-510136.htm#xtor=RSS-1",
+"summary": "Depuis le déploiement de Safari 27 sur iOS et macOS, Apple bloque au niveau réseau plusieurs identifiants publicitaires censés remplacer les cookies tiers, dont ID5, UID2 et LiveRamp.",
+"source": "ZDNet France",
+"date": "2026-12-15T10:12:08+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-15T12:13:08+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "8a136bc71d88d984",
+"title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+"link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+"summary": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates.",
+"source": "BleepingComputer",
+"date": "2026-12-15T09:54:27+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-15T12:13:08+00:00",
+"official": false,
+"lang": "en"
+},
+{
+"id": "e2197115a2259c7f",
+"title": "La cybersécurité reste un point faible des TPE-PME françaises",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/la-cybersecurite-reste-un-point-faible-des-tpe-pme-francaises",
+"summary": "Si les petites entreprises françaises sont convaincues de l'intérêt d'une présence en ligne, la sécurisation de leurs sites web reste perfectible.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-15T09:24:39+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-15T12:13:08+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "25c4a64832dec183",
+"title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+"link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+"summary": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748.",
+"source": "BleepingComputer",
+"date": "2026-12-15T08:55:30+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-15T12:13:08+00:00",
+"official": false,
+"lang": "en"
+},
+{
 "id": "911e4f27c0081ad2",
 "title": "noyb takes Luxembourgish and Austrian DPAs to court for shielding Amazon",
 "link": "https://noyb.eu/en/noyb-takes-luxembourgish-and-austrian-dpas-court-shielding-amazon",
@@ -29,6 +188,21 @@
 "Fuite de données"
 ],
 "added": "2026-12-15T08:07:28+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "4d48a154701dcc21",
+"title": "Dell Pro : des PC qui protègent votre PME même sans équipe IT",
+"link": "https://www.zdnet.fr/publicite/dell-pro-des-pc-qui-protegent-votre-pme-meme-sans-equipe-it-510169.htm#xtor=RSS-1",
+"summary": "Près de 4 TPE-PME sur 10 ont subi un incident de cybersécurité en un an, selon France Num. La menace est réelle et suppose un suivi quotidien.",
+"source": "ZDNet France",
+"date": "2026-12-15T01:12:28+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-15T12:13:08+00:00",
 "official": false,
 "lang": "fr"
 },
@@ -1666,116 +1840,6 @@
 "date": "2026-12-08T14:24:22+00:00",
 "topics": [
 "sante"
-],
-"natures": [],
-"added": "2026-12-08T17:13:27+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "18f6393a6102b781",
-"title": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
-"link": "https://www.cnil.fr/fr/paname",
-"summary": "À l’occasion de la journée Evaluation et sécurité de l’IA de l’INESIA du 7 décembre 2026, la CNIL, Inria, le PEReN et l’ANSSI annoncent la publication de la première version de PANAME, un outil standardisé d’audit des risques de mémorisation de données personnelles pour les chercheurs, industriels et régulateurs.",
-"source": "CNIL",
-"date": "2026-12-08T12:00:00+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [],
-"added": "2026-12-08T17:13:27+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "8cfc4811356a9789",
-"title": "Cybersécurité : Okta alerte sur la prolifération des agents IA en entreprise",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-okta-alerte-sur-la-proliferation-des-agents-ia-en-entreprise",
-"summary": "Dans ses prévisions pour 2027, Okta place la gestion des identités non humaines parmi les principaux défis des entreprises.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-08T10:09:28+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-08T17:13:27+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "7654e536fa5abf5e",
-"title": "Cybersécurité : 130 M€ fléchés vers l’IA défensive dans le plan de 200 millions de l’État",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-130-m-fleches-vers-l-ia-defensive-dans-le-plan-de-200-millions-de-l-etat",
-"summary": "Sur les 200 M€ annoncés pour renforcer la cybersécurité française, près des deux tiers seront consacrés à l’IA appliquée à la défense numérique.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-08T09:43:14+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-08T17:13:27+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "c7ccdf82657a6dfd",
-"title": "NRG Energy divulgue un vol de données clients",
-"link": "https://www.zataz.com/nrg-energy-divulgue-un-vol-de-donnees-clients/",
-"summary": "NRG Energy signale un vol de données de clients et de prospects. Ses centrales électriques restent opérationnelles.",
-"source": "ZATAZ",
-"date": "2026-12-08T09:00:10+00:00",
-"topics": [
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-12-08T17:13:27+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "64c6b2cd42a10df3",
-"title": "LG Energy Solution relance ses usines après une attaque",
-"link": "https://www.zataz.com/lg-energy-solution-relance-ses-usines-apres-une-attaque/",
-"summary": "Après une cyberattaque, LG Energy Solution a arrêté ses usines de batteries et reprend sa production après contrôle.",
-"source": "ZATAZ",
-"date": "2026-12-08T08:37:35+00:00",
-"topics": [
-"cyber"
-],
-"natures": [
-"Texte"
-],
-"added": "2026-12-08T17:13:27+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "018e26780b6e12e9",
-"title": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
-"link": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
-"summary": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act baertal Tue, 12/08/2026 - 09:16 The European Commission has today designated the first gatekeepers for cloud computing services under the Digital Markets Act (DMA): Amazon, with respect to Amazon Web Services (AWS), and…",
-"source": "Commission européenne – Numérique",
-"date": "2026-12-08T08:16:28+00:00",
-"topics": [
-"numerique"
-],
-"natures": [],
-"added": "2026-12-08T17:13:27+00:00",
-"official": true,
-"lang": "en"
-},
-{
-"id": "8786648870c3e108",
-"title": "Des failles dans des pilotes NVIDIA secondent des pirates",
-"link": "https://www.zataz.com/des-failles-dans-des-pilotes-nvidia-secondent-des-pirates/",
-"summary": "L’hébergeur sud-coréen NHN Cloud confirme un accès non autorisé et l’installation d’un logiciel malveillant dans son infrastructure de Gwangju.",
-"source": "ZATAZ",
-"date": "2026-12-08T08:14:16+00:00",
-"topics": [
-"cyber"
 ],
 "natures": [],
 "added": "2026-12-08T17:13:27+00:00",
