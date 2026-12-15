@@ -1,5 +1,20 @@
 [
 {
+"id": "99713ac13be01705",
+"title": "Le numéro de téléphone du salarié : vers un droit à la continuité de l'identité numérique ? Par Yann-Maël Larher, Docteur en droit.",
+"link": "https://www.village-justice.com/articles/numero-telephone-salarie-vers-droit-continuite-identite-numerique,60541.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
+"summary": "La rupture du contrat de travail peut-elle conduire un salarié à perdre le numéro de téléphone initialement personnel qu'il utilise depuis plusieurs décennies ?",
+"source": "Village de la Justice",
+"date": "2026-12-15T13:02:02+00:00",
+"topics": [
+"numerique"
+],
+"natures": [],
+"added": "2026-12-15T13:02:02+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "bdddc502fa7d0873",
 "title": "Article 2/3 : Jeux de données et Expérimentations",
 "link": "https://linc.cnil.fr/article-23-jeux-de-donnees-et-experimentations",
@@ -433,6 +448,21 @@
 ],
 "natures": [],
 "added": "2026-12-14T23:31:59+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "276d2b93b2fb2289",
+"title": "Cybersécurité, agents, armes : l’INESIA livre son premier diagnostic des risques de l’IA",
+"link": "https://www.silicon.fr/cybersecurite-1371/cybersecurite-agents-armes-linesia-livre-son-premier-diagnostic-des-risques-de-lia-231140",
+"summary": "L’Institut national pour l’évaluation et la sécurité de l’intelligence artificielle (INESIA) a présenté ses premiers rapports techniques.",
+"source": "Silicon.fr",
+"date": "2026-12-14T16:44:55+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-15T13:02:02+00:00",
 "official": false,
 "lang": "fr"
 },
@@ -1339,6 +1369,22 @@
 "lang": "fr"
 },
 {
+"id": "44bc2218426747dc",
+"title": "PANAME : l’outil pour évaluer la mémorisation des données personnelles dans les modèles",
+"link": "https://next.ink/273003/paname-loutil-pour-evaluer-la-memorisation-des-donnees-personnelles-dans-les-modeles/",
+"summary": "Fruit d’une collaboration entre des chercheurs de l’ANSSI, de l’Inria, de la CNIL et de PEReN, PANAME est une bibliothèque qui veut standardiser les audits de risques de mémorisation de données personnelles dans les modèles d’IA.",
+"source": "Next",
+"date": "2026-12-10T11:41:49+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [],
+"added": "2026-12-15T13:02:02+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "96da0957a2011c90",
 "title": "Impôts : la CNIL met en demeure le fisc de sécuriser ses fichiers après les fuites de l'été et les « nombreux manquements », partiellement résolus",
 "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQZTFQMXB0ZUhIc0JTRXB5Vm5qaHh3V2ZsNTItSjFvQlNLeDRramVsZUdLakRhWlVqcWZUYzYzcHRBTXNBRFJzd1JSZFl3UW5Fby1yYk94ckVQbzZYbXBPTlpyM0JhdXQ5ZVBrVHVwZXN5YS1MQ0NVRUJxeVE1NmsyTm1fQzBzTzB6bURkM0lLRVJBVVhLX3ZvQkJFeGZiNnBHWXRyV29EblN5eGk3M1lSSnJQUTdJWm9jemlDMkZYQnpQcUZPenhRNzdHUHJJU3o4dlhwaDdESktnbFBaOTNqOEtRbUtqU185ZWY1SjhRTkp6TlI4cE5EeVduMUloUlVCaDhTazlpQUlNRGcwSnR6OWJTYzNsb0k?oc=5",
@@ -1783,6 +1829,22 @@
 ],
 "natures": [],
 "added": "2026-12-08T17:13:27+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "fc34c2c12b3b647e",
+"title": "IA et RGPD : la CNIL et l’ANSSI publient une V1 de PANAME",
+"link": "https://www.silicon.fr/data-ia-1372/fuites-de-donnees-des-ia-la-cnil-et-l-anssi-publient-paname-230970",
+"summary": "La CNIL, Inria, le PEReN et l'ANSSI diffusent une. une V1 de la bibliothèque open source qui standardise les tests d'extraction de données personnelles, souvent requis pour sortir un modèle d'IA du champ du RGPD.",
+"source": "Silicon.fr",
+"date": "2026-12-08T15:28:22+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [],
+"added": "2026-12-15T13:02:02+00:00",
 "official": false,
 "lang": "fr"
 },
