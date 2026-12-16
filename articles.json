@@ -1,5 +1,35 @@
 [
 {
+"id": "d1816d2f56962ad9",
+"title": "Conférence-séminaire de danah boyd à la CNIL - mercredi 13 janvier 2027",
+"link": "https://linc.cnil.fr/conference-seminaire-de-danah-boyd-la-cnil-mercredi-13-janvier-2027",
+"summary": "De la Fabrique à la protection des données lors d'un recensement, la chercheuse danah boyh sera à la CNIL le mercredi 13 janvier pour présenter et discuter son dernier ouvrage : La Fabrique des données.",
+"source": "LINC (CNIL)",
+"date": "2026-12-16T02:40:18+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-16T02:40:18+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "26f75b91b1605293",
+"title": "La fabrique des IA open source",
+"link": "https://linc.cnil.fr/la-fabrique-des-ia-open-source",
+"summary": "La récente levée de fonds de Mistral AI, largement mise en avant dans les médias français, rappelle que l’open source demeure un mode de production stratégique dans l’industrie de l’intelligence artificielle.",
+"source": "LINC (CNIL)",
+"date": "2026-12-16T02:40:18+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-16T02:40:18+00:00",
+"official": true,
+"lang": "fr"
+},
+{
 "id": "44d51d4265d82579",
 "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
 "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
@@ -1191,6 +1221,23 @@
 "lang": "fr"
 },
 {
+"id": "a0bbc62c45185e61",
+"title": "PLFSS 2027 : Lecornu échappe à la censure dans un Hémicycle sous tension",
+"link": "http://www.lequotidiendumedecin.fr/sante-societe/politique-de-sante/plfss-2027-lecornu-echappe-la-censure-dans-un-hemicycle-sous-tension",
+"summary": "Rejetées vendredi 11 décembre, les deux motions de censure n’ont pas fait vaciller Sébastien Lecornu. Mais le débat sur le PLFSS 2027 a mis à nu les fractures de l’Assemblée.",
+"source": "Le Quotidien du médecin",
+"date": "2026-12-11T14:16:55+00:00",
+"topics": [
+"sante"
+],
+"natures": [
+"Texte"
+],
+"added": "2026-12-16T02:40:18+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "837fdc61dd60f6b2",
 "title": "Microsoft publie un correctif d'urgence pour une faille exploitée dans IIS",
 "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-publie-un-correctif-d-urgence-pour-une-faille-exploitee-dans-iis",
@@ -1743,6 +1790,21 @@
 "Jurisprudence"
 ],
 "added": "2026-12-09T19:28:10+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "4914ad905c884afd",
+"title": "Microsoft : un patch tuesday de décembre colossal",
+"link": "https://www.lemagit.fr/actualites/366655813/Microsoft-un-patch-tuesday-de-decembre-colossal",
+"summary": "La dernière vague de mises à jour de Microsoft impose un défi herculéen aux équipes de sécurité : 1329 vulnérabilités ont été corrigées ce mois-ci.",
+"source": "LeMagIT",
+"date": "2026-12-09T13:35:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-16T02:40:18+00:00",
 "official": false,
 "lang": "fr"
 },
