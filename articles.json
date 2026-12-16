@@ -1,5 +1,118 @@
 [
 {
+"id": "44d51d4265d82579",
+"title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+"link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+"summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware.",
+"source": "BleepingComputer",
+"date": "2026-12-15T20:00:03+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-16T01:36:22+00:00",
+"official": false,
+"lang": "en"
+},
+{
+"id": "4dcd128232f31fe6",
+"title": "BNP Paribas : la filiale de paiement fractionné Floa victime d'un vol de données incluant des IBAN",
+"link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNa0xDdkI4Yl91TldCNU9CV1doQ2NFd2VFZGFkaDhRbUtDLWVEY2w2YnFpWldBOGFQNjBCMDluVVI2WXBhVHpUYWt4UDZvcmdTZm5vdW9rWFlTamg4QkVneFoxcm5URWdrMkc1NlNkV0hpUW9BWGRDcWtUME90ZHJIY0tKTi1hcE5IWGx5ZjBhT2llSF9zbjBRVXdzSFdpWHIyaHlWOGt3Rnh4MmVyWW4way1FWmFYQ096RTNsS3M0QVVneXFLM1Fwa21QTnFPaW5HcjV4c3hJRTkwWmFBaVk4TEk5TzV0eEFBZ21hek85NmExV1k?oc=5",
+"summary": "",
+"source": "Les Echos",
+"date": "2026-12-15T17:06:21+00:00",
+"topics": [
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-16T01:36:22+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "5aa07d29155b80ab",
+"title": "Loi de transposition NIS 2 adoptée : les prochaines étapes",
+"link": "https://www.lexing.law/avocats/loi-de-transposition-nis-2-adoptee-les-prochaines-etapes/2026/12/15/?utm_source=rss&utm_medium=rss&utm_campaign=loi-de-transposition-nis-2-adoptee-les-prochaines-etapes",
+"summary": "Accueil› Actualités› Publications ANALYSE CYBERSÉCURITÉ NIS 2 CONFORMITÉ Loi de transposition NIS 2 adoptée : les prochaines étapes Le Parlement […] L’article Loi de transposition NIS 2 adoptée : les prochaines étapes est apparu en premier sur Lexing Avocats .",
+"source": "Lexing Alain Bensoussan",
+"date": "2026-12-15T16:35:32+00:00",
+"topics": [
+"cyber"
+],
+"natures": [
+"Texte"
+],
+"added": "2026-12-16T01:36:22+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "3109862e3dc144ee",
+"title": "Cybersécurité : le Parlement adopte la transposition de NIS 2",
+"link": "https://www.silicon.fr/cybersecurite-1371/cybersecurite-le-parlement-adopte-la-transposition-de-nis-2-231163",
+"summary": "Après le vote favorable de l'Assemblée puis du Sénat, la France adopte enfin la loi transposant NIS 2, DORA et REC.",
+"source": "Silicon.fr",
+"date": "2026-12-15T16:19:43+00:00",
+"topics": [
+"cyber"
+],
+"natures": [
+"Texte"
+],
+"added": "2026-12-16T01:36:22+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "71077a4195fb1531",
+"title": "☕️ Apple facilite la migration vers le remplaçant d’une app",
+"link": "https://next.ink/brief-article/apple-facilite-la-migration-vers-le-remplacant-dune-app/",
+"summary": "Le règlement sur les marchés numériques (DMA) oblige Apple à accepter dans l’App Store les navigateurs web alternatifs fonctionnant avec leur propre moteur de rendu – comprenez : autre chose que WebKit.",
+"source": "Next",
+"date": "2026-12-15T15:19:00+00:00",
+"topics": [
+"numerique"
+],
+"natures": [],
+"added": "2026-12-16T01:36:22+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "7a80a0750f4b12de",
+"title": "Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire",
+"link": "https://www.zataz.com/retrospective-2026-cybercriminalite/",
+"summary": "Cybercriminalité 2026 : retour sur les piratages, fuites de données et sabotages qui ont marqué l’année. Cet article Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire est apparu en premier sur ZATAZ.COM .",
+"source": "ZATAZ",
+"date": "2026-12-15T15:00:04+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-16T01:36:22+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "e7411080f7f40961",
+"title": "[Données personnelles] À la CJUE, TikTok demande des comptes sur le calcul des amendes RGPD",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbS01a284b3Fac0p6MXJSOTZWN2QxTi1wMU5US0xsVEhOekNDRjV6THM1QWU2RDlfdngtRzhTcnUwWWZ5ckQySVE3QVIzOVBoTmVtNFd6MUpVOTNvMHl2aXhTOHpRQVh4NFpQUXpJblVfYTBldXRQV1dJampZOFVxSFZxM2NRbE0wdWdWd2xVYUR2cWVxRnNmUWZBaEZmZXJxWTJ5UjFTNVpvUXFKcVVNTHQ2cUIycVVw?oc=5",
+"summary": "",
+"source": "Contexte",
+"date": "2026-12-15T13:16:40+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [
+"Jurisprudence"
+],
+"added": "2026-12-16T01:36:22+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "99713ac13be01705",
 "title": "Le numéro de téléphone du salarié : vers un droit à la continuité de l'identité numérique ? Par Yann-Maël Larher, Docteur en droit.",
 "link": "https://www.village-justice.com/articles/numero-telephone-salarie-vers-droit-continuite-identite-numerique,60541.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
@@ -11,6 +124,21 @@
 ],
 "natures": [],
 "added": "2026-12-15T13:02:02+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "2b2e96478fc90372",
+"title": "NemesIIS : après les rançongiciels, place au ver",
+"link": "https://www.lemagit.fr/actualites/366655822/NemesIIS-apres-les-rancongiciels-place-au-ver",
+"summary": "La vulnérabilité CVE-2026-142748 continue de faire parler d'elle, avec notamment non pas un mais deux ransomware déployés dans le sillage de son exploitation, ainsi qu'un ver.",
+"source": "LeMagIT",
+"date": "2026-12-15T12:26:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-16T01:36:22+00:00",
 "official": false,
 "lang": "fr"
 },
@@ -60,6 +188,24 @@
 "added": "2026-12-15T12:13:08+00:00",
 "official": false,
 "lang": "fr"
+},
+{
+"id": "7a0eeac501bfbc1a",
+"title": "Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request",
+"link": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en",
+"summary": "Background information Date of final decision: 20/10/2026 National case Controller: Natural person Legal References: Article 5 (Principles relating to processing of personal data), Article 12 (Transparent information, communication and modalities for the exercise of the rights of the data subject), Article 15 (Right…",
+"source": "CEPD (EDPB)",
+"date": "2026-12-15T12:00:00+00:00",
+"topics": [
+"rgpd",
+"sante"
+],
+"natures": [
+"Sanction"
+],
+"added": "2026-12-16T01:36:22+00:00",
+"official": true,
+"lang": "en"
 },
 {
 "id": "b95594f903117639",
@@ -203,6 +349,21 @@
 "Fuite de données"
 ],
 "added": "2026-12-15T08:07:28+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "facb36c4ce6783ba",
+"title": "Google Workspace propose désormais des « mini » agents de collaboration, dotés de leur propre identité d'entreprise",
+"link": "https://www.zdnet.fr/actualites/google-workspace-propose-desormais-des-mini-agents-de-collaboration-dotes-de-leur-propre-identite-dentreprise-510191.htm#xtor=RSS-1",
+"summary": "Mais les nouveaux agents IA de Google disposent-ils de suffisamment de mesures de sécurité pour permettre aux entreprises d'automatiser leurs tâches en toute sécurité ?",
+"source": "ZDNet France",
+"date": "2026-12-15T03:12:40+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-16T01:36:22+00:00",
 "official": false,
 "lang": "fr"
 },
@@ -1628,283 +1789,6 @@
 ],
 "natures": [],
 "added": "2026-12-09T19:28:10+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "760864be3d5bf865",
-"title": "Vulnérabilité dans Microsoft .NET (09 décembre 2026)",
-"link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
-"summary": "Le 8 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-142748, surnommée NemesIIS.",
-"source": "CERT-FR – Alertes",
-"date": "2026-12-09T00:00:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [
-"Alerte"
-],
-"added": "2026-12-09T19:28:10+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "66ec4667d2d2a81a",
-"title": "Dispositifs médicaux : le Conseil de l’UE revoit les règles applicables aux logiciels et à l’IA",
-"link": "https://dsih.fr/articles/6502/dispositifs-medicaux-le-conseil-de-lue-revoit-les-regles-applicables-aux-logiciels-et-a-lia",
-"summary": "Les ministres européens de la Santé ont adopté à l’unanimité, le 8 décembre 2026, leur position sur la révision des règlements relatifs aux dispositifs médicaux et aux dispositifs médicaux de diagnostic in vitro.",
-"source": "DSIH",
-"date": "2026-12-09T00:00:00+00:00",
-"topics": [
-"sante"
-],
-"natures": [],
-"added": "2026-12-09T19:28:10+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "6f9282390be647fd",
-"title": "Docaposte Santé intègre l’expert médical IA de PulseLife à son dossier patient informatisé Maincare IC",
-"link": "https://dsih.fr/articles/6499/docaposte-sante-integre-lexpert-medical-ia-de-pulselife-a-son-dossier-patient-informatise-maincare-ic",
-"summary": "Docaposte Santé annonce l’intégration de l’expert médical IA de PulseLife au sein de Maincare IC, son dossier patient informatisé (DPI).",
-"source": "DSIH",
-"date": "2026-12-09T00:00:00+00:00",
-"topics": [
-"sante"
-],
-"natures": [],
-"added": "2026-12-09T19:28:10+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "b21369048237924c",
-"title": "Vulnérabilité dans Fortinet FortiManager et FortiAnalyzer (09 décembre 2026)",
-"link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-021/",
-"summary": "Le 09 décembre 2026, Fortinet a publié un avis de sécurité relatif à la vulnérabilité CVE-2026-147577 affectant FortiManager et FortiAnalyzer.",
-"source": "CERT-FR – Alertes",
-"date": "2026-12-09T00:00:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [
-"Alerte"
-],
-"added": "2026-12-10T21:25:41+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "dfc49212c98e4535",
-"title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
-"link": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
-"summary": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution.",
-"source": "BleepingComputer",
-"date": "2026-12-08T22:26:09+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-09T01:27:48+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "d1816d2f56962ad9",
-"title": "Conférence-séminaire de danah boyd à la CNIL - mercredi 13 janvier 2027",
-"link": "https://linc.cnil.fr/conference-seminaire-de-danah-boyd-la-cnil-mercredi-13-janvier-2027",
-"summary": "De la Fabrique à la protection des données lors d'un recensement, la chercheuse danah boyh sera à la CNIL le mercredi 13 janvier pour présenter et discuter son dernier ouvrage : La Fabrique des données.",
-"source": "LINC (CNIL)",
-"date": "2026-12-08T22:09:18+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-08T22:09:18+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "26f75b91b1605293",
-"title": "La fabrique des IA open source",
-"link": "https://linc.cnil.fr/la-fabrique-des-ia-open-source",
-"summary": "La récente levée de fonds de Mistral AI, largement mise en avant dans les médias français, rappelle que l’open source demeure un mode de production stratégique dans l’industrie de l’intelligence artificielle.",
-"source": "LINC (CNIL)",
-"date": "2026-12-08T22:09:18+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-08T22:09:18+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "4cbac8b793340025",
-"title": "Microsoft releases Windows 10 KB5134642 extended security update",
-"link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
-"summary": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes.",
-"source": "BleepingComputer",
-"date": "2026-12-08T19:55:16+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-08T22:09:18+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "7487c4e4811f333a",
-"title": "New macOS malware hides remote access behind virtual display",
-"link": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
-"summary": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers.",
-"source": "BleepingComputer",
-"date": "2026-12-08T18:55:03+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-08T19:07:16+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "032368f92379bee8",
-"title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
-"link": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
-"summary": "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features.",
-"source": "BleepingComputer",
-"date": "2026-12-08T18:41:02+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-08T19:07:16+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "edc8b86346430119",
-"title": "PLFSS 2027 : Comme attendu, Sébastien Lecornu passe par le 49-3... la censure du gouvernement est-elle possible ?",
-"link": "http://www.lequotidiendumedecin.fr/liberal-soins-de-ville/plfss-2027-comme-attendu-sebastien-lecornu-passe-par-le-49-3-la-censure-du-gouvernement-est-elle",
-"summary": "Le Premier ministre Sébastien Lecornu a engagé ce mardi la responsabilité du gouvernement sur le budget de la Sécurité sociale, le premier 49-3 d'une longue série pour faire adopter les textes budgétaires avant Noël.",
-"source": "Le Quotidien du médecin",
-"date": "2026-12-08T18:00:07+00:00",
-"topics": [
-"sante"
-],
-"natures": [
-"Texte"
-],
-"added": "2026-12-10T23:35:31+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "e1f1b7a25ce53f81",
-"title": "A Paris, la clinique Bizet en partie paralysée après une cyberattaque",
-"link": "https://www.lemonde.fr/pixels/article/2026/12/08/a-paris-la-clinique-bizet-en-partie-paralysee-apres-une-cyberattaque_6819513_4408996.html",
-"summary": "L’attaque a rendu inaccessible les logiciels et les serveurs de cet établissement privé du groupe Hexagone Santé, situé dans le XVIᵉ arrondissement et traitant des dizaines de patients chaque jour.",
-"source": "Le Monde – Pixels",
-"date": "2026-12-08T16:00:14+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-08T17:13:27+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "9cffdd4645022df0",
-"title": "Copyright : le New York Times attaque SpaceX pour l’entrainement de Grok",
-"link": "https://next.ink/272891/copyright-le-new-york-times-attaque-spacex-pour-lentrainement-de-grok/",
-"summary": "Après avoir attaqué OpenAI, Microsoft, Perplexity ou encore Brave, le New York Times dépose plainte contre SpaceXSI pour l’entrainement de Grok sur ses contenus sans son accord.",
-"source": "Next",
-"date": "2026-12-08T15:44:15+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-08T17:13:27+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "fc34c2c12b3b647e",
-"title": "IA et RGPD : la CNIL et l’ANSSI publient une V1 de PANAME",
-"link": "https://www.silicon.fr/data-ia-1372/fuites-de-donnees-des-ia-la-cnil-et-l-anssi-publient-paname-230970",
-"summary": "La CNIL, Inria, le PEReN et l'ANSSI diffusent une. une V1 de la bibliothèque open source qui standardise les tests d'extraction de données personnelles, souvent requis pour sortir un modèle d'IA du champ du RGPD.",
-"source": "Silicon.fr",
-"date": "2026-12-08T15:28:22+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [],
-"added": "2026-12-15T13:02:02+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "02d9e4e0324b11e5",
-"title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
-"link": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
-"summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available.",
-"source": "BleepingComputer",
-"date": "2026-12-08T15:01:11+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-08T17:13:27+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "82f1e4d6f7deaff7",
-"title": "Cloud : l’UE soumet AWS et Azure au DMA",
-"link": "https://www.silicon.fr/cloud-1370/cloud-lue-soumet-aws-et-azure-au-dma-230963",
-"summary": "La Commission européenne a désigné ce mardi 8 décembre Amazon et Microsoft comme « contrôleurs d’accès » pour leurs services cloud Amazon Web Services (AWS) et Microsoft Azure.",
-"source": "Silicon.fr",
-"date": "2026-12-08T14:56:00+00:00",
-"topics": [
-"numerique"
-],
-"natures": [],
-"added": "2026-12-08T17:13:27+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "d25ccefec1797ea6",
-"title": "Anthropic et OpenAI : le New York Times révèle des faiblesses mathématiques dans la cryptographie ECC",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-et-openai-le-new-york-times-revele-des-faiblesses-mathematiques-dans-la-cryptographie-ecc",
-"summary": "Selon le New York Times, Anthropic et OpenAI ont identifié, à l’aide de leurs modèles d’intelligence artificielle, des faiblesses mathématiques dans la cryptographie sur les courbes elliptiques (ECC).",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-08T14:47:50+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-08T17:13:27+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "f43bd64c8c272c5e",
-"title": "Autoconservation ovocytaire, DPI-A, GPA… : le CCNE fixe le cadre pour la nouvelle loi de bioéthique",
-"link": "http://www.lequotidiendumedecin.fr/actu-medicale/autoconservation-ovocytaire-dpi-gpa-le-ccne-fixe-le-cadre-pour-la-nouvelle-loi-de-bioethique",
-"summary": "Dans son nouvel avis, le Comité consultatif national d’éthique (CCNE) présente ses propositions en vue de la révision de la loi de bioéthique, attendue en 2028, après les échéances électorales de 2027.",
-"source": "Le Quotidien du médecin",
-"date": "2026-12-08T14:24:22+00:00",
-"topics": [
-"sante"
-],
-"natures": [],
-"added": "2026-12-08T17:13:27+00:00",
 "official": false,
 "lang": "fr"
 }

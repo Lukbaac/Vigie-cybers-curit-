@@ -9,7 +9,7 @@
 "name": "CEPD (EDPB)",
 "ok": true,
 "items": 10,
-"new": 0
+"new": 1
 },
 {
 "name": "LINC (CNIL)",
@@ -69,7 +69,7 @@
 "name": "Lexing Alain Bensoussan",
 "ok": true,
 "items": 20,
-"new": 0
+"new": 1
 },
 {
 "name": "DSIH",
@@ -87,7 +87,7 @@
 "name": "Village de la Justice",
 "ok": true,
 "items": 3,
-"new": 1
+"new": 0
 },
 {
 "name": "France Assos Santé",
@@ -129,19 +129,19 @@
 "name": "LeMagIT",
 "ok": true,
 "items": 20,
-"new": 0
+"new": 1
 },
 {
 "name": "Silicon.fr",
 "ok": true,
 "items": 50,
-"new": 2
+"new": 1
 },
 {
 "name": "ZDNet France",
 "ok": true,
 "items": 50,
-"new": 0
+"new": 1
 },
 {
 "name": "Le Monde Informatique – Sécurité",
@@ -153,12 +153,24 @@
 "name": "ZATAZ",
 "ok": true,
 "items": 10,
-"new": 0
+"new": 1
 },
 {
 "name": "BleepingComputer",
 "ok": true,
 "items": 15,
+"new": 1
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 100,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 72,
 "new": 0
 },
 {
@@ -170,42 +182,32 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 78,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
 "items": 100,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 100,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": false,
-"error": "HTTP Error 429: Too Many Requests"
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 54,
+"items": 58,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 5,
+"items": 53,
 "new": 0
 },
 {
 "name": "Google Actualités",
-"ok": false,
-"error": "HTTP Error 429: Too Many Requests"
+"ok": true,
+"items": 6,
+"new": 1
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 36,
+"new": 1
 },
 {
 "name": "Google Actualités",
