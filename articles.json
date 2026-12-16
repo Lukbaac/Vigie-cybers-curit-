@@ -1,5 +1,22 @@
 [
 {
+"id": "4651cb50dd50c0a3",
+"title": "L’application Linxo victime d’un vol de données ; 400 000 personnes « potentiellement concernées »",
+"link": "https://www.lemonde.fr/pixels/article/2026/12/16/l-application-linxo-victime-d-un-vol-de-donnees-400-000-personnes-potentiellement-concernees_6822276_4408996.html",
+"summary": "Linxo assure que les identifiants et mots de passe des comptes bancaires agrégés au sein de l’application n’ont pas été compromis et qu’aucune opération bancaire n’a pu être réalisée sans l’accord des utilisateurs.",
+"source": "Le Monde – Pixels",
+"date": "2026-12-16T20:09:54+00:00",
+"topics": [
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-16T22:47:02+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "d48dfdfb3e97620c",
 "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
 "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
