@@ -15,7 +15,7 @@
 "name": "LINC (CNIL)",
 "ok": true,
 "items": 10,
-"new": 2
+"new": 0
 },
 {
 "name": "Commission européenne – Numérique",
@@ -99,7 +99,7 @@
 "name": "Le Quotidien du médecin",
 "ok": true,
 "items": 50,
-"new": 1
+"new": 0
 },
 {
 "name": "What's up Doc",
@@ -129,7 +129,7 @@
 "name": "LeMagIT",
 "ok": true,
 "items": 20,
-"new": 1
+"new": 0
 },
 {
 "name": "Silicon.fr",
@@ -170,7 +170,7 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 72,
+"items": 71,
 "new": 0
 },
 {
@@ -188,25 +188,25 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 58,
+"items": 57,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 53,
+"items": 52,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 6,
+"items": 5,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 35,
+"items": 36,
 "new": 0
 },
 {
