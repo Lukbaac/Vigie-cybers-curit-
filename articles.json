@@ -1,5 +1,20 @@
 [
 {
+"id": "d48dfdfb3e97620c",
+"title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+"link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+"summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges.",
+"source": "BleepingComputer",
+"date": "2026-12-16T18:15:05+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-16T20:06:26+00:00",
+"official": false,
+"lang": "en"
+},
+{
 "id": "beff3ad1c82a3019",
 "title": "Oracle corrige une faille critique vieille de 24 ans dans Oracle Database",
 "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/oracle-corrige-une-faille-critique-vieille-de-24-ans-dans-oracle-database",
@@ -41,6 +56,21 @@
 ],
 "natures": [],
 "added": "2026-12-16T16:19:58+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "9116715980b8671a",
+"title": "SOC : si l’IA prend le boulot des L1, qui forme les futurs analystes seniors ?",
+"link": "https://www.lemagit.fr/actualites/366656012/SOC-si-lIA-prend-le-boulot-des-L1-qui-forme-les-futurs-analystes-senior",
+"summary": "Des experts en cybersécurité alertent : éliminer les postes d’analyste junior dans les centres opérationnels de sécurité risque de conduire à un déficit de compétences.",
+"source": "LeMagIT",
+"date": "2026-12-16T12:28:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-16T20:06:26+00:00",
 "official": false,
 "lang": "fr"
 },
@@ -1897,36 +1927,6 @@
 ],
 "natures": [],
 "added": "2026-12-10T21:25:41+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "12d8af473231873d",
-"title": "« Tout ce qu’on pouvait craindre s’est matérialisé » : avis de tempête sur la cybersécurité, confrontée aux progrès de l’IA",
-"link": "https://www.lemonde.fr/pixels/article/2026/12/09/tout-ce-qu-on-pouvait-craindre-s-est-materialise-avis-de-tempete-sur-la-cybersecurite-confrontee-aux-progres-de-l-ia_6819834_4408996.html",
-"summary": "Vulnérabilités, attaques automatisées, menaces sur le chiffrement : depuis plusieurs mois et les progrès exponentiels de l’intelligence artificielle en matière de cybersécurité, les signaux d’alerte se multiplient.",
-"source": "Le Monde – Pixels",
-"date": "2026-12-09T18:30:04+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-09T19:28:10+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "52e8131aec0e7ad9",
-"title": "Microsoft .NET : l'Anssi alerte sur une faille critique déjà exploitée",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-net-l-anssi-alerte-sur-une-faille-critique-deja-exploitee",
-"summary": "Baptisée NemesIIS, une vulnérabilité critique dans Microsoft .NET Framework permet l'exécution de code à distance sans authentification sur les serveurs Windows exécutant ASP.NET.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-09T17:38:45+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-09T19:28:10+00:00",
 "official": false,
 "lang": "fr"
 }
