@@ -1,5 +1,38 @@
 [
 {
+"id": "2093a9041331024d",
+"title": "OpenAI demande à Washington de créer une agence fédérale pour encadrer les IA les plus puissantes",
+"link": "https://www.zdnet.fr/actualites/openai-demande-a-washington-de-creer-une-agence-federale-pour-encadrer-les-ia-les-plus-puissantes-510246.htm#xtor=RSS-1",
+"summary": "En proposant à Washington de créer un régulateur fédéral, OpenAI opère un virage stratégique qui rapproche paradoxalement les géants américains de la logique de l'AI Act européen, tout en dressant une barrière financière face aux acteurs open source.",
+"source": "ZDNet France",
+"date": "2026-12-16T07:47:25+00:00",
+"topics": [
+"numerique"
+],
+"natures": [],
+"added": "2026-12-16T07:47:25+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "81bb82c0154662d6",
+"title": "Floa : une fuite de données interne expose les IBAN de milliers de clients",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/floa-une-fuite-de-donnees-interne-expose-les-iban-de-milliers-de-clients",
+"summary": "Floa, filiale de BNP Paribas spécialisée dans le paiement fractionné, a confirmé le vol de données personnelles et bancaires de certains de ses clients.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-16T07:30:00+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-16T07:47:25+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "d1816d2f56962ad9",
 "title": "Conférence-séminaire de danah boyd à la CNIL - mercredi 13 janvier 2027",
 "link": "https://linc.cnil.fr/conference-seminaire-de-danah-boyd-la-cnil-mercredi-13-janvier-2027",
@@ -1837,21 +1870,5 @@
 "added": "2026-12-09T19:28:10+00:00",
 "official": false,
 "lang": "en"
-},
-{
-"id": "97be1da1f0085179",
-"title": "Bruxelles donne six mois à AWS et Azure pour se conformer au DMA",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/bruxelles-donne-six-mois-a-aws-et-azure-pour-se-conformer-au-dma",
-"summary": "La Commission européenne impose à Amazon et Microsoft de se conformer au Digital Markets Act sous six mois. L’objectif est de faciliter la migration des entreprises vers d'autres fournisseurs cloud.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-09T07:44:36+00:00",
-"topics": [
-"numerique",
-"cyber"
-],
-"natures": [],
-"added": "2026-12-09T19:28:10+00:00",
-"official": false,
-"lang": "fr"
 }
 ]
