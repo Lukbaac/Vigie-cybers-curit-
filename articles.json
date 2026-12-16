@@ -1,5 +1,142 @@
 [
 {
+"id": "beff3ad1c82a3019",
+"title": "Oracle corrige une faille critique vieille de 24 ans dans Oracle Database",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/oracle-corrige-une-faille-critique-vieille-de-24-ans-dans-oracle-database",
+"summary": "Présente dans Oracle Database depuis une version de 2002, la vulnérabilité Oracle24Shell permet d'exécuter du code à distance sans authentification.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-16T15:18:47+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-16T16:19:58+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "69feaeeb109fd5a5",
+"title": "Cdiscount victime d’un piratage ; les coordonnées bancaires des clients non compromises",
+"link": "https://www.lemonde.fr/pixels/article/2026/12/16/cdiscount-victime-d-un-piratage-les-coordonnees-bancaires-des-clients-non-compromises_6822218_4408996.html",
+"summary": "Il n’y a pas eu d’intrusion dans le système d’information de l’entreprise, mais les noms, prénoms, dates de naissance, adresses et mots de passe ont pu être récupérés, dit-elle.",
+"source": "Le Monde – Pixels",
+"date": "2026-12-16T15:11:42+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-16T16:19:58+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "2a54dcca2b8d4893",
+"title": "Un endocrinologue corse de 80 ans mis en examen pour des agressions sexuelles sur 34 patients",
+"link": "http://www.lequotidiendumedecin.fr/liberal-soins-de-ville/justice/un-endocrinologue-corse-de-80-ans-mis-en-examen-pour-des-agressions-sexuelles-sur-34-patients",
+"summary": "Signalé par l'Ordre des médecins, un endocrinologue exerçant en Corse est poursuivi pour des agressions sexuelles présumées sur au moins 34 patients, dont deux mineures.",
+"source": "Le Quotidien du médecin",
+"date": "2026-12-16T14:30:18+00:00",
+"topics": [
+"sante"
+],
+"natures": [],
+"added": "2026-12-16T16:19:58+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "31c57dc072b38371",
+"title": "FantomApp fête son premier anniversaire : un an pour accompagner les jeunes à mieux protéger leur vie privée sur les réseaux sociaux",
+"link": "https://www.cnil.fr/fr/fantomapp-un-an-pour-accompagner-les-jeunes",
+"summary": "Lancée par la CNIL il y a un an, l’application FantomApp s’impose comme un outil pédagogique innovant pour sensibiliser les jeunes aux enjeux de la protection des données sur les réseaux sociaux.",
+"source": "CNIL",
+"date": "2026-12-16T12:00:00+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-16T16:19:58+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "61fecd7295552c7d",
+"title": "EDPB adopts opinion on processing of personal data about criminal offences and approves French DPA “GDPR processor” certification criteria as European data protection seal",
+"link": "https://www.edpb.europa.eu/news/edpb-adopts-opinion-on-processing-of-personal-data-about-criminal-offences-and-approves-french_en",
+"summary": "Brussels, 16 December – During its latest plenary, the EDPB has adopted an Opinion on Art.10 GDPR following an Art. 64(2) GDPR request to the Board by the Swedish Data Protection Authority (DPA).",
+"source": "CEPD (EDPB)",
+"date": "2026-12-16T12:00:00+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-16T16:19:58+00:00",
+"official": true,
+"lang": "en"
+},
+{
+"id": "b48415f750371084",
+"title": "AliExpress outlines corrective measures to terminate breaches of the Digital Services Act",
+"link": "https://digital-strategy.ec.europa.eu/en/news/aliexpress-outlines-corrective-measures-terminate-breaches-digital-services-act",
+"summary": "The European Commission has accepted AliExpress’ action plan to remedy its infringements of the Digital Services Act (DSA).",
+"source": "Commission européenne – Numérique",
+"date": "2026-12-16T12:00:00+00:00",
+"topics": [
+"numerique"
+],
+"natures": [],
+"added": "2026-12-16T16:19:58+00:00",
+"official": true,
+"lang": "en"
+},
+{
+"id": "65082d37fc36b43a",
+"title": "Guidelines on trusted flaggers under the Digital Services Act",
+"link": "https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act",
+"summary": "The guidelines on trusted flaggers under the Digital Services Act (DSA) support the effective functioning of the mechanism and reinforce its safeguards.",
+"source": "Commission européenne – Numérique",
+"date": "2026-12-16T10:25:00+00:00",
+"topics": [
+"numerique"
+],
+"natures": [
+"Doctrine"
+],
+"added": "2026-12-16T16:19:58+00:00",
+"official": true,
+"lang": "en"
+},
+{
+"id": "9b4f23d332935350",
+"title": "Apple Watch et écoute IA, pourquoi Apple freine sur l’enregistrement en réunion",
+"link": "https://www.zdnet.fr/actualites/une-apple-watch-qui-ecoute-vos-conversations-apple-reporte-le-lancement-de-ses-fonctionnalites-ia-510249.htm#xtor=RSS-1",
+"summary": "En écartant Siri Recap et Live Rewind de watchOS 27.3, Apple reconnaît les limites juridiques et techniques de l’écoute continue sur ses Apple Watch Series 12 et Ultra 4.",
+"source": "ZDNet France",
+"date": "2026-12-16T10:12:45+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-16T16:19:58+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "cebddd228adceee1",
+"title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+"link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+"summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday.",
+"source": "BleepingComputer",
+"date": "2026-12-16T08:29:14+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-16T16:19:58+00:00",
+"official": false,
+"lang": "en"
+},
+{
 "id": "2093a9041331024d",
 "title": "OpenAI demande à Washington de créer une agence fédérale pour encadrer les IA les plus puissantes",
 "link": "https://www.zdnet.fr/actualites/openai-demande-a-washington-de-creer-une-agence-federale-pour-encadrer-les-ia-les-plus-puissantes-510246.htm#xtor=RSS-1",
@@ -954,6 +1091,21 @@
 "lang": "fr"
 },
 {
+"id": "327e3aa96a327f93",
+"title": "L’effet placebo des nouvelles missions de la Cnil",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPX05sbWo2eENnVjJVSFVTMXM4NmVtamhlSE8tOWMycGVfOWlLLTZNalZuNlUwQzNFUDBxZ3llUVc3ekpzSHdJTjYtUlpQYzNSSGZ2Z3ZObkVTVVZIdXd6bzZLRG9FVWozVkNtVEE4cDhzSFJ3VUZ0X19keGhPSWdXSnRsMHpiX2JmakFmS0xraVRKN2FWR3RzLTlXNUo?oc=5",
+"summary": "",
+"source": "Contexte",
+"date": "2026-12-14T08:00:00+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-16T16:19:58+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "8c2d0f5940f06da1",
 "title": "Cybersécurité : seules 26 % des organisations s’estiment capables de corriger une faille critique en moins de 24 heures",
 "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-seules-26-des-organisations-s-estiment-capables-de-corriger-une-faille-critique-en-moins-de-24-heures",
@@ -1777,98 +1929,5 @@
 "added": "2026-12-09T19:28:10+00:00",
 "official": false,
 "lang": "fr"
-},
-{
-"id": "81dfed710ef942cc",
-"title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-"link": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
-"summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations.",
-"source": "BleepingComputer",
-"date": "2026-12-09T15:52:58+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-09T19:28:10+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "4aab5259fd93da48",
-"title": "« L’IA échappe au contrôle humain » : Microsoft réclame un cadre juridique contraignant",
-"link": "https://next.ink/273065/lia-echappe-au-controle-humain-microsoft-reclame-un-cadre-juridique-contraignant/",
-"summary": "Le 8 décembre 2026, Microsoft a demandé au Congrès des États-Unis une loi bipartisane sur la sécurité de l’IA.",
-"source": "Next",
-"date": "2026-12-09T15:05:40+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-09T19:28:10+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "368e80c2634f1e53",
-"title": "Meta perd son bras de fer judiciaire contre l'Europe sur la publicité ciblée",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/meta-perd-son-bras-de-fer-judiciaire-contre-l-europe-sur-la-publicite-ciblee",
-"summary": "Le Tribunal de l'Union européenne a rejeté le recours de Meta contre l'encadrement de la publicité ciblée. Le groupe ne peut pas s'appuyer sur ses intérêts commerciaux pour exploiter les données personnelles des utilisateurs sans leur consentement.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-09T14:33:38+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [
-"Jurisprudence"
-],
-"added": "2026-12-09T19:28:10+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "4914ad905c884afd",
-"title": "Microsoft : un patch tuesday de décembre colossal",
-"link": "https://www.lemagit.fr/actualites/366655813/Microsoft-un-patch-tuesday-de-decembre-colossal",
-"summary": "La dernière vague de mises à jour de Microsoft impose un défi herculéen aux équipes de sécurité : 1329 vulnérabilités ont été corrigées ce mois-ci.",
-"source": "LeMagIT",
-"date": "2026-12-09T13:35:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-16T02:40:18+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "7fc22ad536a1f0e4",
-"title": "France 2030 : 75 millions € pour OVHcloud, CloudTemple et Scaleway",
-"link": "https://www.silicon.fr/cloud-1370/france-2030-75-millions-e-pour-ovhcloud-cloudtemple-et-scaleway-230989",
-"summary": "Trois projets portés par OVHcloud, Cloud Temple et Scaleway recevront 75 millions € de France 2030. Le gouvernement veut faire monter en gamme une offre française qualifiée SecNumCloud.",
-"source": "Silicon.fr",
-"date": "2026-12-09T12:39:46+00:00",
-"topics": [
-"numerique"
-],
-"natures": [],
-"added": "2026-12-09T19:28:10+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "53ea0e988448c319",
-"title": "Emperador ransomware uses new SystemKiller tool to disable security",
-"link": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
-"summary": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files.",
-"source": "BleepingComputer",
-"date": "2026-12-09T11:00:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-09T19:28:10+00:00",
-"official": false,
-"lang": "en"
 }
 ]
