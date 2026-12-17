@@ -1,5 +1,142 @@
 [
 {
+"id": "bae3e44b676bdb16",
+"title": "Contrôle de l'honorabilité des médecins",
+"link": "https://www.conseil-national.medecin.fr/publications/communiques-presse/controle-lhonorabilite-medecins",
+"summary": "Contrôle de l'honorabilité des médecins : une avancée majeure pour la protection des patients\nEn adoptant le projet de loi relatif à la protection des enfants, le Parlement renforce le contrôle de l’honorabilité des professionnels de santé.",
+"source": "Conseil national de l'Ordre des médecins",
+"date": "2026-12-17T11:56:42+00:00",
+"topics": [
+"sante"
+],
+"natures": [],
+"added": "2026-12-17T11:56:42+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "bb2af624734b4c88",
+"title": "PHP prépare de nouveaux correctifs pour des failles critiques",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-prepare-de-nouveaux-correctifs-pour-des-failles-critiques",
+"summary": "Après les alertes d'octobre et de novembre, l'équipe de sécurité de PHP s'apprête à publier de nouveaux correctifs ce jeudi 17 décembre.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-17T10:55:11+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-17T11:56:42+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "915d3434b32d1884",
+"title": "Action de groupe en matière de données personnelles",
+"link": "https://www.lexing.law/avocats/action-de-groupe-en-matiere-de-donnees-personnelles/2026/12/17/?utm_source=rss&utm_medium=rss&utm_campaign=action-de-groupe-en-matiere-de-donnees-personnelles",
+"summary": "À l’occasion de la conférence Lexing du 16 décembre 2026 consacrée à l’action de groupe en matière de données personnelles, Virginie Bensoussan-Brulé est revenue sur les évolutions du cadre juridique, les conditions de mise en œuvre de ces actions et les stratégies de prévention et de défense à adopter.",
+"source": "Lexing Alain Bensoussan",
+"date": "2026-12-17T10:48:47+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-17T11:56:42+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "252c51205216767d",
+"title": "OpenAI, Google, Meta… La course à l’intelligence artificielle menacée d’un coup d’arrêt aux États-Unis",
+"link": "https://www.zdnet.fr/actualites/openai-google-meta-la-course-a-lintelligence-artificielle-menacee-dun-coup-darret-aux-etats-unis-510369.htm#xtor=RSS-1",
+"summary": "Plusieurs géants de l’intelligence artificielle sont poursuivis en justice pour leurs pratiques en matière de sécurité.",
+"source": "ZDNet France",
+"date": "2026-12-17T10:12:23+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-17T11:56:42+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "94b0f5e33b2f4b61",
+"title": "New GhostBroker Android malware uses 133 exploits to root devices",
+"link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+"summary": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices.",
+"source": "BleepingComputer",
+"date": "2026-12-17T10:00:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-17T11:56:42+00:00",
+"official": false,
+"lang": "en"
+},
+{
+"id": "73177fb2b28341a9",
+"title": "OPINION. « La CNIL épingle la DGFIP : authentification faible, postes non maîtrisés, privilèges excessifs, détection ratée »",
+"link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOa3Y2aVZFLWVYWlVsUmdWcFprc2JLc0had2lUM2ZQR05TM0luODdWem5wbEVENzR2T190WmFNekg4OF93c0NjS3MyNmlmdlI1MzB1TGZyY0FjVF83Z3dXcWFtcWxndWl0SDlFMGd0bXc2Q1dhbkZsQ1lEV0VURklkcjdfc1FsZ1BDaGVHSEdyUkJnS1d3U0ZyOFg2VjJBbE9ObGFNUEdOVC1feDA0eU91SGZqTDBveFo1NnRaLXo5RGx0eFVjODRFYXN4ZEpWdExqSnpXdEd5bS1BanhNMzRCc0VWeGFWVUxJUkNNdWE3dEpCNHg4a2dWUWpCakg?oc=5",
+"summary": "",
+"source": "La Tribune",
+"date": "2026-12-17T07:55:01+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-17T11:56:42+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "568b32081cbc021d",
+"title": "NemesIIS : un ver automatise les attaques contre les serveurs Microsoft IIS",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nemesiis-un-ver-automatise-les-attaques-contre-les-serveurs-microsoft-iis",
+"summary": "La vulnérabilité critique NemesIIS est désormais exploitée par un ver informatique capable de se propager de manière autonome.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-17T07:15:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-17T11:56:42+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "7e13b21ea4972ec8",
+"title": "Anthropic, OpenAI et Meta mettent au jour un réseau de recrutement militaire russe exploitant l'IA",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-openai-et-meta-mettent-au-jour-un-reseau-de-recrutement-militaire-russe-exploitant-l-ia",
+"summary": "Une société informatique basée à Moscou aurait détourné plusieurs outils d'IA générative pour recruter des ressortissants étrangers destinés à combattre en Ukraine.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-17T07:00:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-17T11:56:42+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "25817a02b56c0938",
+"title": "US Justice Department confirms cyberattack amid AI hacking wave",
+"link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+"summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability.",
+"source": "BleepingComputer",
+"date": "2026-12-17T01:34:34+00:00",
+"topics": [
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-17T11:56:42+00:00",
+"official": false,
+"lang": "en"
+},
+{
 "id": "4651cb50dd50c0a3",
 "title": "L’application Linxo victime d’un vol de données ; 400 000 personnes « potentiellement concernées »",
 "link": "https://www.lemonde.fr/pixels/article/2026/12/16/l-application-linxo-victime-d-un-vol-de-donnees-400-000-personnes-potentiellement-concernees_6822276_4408996.html",
@@ -1001,6 +1138,21 @@
 "lang": "fr"
 },
 {
+"id": "8aa8945015513a81",
+"title": "Une nouvelle brèche dans la passoire numérique de l’Etat : trois ministères victimes d’une cyberattaque en moins d’une semaine",
+"link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPdUIybnUtNUZJdWhNQmlDOFFHYnVsZmdDa1RmamxUSlpPdV9MTnB6enkwOVVUTEFiQnVYTTdycnh0Z01YSmhQMHozZE9jTEJJTXF3SjM4RXk2ZjJoVXR3SDNvRUlWZ1gyQm1PZUVDOWhWYzZ0Y2VJejZjenlWc1NOOWxlQmhwb1ktbmNQQnR2SHJKU0ZidWhES2FGZXJKRGhtQUtJMWF4bHIzT2NXdklEcWFldGxQOERqTlRQNUgwS3FYVnhHOUJUbnI3ZG9ScHFRUDR1LXFwTUZya3JJUGhOVFRneXNGMWNEcllzVXJ3VGRiUDZyQnJ4ek9ZM2dxQkRoZEdBZlJObWotOTROb3k2cVZVcl9nU2Zma0ZoNnhRc1VQWDg?oc=5",
+"summary": "",
+"source": "L'Usine Digitale",
+"date": "2026-12-14T13:00:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-17T11:56:42+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "0b2fa3dfb9f1e5a1",
 "title": "8 conseils de la CNIL et VIGINUM pour sensibiliser aux risques de manipulation en ligne",
 "link": "https://www.cnil.fr/fr/conseils-risques-manipulation",
@@ -1806,145 +1958,6 @@
 "natures": [],
 "added": "2026-12-10T21:25:41+00:00",
 "official": true,
-"lang": "fr"
-},
-{
-"id": "44bc2218426747dc",
-"title": "PANAME : l’outil pour évaluer la mémorisation des données personnelles dans les modèles",
-"link": "https://next.ink/273003/paname-loutil-pour-evaluer-la-memorisation-des-donnees-personnelles-dans-les-modeles/",
-"summary": "Fruit d’une collaboration entre des chercheurs de l’ANSSI, de l’Inria, de la CNIL et de PEReN, PANAME est une bibliothèque qui veut standardiser les audits de risques de mémorisation de données personnelles dans les modèles d’IA.",
-"source": "Next",
-"date": "2026-12-10T11:41:49+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [],
-"added": "2026-12-15T13:02:02+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "96da0957a2011c90",
-"title": "Impôts : la CNIL met en demeure le fisc de sécuriser ses fichiers après les fuites de l'été et les « nombreux manquements », partiellement résolus",
-"link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQZTFQMXB0ZUhIc0JTRXB5Vm5qaHh3V2ZsNTItSjFvQlNLeDRramVsZUdLakRhWlVqcWZUYzYzcHRBTXNBRFJzd1JSZFl3UW5Fby1yYk94ckVQbzZYbXBPTlpyM0JhdXQ5ZVBrVHVwZXN5YS1MQ0NVRUJxeVE1NmsyTm1fQzBzTzB6bURkM0lLRVJBVVhLX3ZvQkJFeGZiNnBHWXRyV29EblN5eGk3M1lSSnJQUTdJWm9jemlDMkZYQnpQcUZPenhRNzdHUHJJU3o4dlhwaDdESktnbFBaOTNqOEtRbUtqU185ZWY1SjhRTkp6TlI4cE5EeVduMUloUlVCaDhTazlpQUlNRGcwSnR6OWJTYzNsb0k?oc=5",
-"summary": "",
-"source": "Les Echos",
-"date": "2026-12-10T09:58:00+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-10T21:25:41+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "0eef9accc7003a9e",
-"title": "Nvidia : Jensen Huang réduit sa rémunération à un dollar alors que les enquêtes s'étendent",
-"link": "https://www.zdnet.fr/actualites/nvidia-jensen-huang-reduit-sa-remuneration-a-un-dollar-alors-que-les-enquetes-setendent-509787.htm#xtor=RSS-1",
-"summary": "Dans ses comptes déposés in extremis, Nvidia détaille les enquêtes visant son patron et ses clients, et reconnaît des failles dans ses contrôles internes.",
-"source": "ZDNet France",
-"date": "2026-12-10T09:12:50+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-10T21:25:41+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "e25416299ef791a7",
-"title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
-"link": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
-"summary": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday.",
-"source": "BleepingComputer",
-"date": "2026-12-10T07:35:31+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-10T21:25:41+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "65655ac55d0736b8",
-"title": "Cyberattaques : le modèle ouvert Kimi K3.1 Pro rivalise avec Claude Mythos 5",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-le-modele-ouvert-kimi-k3-1-pro-rivalise-avec-claude-mythos-5",
-"summary": "Le modèle d'intelligence artificielle Kimi K3.1 Pro, développé par le chinois Moonshot AI, affiche des capacités offensives comparables à celles de Claude Mythos 5 d'Anthropic dans plusieurs simulations de cyberattaques.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-10T06:42:44+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-10T21:25:41+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "dc25e1487f354b2b",
-"title": "Presight AI, le vendeur de logiciels de surveillance par IA préféré de la France",
-"link": "https://www.lemonde.fr/pixels/article/2026/12/10/presight-ai-le-vendeur-de-logiciels-de-surveillance-par-ia-prefere-de-la-france_6820217_4408996.html",
-"summary": "La société émiratie, filiale du groupe G42, vend des solutions de vidéosurveillance au Kazakhstan et investit en France, avec la bénédiction du gouvernement.",
-"source": "Le Monde – Pixels",
-"date": "2026-12-10T05:00:29+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-10T05:57:06+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "49f78ba78d19ebb3",
-"title": "Piratage de la DGFiP : ce que la Cnil reproche au fisc",
-"link": "https://www.zdnet.fr/actualites/piratage-de-la-dgfip-ce-que-la-cnil-reproche-au-fisc-509862.htm#xtor=RSS-1",
-"summary": "Le gardien français des données personnelles vient de mettre en demeure le ministère de l’action et de comptes publics après les deux piratages retentissants de cet été.",
-"source": "ZDNet France",
-"date": "2026-12-10T02:12:16+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [],
-"added": "2026-12-10T21:25:41+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "eda4ea016d9806f8",
-"title": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
-"link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/",
-"summary": "Le 9 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131530. Celle-ci affecte Secure Email Gateway et permet à un attaquant non authentifié d'exécuter du code arbitraire à distance avec les droits *root*.",
-"source": "CERT-FR – Alertes",
-"date": "2026-12-10T00:00:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [
-"Alerte"
-],
-"added": "2026-12-10T21:25:41+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "b2133247afb29aa9",
-"title": "Données de santé : les établissements face à un changement d’échelle d’ici 2029",
-"link": "https://dsih.fr/articles/6503/donnees-de-sante-les-etablissements-face-a-un-changement-dechelle-dici-2029",
-"summary": "À l’approche de la mise en œuvre de l’Espace européen des données de santé (EEDS), la Plateforme des données de santé (PDS) estime que le nombre annuel de projets de recherche mobilisant des données de santé pourrait passer de 2 856 en 2025 à 5 000 à 8 000 en 2029.",
-"source": "DSIH",
-"date": "2026-12-10T00:00:00+00:00",
-"topics": [
-"sante"
-],
-"natures": [],
-"added": "2026-12-10T21:25:41+00:00",
-"official": false,
 "lang": "fr"
 }
 ]

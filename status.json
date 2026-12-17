@@ -25,15 +25,13 @@
 },
 {
 "name": "Arcom",
-"ok": true,
-"items": 10,
-"new": 0
+"ok": false,
+"error": "<urlopen error timed out>"
 },
 {
 "name": "Sénat – Textes",
-"ok": true,
-"items": 53,
-"new": 0
+"ok": false,
+"error": "<urlopen error [Errno 101] Network is unreachable>"
 },
 {
 "name": "CERT-FR – Alertes",
@@ -57,7 +55,7 @@
 "name": "Conseil national de l'Ordre des médecins",
 "ok": true,
 "items": 10,
-"new": 0
+"new": 1
 },
 {
 "name": "noyb",
@@ -69,7 +67,7 @@
 "name": "Lexing Alain Bensoussan",
 "ok": true,
 "items": 20,
-"new": 0
+"new": 1
 },
 {
 "name": "DSIH",
@@ -91,9 +89,8 @@
 },
 {
 "name": "France Assos Santé",
-"ok": true,
-"items": 10,
-"new": 0
+"ok": false,
+"error": "<urlopen error timed out>"
 },
 {
 "name": "Le Quotidien du médecin",
@@ -141,13 +138,13 @@
 "name": "ZDNet France",
 "ok": true,
 "items": 50,
-"new": 0
+"new": 1
 },
 {
 "name": "Le Monde Informatique – Sécurité",
 "ok": true,
 "items": 50,
-"new": 0
+"new": 3
 },
 {
 "name": "ZATAZ",
@@ -159,6 +156,18 @@
 "name": "BleepingComputer",
 "ok": true,
 "items": 15,
+"new": 2
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 100,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 69,
 "new": 0
 },
 {
@@ -170,32 +179,20 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 71,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
 "items": 100,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 100,
+"items": 63,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
 "items": 61,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 54,
-"new": 0
+"new": 1
 },
 {
 "name": "Google Actualités",
@@ -206,13 +203,13 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 42,
-"new": 0
+"items": 45,
+"new": 1
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 23,
+"items": 25,
 "new": 0
 }
 ]
