@@ -1,5 +1,22 @@
 [
 {
+"id": "03ae1b5cd9473d93",
+"title": "Booking.com warns of third-party breach exposing ID verification data",
+"link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+"summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data.",
+"source": "BleepingComputer",
+"date": "2026-12-17T20:19:23+00:00",
+"topics": [
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-17T20:48:37+00:00",
+"official": false,
+"lang": "en"
+},
+{
 "id": "72f398e155e73843",
 "title": "Rupture brutale d'une relation commerciale établie : quels droits ? Par Kahina Bennour, Avocat.",
 "link": "https://www.village-justice.com/articles/rupture-brutale-une-relation-commerciale-etablie-quels-droits,60657.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
