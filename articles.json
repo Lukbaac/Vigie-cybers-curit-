@@ -1,5 +1,147 @@
 [
 {
+"id": "9c7e44635632ba4b",
+"title": "Vestiaire Collective : fuite de données d’anciens clients",
+"link": "https://www.zataz.com/vestiaire-collective-fuite-de-donnees-danciens-clients/",
+"summary": "Vestiaire Collective révèle une fuite de données touchant les données personnelles d’anciens utilisateurs. Cet article Vestiaire Collective : fuite de données d’anciens clients est apparu en premier sur ZATAZ.COM .",
+"source": "ZATAZ",
+"date": "2026-12-17T13:34:28+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-17T13:49:33+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "6183de788c54d1c2",
+"title": "TikTok fined $2 bilion in Europe over addictive design",
+"link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+"summary": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being.",
+"source": "BleepingComputer",
+"date": "2026-12-17T13:24:48+00:00",
+"topics": [
+"numerique"
+],
+"natures": [
+"Sanction"
+],
+"added": "2026-12-17T13:49:33+00:00",
+"official": false,
+"lang": "en"
+},
+{
+"id": "1ec0c251869934dd",
+"title": "I-Tracing mise sur l'IA agentique pour accélérer la qualification des vulnérabilités critiques",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/i-tracing-mise-sur-l-ia-agentique-pour-accelerer-la-qualification-des-vulnerabilites-critiques",
+"summary": "Avec Agentic VOC, I-Tracing développe un service de qualification des vulnérabilités reposant sur des agents IA.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-17T13:15:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-17T13:49:33+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "95923b1d07821311",
+"title": "Batterie de nouveaux LLM chez Google, dont Gemini Titanium pour la cybersécurité",
+"link": "https://next.ink/274414/batterie-de-nouveaux-llm-chez-google-dont-gemini-titanium-pour-la-cybersecurite/",
+"summary": "Google vient de lancer plusieurs nouveaux modèles, tous spécialisés. L’annonce principale est Titanium, qui permet à l’entreprise de venir jouer sur le terrain des LLM spécialisés dans la cybersécurité, à la manière de Fable/Mythos chez Anthropic et GPT-6 Cyber chez OpenAI.",
+"source": "Next",
+"date": "2026-12-17T12:47:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-17T13:49:33+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "d5e13d5782d64e39",
+"title": "Une faille critique dans les pare-feux Cisco activement exploitée",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/une-faille-critique-dans-les-pare-feux-cisco-activement-exploitee",
+"summary": "Cisco alerte sur l'exploitation active d'une vulnérabilité critique dans ses pare-feux Secure Firewall ASA et FTD.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-17T12:30:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-17T13:49:33+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "d38ef773975dc9b6",
+"title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+"link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+"summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update.",
+"source": "BleepingComputer",
+"date": "2026-12-17T12:21:42+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-17T13:49:33+00:00",
+"official": false,
+"lang": "en"
+},
+{
+"id": "31e8ae7055777135",
+"title": "Bruxelles inflige 1,9 milliard d’euros d’amende à TikTok, l’entreprise conteste",
+"link": "https://next.ink/274443/bruxelles-inflige-19-milliard-deuros-damende-a-tiktok-lentreprise-conteste/",
+"summary": "La Commission européenne a annoncé jeudi avoir infligé une amende de 1,91 milliard d’euros pour infraction au règlement sur les services numériques (DSA).",
+"source": "Next",
+"date": "2026-12-17T12:16:16+00:00",
+"topics": [
+"numerique"
+],
+"natures": [
+"Sanction"
+],
+"added": "2026-12-17T13:49:33+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "5e089cdce295b9fa",
+"title": "IA : quatre États américains veulent suspendre le développement des modèles jugés à haut risque",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-quatre-etats-americains-veulent-suspendre-le-developpement-des-modeles-juges-a-haut-risque",
+"summary": "Le Kentucky, le Nouveau-Mexique, le New Hampshire et le Rhode Island ont engagé des poursuites contre neuf entreprises spécialisées dans l'IA, dont OpenAI, Google, Meta et Anthropic.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-17T12:08:37+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-17T13:49:33+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "ca4f915074c45bbe",
+"title": "Ordre du jour de la séance plénière du 17 décembre 2026",
+"link": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-17-decembre-2026",
+"summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 17 décembre 2026 à 9 h 30 avec l’ordre du jour suivant :",
+"source": "CNIL",
+"date": "2026-12-17T12:00:00+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-17T13:49:33+00:00",
+"official": true,
+"lang": "fr"
+},
+{
 "id": "bae3e44b676bdb16",
 "title": "Contrôle de l'honorabilité des médecins",
 "link": "https://www.conseil-national.medecin.fr/publications/communiques-presse/controle-lhonorabilite-medecins",
@@ -152,6 +294,21 @@
 "added": "2026-12-16T22:47:02+00:00",
 "official": false,
 "lang": "fr"
+},
+{
+"id": "b8d645fae3361806",
+"title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+"link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+"summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices.",
+"source": "BleepingComputer",
+"date": "2026-12-16T19:04:36+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-17T13:49:33+00:00",
+"official": false,
+"lang": "en"
 },
 {
 "id": "d48dfdfb3e97620c",
@@ -1900,64 +2057,18 @@
 "lang": "fr"
 },
 {
-"id": "0aae8429b3f8cf61",
-"title": "HashiCorp suspend Terraform SaaS : une dépendance remise en lumière par une cyberattaque",
-"link": "https://www.silicon.fr/cybersecurite-1371/hashicorp-terraform-cyberattaque-231028",
-"summary": "HashiCorp a suspendu HCP Terraform après un accès non autorisé à son environnement. L’incident touche également les processus de distribution de plusieurs produits.",
-"source": "Silicon.fr",
-"date": "2026-12-10T12:34:25+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-10T21:25:41+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "eed87b9d46037f6a",
-"title": "Le ministère des Comptes publics épinglé et mis en demeure par la CNIL",
-"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPLWVkSUYzdXBTUVhISVVNbFVYdWFPRFYtWWVJM0RSQlczOTd4UTlyeFI3QVZuRHUxaHUtX1U1QUQwemtZeDNZTzhKcGhwMG1KSkJLbldxZnFZd1BjcUR1b3ZYWm51YktLYjdINDVEb05tUHhSRjJGM3RONUstVUtFRjBWRW01WlJ3SFVlZTZHYTh5TXpPeTRPdTRqNDR0aVJlaWdjUlRGS3dwRlloaFRMM3RhYXRrUmNCSEVBRklkTVhoaWpkVFE?oc=5",
+"id": "f4e87cf78f0a652c",
+"title": "Le hacker a lancé 1,42 million de requêtes sans déclencher d’alerte : la Cnil met en demeure Bercy après deux fuites de données de l’administration fiscale",
+"link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxObjdwSnlNMndUTGNMaU1CbWdhdU9Yb2Z0SXNZZE44RXpHNThvNDdhX1FhWWlkTHJkNmZIOTFBRXdENkdwRkFJZnhQd3ZLaWpXa0V3NXdPeGxYdVZLV2xHSkJFLVo5SkY5UTJKOXpKWi0wRDZRazdzVmR6bFk2M0VJdllGUW1kS1pvUktFWUJhNnVnRzB1VVlLZUhUMXF1alVLWGEtMkVCVnhyWnlOanU5cm5xTDFxTDBIcVpHS2YzTkpnQWVVUVItOGEzSURTSGxCQm00cUZ0ZzUtWlJNU3MtMUVMeW14U0g4T2pBVkZFZGdESGgzanZyT2pQU2pyWUdPbjFZcmpOeXlKaWF6MXQxVFE3dUhTVnhlZlViV2FsNWJzeDlBNEpMR0hnek4wcjIzTlRva2pYa3VsMTlKWmVPamNRNU50TDJ4WVE?oc=5",
 "summary": "",
-"source": "Alliancy",
-"date": "2026-12-10T12:05:20+00:00",
+"source": "L'Usine Digitale",
+"date": "2026-12-10T14:31:09+00:00",
 "topics": [
 "rgpd"
 ],
 "natures": [],
-"added": "2026-12-10T21:25:41+00:00",
+"added": "2026-12-17T13:49:33+00:00",
 "official": false,
-"lang": "fr"
-},
-{
-"id": "e2e34349e868a319",
-"title": "Ordre du jour de la séance plénière du 10 décembre 2026",
-"link": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-10-decembre-2026",
-"summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 10 décembre 2026 à 9 h 30 avec l’ordre du jour suivant :",
-"source": "CNIL",
-"date": "2026-12-10T12:00:00+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-10T21:25:41+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "fc897af6d3281ea3",
-"title": "Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFIP)",
-"link": "https://www.cnil.fr/fr/mise-en-demeure-dgfip",
-"summary": "Faisant suite à ses investigations sur les violations de données du service des impôts et du cadastre, la CNIL met publiquement en demeure le ministère de l’action et des comptes publics d’assurer la sécurité de ses fichiers.",
-"source": "CNIL",
-"date": "2026-12-10T12:00:00+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [],
-"added": "2026-12-10T21:25:41+00:00",
-"official": true,
 "lang": "fr"
 }
 ]

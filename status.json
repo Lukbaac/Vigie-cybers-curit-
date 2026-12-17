@@ -3,7 +3,7 @@
 "name": "CNIL",
 "ok": true,
 "items": 10,
-"new": 0
+"new": 1
 },
 {
 "name": "CEPD (EDPB)",
@@ -55,7 +55,7 @@
 "name": "Conseil national de l'Ordre des médecins",
 "ok": true,
 "items": 10,
-"new": 1
+"new": 0
 },
 {
 "name": "noyb",
@@ -67,7 +67,7 @@
 "name": "Lexing Alain Bensoussan",
 "ok": true,
 "items": 20,
-"new": 1
+"new": 0
 },
 {
 "name": "DSIH",
@@ -89,8 +89,9 @@
 },
 {
 "name": "France Assos Santé",
-"ok": false,
-"error": "<urlopen error timed out>"
+"ok": true,
+"items": 10,
+"new": 0
 },
 {
 "name": "Le Quotidien du médecin",
@@ -100,9 +101,8 @@
 },
 {
 "name": "What's up Doc",
-"ok": true,
-"items": 10,
-"new": 0
+"ok": false,
+"error": "<urlopen error timed out>"
 },
 {
 "name": "Egora",
@@ -120,7 +120,7 @@
 "name": "Next",
 "ok": true,
 "items": 50,
-"new": 0
+"new": 2
 },
 {
 "name": "LeMagIT",
@@ -138,7 +138,7 @@
 "name": "ZDNet France",
 "ok": true,
 "items": 50,
-"new": 1
+"new": 0
 },
 {
 "name": "Le Monde Informatique – Sécurité",
@@ -150,13 +150,13 @@
 "name": "ZATAZ",
 "ok": true,
 "items": 10,
-"new": 0
+"new": 1
 },
 {
 "name": "BleepingComputer",
 "ok": true,
 "items": 15,
-"new": 2
+"new": 3
 },
 {
 "name": "Google Actualités",
@@ -185,26 +185,26 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 63,
+"items": 62,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 61,
+"items": 58,
 "new": 1
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 5,
+"items": 4,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 45,
-"new": 1
+"items": 46,
+"new": 0
 },
 {
 "name": "Google Actualités",
