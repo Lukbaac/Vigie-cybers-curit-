@@ -9,7 +9,7 @@
 "name": "CEPD (EDPB)",
 "ok": true,
 "items": 10,
-"new": 0
+"new": 4
 },
 {
 "name": "LINC (CNIL)",
@@ -39,13 +39,13 @@
 "name": "CERT-FR – Alertes",
 "ok": true,
 "items": 40,
-"new": 1
+"new": 0
 },
 {
 "name": "CERT-FR – Actualités",
 "ok": true,
 "items": 40,
-"new": 1
+"new": 0
 },
 {
 "name": "Cybermalveillance.gouv.fr",
@@ -57,7 +57,7 @@
 "name": "Conseil national de l'Ordre des médecins",
 "ok": true,
 "items": 10,
-"new": 1
+"new": 0
 },
 {
 "name": "noyb",
@@ -117,7 +117,7 @@
 "name": "Le Monde – Pixels",
 "ok": true,
 "items": 20,
-"new": 1
+"new": 0
 },
 {
 "name": "Next",
@@ -147,7 +147,7 @@
 "name": "Le Monde Informatique – Sécurité",
 "ok": true,
 "items": 50,
-"new": 2
+"new": 0
 },
 {
 "name": "ZATAZ",
@@ -188,19 +188,19 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 61,
+"items": 59,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 59,
-"new": 1
+"items": 56,
+"new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 4,
+"items": 3,
 "new": 0
 },
 {
@@ -212,7 +212,7 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 25,
-"new": 1
+"items": 24,
+"new": 0
 }
 ]

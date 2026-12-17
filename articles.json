@@ -1,5 +1,20 @@
 [
 {
+"id": "72f398e155e73843",
+"title": "Rupture brutale d'une relation commerciale établie : quels droits ? Par Kahina Bennour, Avocat.",
+"link": "https://www.village-justice.com/articles/rupture-brutale-une-relation-commerciale-etablie-quels-droits,60657.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
+"summary": "Baisse des commandes, retrait d'une tournée ou changement de fournisseur. Comment apprécier le préavis et chiffrer le préjudice ?",
+"source": "Village de la Justice",
+"date": "2026-12-17T18:00:00+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-17T19:59:24+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "440450d67fc55c59",
 "title": "Newsletter de décembre 2026",
 "link": "https://www.conseil-national.medecin.fr/publications/newsletter/newsletter-decembre-2026",
@@ -71,6 +86,21 @@
 ],
 "natures": [],
 "added": "2026-12-17T16:59:53+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "d7e5f9e72ae77fc8",
+"title": "Ce que l’IA change dans le métier d’expert en cybersécurité",
+"link": "https://www.zataz.com/expert-cybersecurite-intelligence-artificielle/",
+"summary": "L'intelligence artificielle transforme le métier d'expert en cybersécurité, ses outils, ses missions et ses compétences.",
+"source": "ZATAZ",
+"date": "2026-12-17T15:00:09+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-17T19:59:24+00:00",
 "official": false,
 "lang": "fr"
 },
@@ -230,6 +260,72 @@
 "added": "2026-12-17T13:49:33+00:00",
 "official": true,
 "lang": "fr"
+},
+{
+"id": "44a352ae61c91cbb",
+"title": "Polish DPA fines courier company EUR 2 728 232 for GDPR breach",
+"link": "https://www.edpb.europa.eu/news/polish-dpa-fines-courier-company-eur-2-728-232-for-gdpr-breach_en",
+"summary": "The Polish Data Protection Authority (DPA) initiated administrative proceedings ex officio, following an inspection conducted at the company's registered office.",
+"source": "CEPD (EDPB)",
+"date": "2026-12-17T12:00:00+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-17T19:59:24+00:00",
+"official": true,
+"lang": "en"
+},
+{
+"id": "96c4d7e8e7d9ffaa",
+"title": "Polish DPA fines housing community EUR 1 155 for failing to notify data breach",
+"link": "https://www.edpb.europa.eu/news/polish-dpa-fines-housing-community-eur-1-155-for-failing-to-notify-data-breach_en",
+"summary": "Background information Date of final decision: 07/04/2026 National case Controller: Housing community Legal Reference: Article 33 (Notification of a personal data breach to the supervisory authority) Decision: Administrative fine Keywords: Controller/processor, Fines Summary of the Decision Origin of the case The case…",
+"source": "CEPD (EDPB)",
+"date": "2026-12-17T12:00:00+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-17T19:59:24+00:00",
+"official": true,
+"lang": "en"
+},
+{
+"id": "3aff55d69abf1acb",
+"title": "Polish DPA fines food delivery platform Glovo EUR 1 404 000",
+"link": "https://www.edpb.europa.eu/news/polish-dpa-fines-food-delivery-platform-glovo-eur-1-404-000_en",
+"summary": "Background information Date of final decision: 19/02/2026 National case Controller: Restaurant Partner Polska Ltd.",
+"source": "CEPD (EDPB)",
+"date": "2026-12-17T12:00:00+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-17T19:59:24+00:00",
+"official": true,
+"lang": "en"
+},
+{
+"id": "521b8c35691d6642",
+"title": "Polish DPA fines Lumus Foundation EUR 5 220 for breach notification and DPO failures",
+"link": "https://www.edpb.europa.eu/news/polish-dpa-fines-lumus-foundation-eur-5-220-for-breach-notification-and-dpo-failures_en",
+"summary": "Background information Date of final decision: 10/02/2026 National case Controller: Lumus Foundation Legal references: Article 33 (Notification of a personal data breach to the supervisory authority), Article 34 (Communication of a personal data breach to the data subject), Article 37 (Designation of the data…",
+"source": "CEPD (EDPB)",
+"date": "2026-12-17T12:00:00+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-17T19:59:24+00:00",
+"official": true,
+"lang": "en"
 },
 {
 "id": "bae3e44b676bdb16",
@@ -2158,23 +2254,6 @@
 "natures": [],
 "added": "2026-12-10T21:25:41+00:00",
 "official": true,
-"lang": "fr"
-},
-{
-"id": "c20bf70373fdf74d",
-"title": "Prouver n'est pas créer : les limites de la blockchain en droit d'auteur. Par Kawtar Aziz, Doctorante en Droit et Soumaya Akkour, Professeure.",
-"link": "https://www.village-justice.com/articles/prouver-est-pas-creer-les-limites-blockchain-droit-auteur,60562.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
-"summary": "En reconnaissant la valeur probatoire de constats d'horodatage blockchain dans un litige relatif à la contrefaçon de créations vestimentaires, le tribunal judiciaire de Marseille, dans son jugement du 20 mars 2025 , ouvre une perspective intéressante pour la protection des œuvres à l'ère numérique.",
-"source": "Village de la Justice",
-"date": "2026-12-10T18:00:00+00:00",
-"topics": [
-"numerique"
-],
-"natures": [
-"Jurisprudence"
-],
-"added": "2026-12-10T21:25:41+00:00",
-"official": false,
 "lang": "fr"
 }
 ]
