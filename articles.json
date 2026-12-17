@@ -1,5 +1,95 @@
 [
 {
+"id": "440450d67fc55c59",
+"title": "Newsletter de décembre 2026",
+"link": "https://www.conseil-national.medecin.fr/publications/newsletter/newsletter-decembre-2026",
+"summary": "Newsletter du Conseil national de l'Ordre des médecins de décembre 2026. Le Parlement a voté, le 17 décembre, le projet de loi relatif à la protection des enfants.",
+"source": "Conseil national de l'Ordre des médecins",
+"date": "2026-12-17T16:59:53+00:00",
+"topics": [
+"sante"
+],
+"natures": [],
+"added": "2026-12-17T16:59:53+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "86842ec31aa92fe1",
+"title": "Peut-on être licencié pour avoir utilisé ChatGPT ou une autre IA au travail ? Par Louis-Marie Longin, Avocat.",
+"link": "https://www.village-justice.com/articles/peut-etre-licencie-pour-avoir-utilise-chatgpt-une-autre-travail,60697.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
+"summary": "L'utilisation de ChatGPT au travail peut-il mener au licenciement ? Six cas pratiques, sanctions, charte IA, RGPD et données clients, preuves et recours.",
+"source": "Village de la Justice",
+"date": "2026-12-17T16:59:53+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-17T16:59:53+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "17f864a0e6ab4733",
+"title": "PHP corrige cinq failles critiques dans ses versions 8.2 à 8.6",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-corrige-cinq-failles-critiques-dans-ses-versions-8-2-a-8-6",
+"summary": "L'équipe de développement de PHP a publié ce 17 décembre les correctifs de sécurité annoncés la veille. Parmi les vulnérabilités corrigées, plusieurs peuvent conduire à l'exécution de code à distance ou à des injections SQL.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-17T16:53:48+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-17T16:59:53+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "b56575d16a18ef92",
+"title": "NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la Députée Marie-Agnès Poussier-Winsback",
+"link": "https://www.zataz.com/nis2-victimes-cyberattaques/",
+"summary": "NIS 2, cyberattaques et fuites de données : Marie-Agnès Poussier-Winsback répond aux questions de ZATAZ. Cet article NIS 2 : ce qui va changer pour les victimes de cyberattaques.",
+"source": "ZATAZ",
+"date": "2026-12-17T16:28:19+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-17T16:59:53+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "8172d18743d387c4",
+"title": "Pare-feu Cisco : le CERT-FR alerte sur une vulnérabilité critique activement exploitée",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/pare-feu-cisco-le-cert-fr-alerte-sur-une-vulnerabilite-critique-activement-exploitee",
+"summary": "L'Agence nationale de la sécurité des systèmes d'information (Anssi) a publié, ce 17 décembre, une alerte concernant les pare-feu Cisco Secure Firewall ASA et FTD.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-17T16:11:48+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-17T16:59:53+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "35a1cc6f65c13536",
+"title": "Ardian : la société de gestion victime d’une cyberattaque, qualifiée d’« incident majeur »",
+"link": "https://www.lemonde.fr/pixels/article/2026/12/17/ardian-la-societe-de-gestion-victime-d-une-cyberattaque-qualifiee-d-incident-majeur_6822552_4408996.html",
+"summary": "Le géant français de l’investissement auprès d’une clientèle de grands institutionnels financiers annonce avoir été victime d’une cyberattaque, assurant que l’entreprise avait « immédiatement pris les mesures nécessaires pour gérer cet incident ».",
+"source": "Le Monde – Pixels",
+"date": "2026-12-17T14:01:04+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-17T16:59:53+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "9c7e44635632ba4b",
 "title": "Vestiaire Collective : fuite de données d’anciens clients",
 "link": "https://www.zataz.com/vestiaire-collective-fuite-de-donnees-danciens-clients/",
@@ -277,6 +367,38 @@
 "added": "2026-12-17T11:56:42+00:00",
 "official": false,
 "lang": "en"
+},
+{
+"id": "2e02405169c04eaa",
+"title": "Vulnérabilité dans Cisco ASA et FTD (17 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/",
+"summary": "Le 16 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131524. Celle-ci se trouve dans le serveur Web du VPN de Secure Firewall Adaptive Security Appliance (ASA) et de Secure Firewall Threat Defense (FTD).",
+"source": "CERT-FR – Alertes",
+"date": "2026-12-17T00:00:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [
+"Alerte"
+],
+"added": "2026-12-17T16:59:53+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "a1a1f392d3eaef1c",
+"title": "Evolution des publications vulnérabilités du CERT FR (17 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-053/",
+"summary": "Depuis plus de 26 ans, le CERT-FR publie sur son site des avis de sécurité, alertes et bulletins d’actualité destinés à informer des vulnérabilités affectant des logiciels utilisés par ses bénéficiaires.",
+"source": "CERT-FR – Actualités",
+"date": "2026-12-17T00:00:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-17T16:59:53+00:00",
+"official": true,
+"lang": "fr"
 },
 {
 "id": "4651cb50dd50c0a3",
@@ -1635,6 +1757,21 @@
 "lang": "en"
 },
 {
+"id": "0daf1e0705f76b2f",
+"title": "Le ministère de l’Économie de nouveau victime d’une cyberattaque, la direction générale du Trésor visée",
+"link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOSHVQam9ILTFBYmFQVE9aXzhfVFBiMS02UFZKUGFuc21tUnRpb2ZpRC1ERFA5VHpfeG5YeG1UTmxQRmI3RFZSbTNtd1hRZzFqTnhfd1Jib1Vfc09pSHktajdxVXRTeTlqWVdCWV9nSkVPb3JzVmtQTE9rUFFDZ2ZKLVExM0h1bTRta2g5NU1pZUpHanZndFk4dF9kdlNoU3ktUjRUVDdRRWRVMEtWaC05VE1qSm14WUp5dnFrWnV4YzJFZ1gxTklINkwzdlpXeW5melk5dXZnel9QN1VwQ1RyYXBkWkxoN3ViWjBBR01uTDVWSFpCQ1luZVhpeVhXejhHWGRtdw?oc=5",
+"summary": "",
+"source": "Ouest-France",
+"date": "2026-12-12T16:50:28+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-17T16:59:53+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "ce76145040e8ca4d",
 "title": "Agence de communication piratée, journalistes ciblés",
 "link": "https://www.zataz.com/agence-de-communication-piratee-journalistes-cibles/",
@@ -1917,6 +2054,21 @@
 "lang": "fr"
 },
 {
+"id": "fc8366bb329af176",
+"title": "Piratages de données : la Cnil met en demeure la DGFiP",
+"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQ1R5N1BsVksxRFEzcXJzRE9wOEV5LUtWQWk1S2hnSF9ucFJBRlExd29xYkZBVTh4aUhvZGkzbG1FWDI4bjhlSkZHY0hWb0tUV015R0t3UDFFSElqVUl2ekgteUkwRHl6SEhqa0pEWEIyMFJrQzRPalB0b0xKNlZfZ2dNcW5wOEFPdHRQOVFTYUJpWUFscmNzTFNERDdFbGQ5cDh3RnJ1YjFZa3gxaHdRcXpMeHEtS0F5aWxrYjl3MjRUSE1OeUN6Vk94d1BxZw?oc=5",
+"summary": "",
+"source": "Le Monde du Droit",
+"date": "2026-12-11T07:12:41+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-17T16:59:53+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "c011acdaaa3f2a5b",
 "title": "DMP : un décret précise les règles de transmission des lettres de liaison et d’accès aux données",
 "link": "https://dsih.fr/articles/6504/dmp-un-decret-precise-les-regles-de-transmission-des-lettres-de-liaison-et-dacces-aux-donnees",
@@ -2022,52 +2174,6 @@
 "Jurisprudence"
 ],
 "added": "2026-12-10T21:25:41+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "f1652d28f54a6a89",
-"title": "Jouets dotés d’IA : la haut-commissaire à l’enfance, Sarah El Haïry, va saisir la Commission européenne et la CNIL",
-"link": "https://www.lemonde.fr/pixels/article/2026/12/10/jouets-dotes-d-ia-la-haut-commissaire-a-l-enfance-sarah-el-hairy-va-saisir-la-commission-europeenne-et-la-cnil_6820359_4408996.html",
-"summary": "Mme El Haïry avait déjà alerté, le 1ᵉʳ décembre, « sur les risques que représentent les jouets conversationnels avec IA pour les enfants » et demandé que les plateformes suspendent leur vente « tant que leur innocuité pour les enfants n’est pas démontrée ».",
-"source": "Le Monde – Pixels",
-"date": "2026-12-10T16:58:08+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-10T21:25:41+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "9b96093f0dcc0348",
-"title": "Cyberattaques contre le fisc : la CNIL dénonce les faiblesses de Bercy",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-contre-le-fisc-la-cnil-denonce-les-faiblesses-de-bercy",
-"summary": "L’autorité de protection des données met en demeure le ministère de l’Action et des Comptes publics après deux cyberattaques ayant exposé les informations de plus d'un million de personnes.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-10T15:18:32+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [],
-"added": "2026-12-10T21:25:41+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "f4e87cf78f0a652c",
-"title": "Le hacker a lancé 1,42 million de requêtes sans déclencher d’alerte : la Cnil met en demeure Bercy après deux fuites de données de l’administration fiscale",
-"link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxObjdwSnlNMndUTGNMaU1CbWdhdU9Yb2Z0SXNZZE44RXpHNThvNDdhX1FhWWlkTHJkNmZIOTFBRXdENkdwRkFJZnhQd3ZLaWpXa0V3NXdPeGxYdVZLV2xHSkJFLVo5SkY5UTJKOXpKWi0wRDZRazdzVmR6bFk2M0VJdllGUW1kS1pvUktFWUJhNnVnRzB1VVlLZUhUMXF1alVLWGEtMkVCVnhyWnlOanU5cm5xTDFxTDBIcVpHS2YzTkpnQWVVUVItOGEzSURTSGxCQm00cUZ0ZzUtWlJNU3MtMUVMeW14U0g4T2pBVkZFZGdESGgzanZyT2pQU2pyWUdPbjFZcmpOeXlKaWF6MXQxVFE3dUhTVnhlZlViV2FsNWJzeDlBNEpMR0hnek4wcjIzTlRva2pYa3VsMTlKWmVPamNRNU50TDJ4WVE?oc=5",
-"summary": "",
-"source": "L'Usine Digitale",
-"date": "2026-12-10T14:31:09+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-17T13:49:33+00:00",
 "official": false,
 "lang": "fr"
 }
