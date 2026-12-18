@@ -45,6 +45,23 @@
 "lang": "fr"
 },
 {
+"id": "6823f4e70395f78c",
+"title": "Arrêts de travail, solidarité territoriale, taxe lapin… ce que le PLFSS 2027 prévoit finalement pour la médecine de ville",
+"link": "http://www.lequotidiendumedecin.fr/liberal-soins-de-ville/arrets-de-travail-solidarite-territoriale-taxe-lapin-ce-que-le-plfss-2027-prevoit-finalement-pour-la",
+"summary": "Après avoir multiplié les recours au 49.3, Sébastien Lecornu a pu sauver le dernier budget de la Sécurité sociale de l'ère Macron de la censure, grâce notamment au choix du Rassemblement national de ne pas faire tomber le gouvernement.",
+"source": "Le Quotidien du médecin",
+"date": "2026-12-18T13:52:26+00:00",
+"topics": [
+"sante"
+],
+"natures": [
+"Texte"
+],
+"added": "2026-12-18T20:06:22+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "573ddfc4d5a0dd51",
 "title": "Régulation numérique : Meta débouté par la justice britannique face à Ofcom",
 "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/regulation-numerique-meta-deboute-par-la-justice-britannique-face-a-ofcom",
@@ -970,6 +987,21 @@
 ],
 "natures": [],
 "added": "2026-12-16T16:19:58+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "891017e4819a19f2",
+"title": "Frustré, un chercheur publie les détails d’une faille iOS qu’Apple n’a pas corrigée",
+"link": "https://next.ink/274201/frustre-un-chercheur-publie-les-details-dune-faille-ios-quapple-na-pas-corrigee/",
+"summary": "Un chercheur, agacé d’une trop longue attente suite à un signalement, a fini par publier les détails d’une faille de sécurité, ainsi que son code d’exploitation.",
+"source": "Next",
+"date": "2026-12-16T09:00:33+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-18T20:06:22+00:00",
 "official": false,
 "lang": "fr"
 },
@@ -2188,21 +2220,6 @@
 "natures": [
 "Fuite de données"
 ],
-"added": "2026-12-11T22:27:35+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "3dc86ab79ec490e7",
-"title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-"link": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-"summary": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown.",
-"source": "BleepingComputer",
-"date": "2026-12-11T17:09:20+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
 "added": "2026-12-11T22:27:35+00:00",
 "official": false,
 "lang": "en"
