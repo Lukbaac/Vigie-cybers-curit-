@@ -9,7 +9,7 @@
 "name": "CEPD (EDPB)",
 "ok": true,
 "items": 10,
-"new": 0
+"new": 1
 },
 {
 "name": "LINC (CNIL)",
@@ -32,7 +32,7 @@
 {
 "name": "Sénat – Textes",
 "ok": true,
-"items": 52,
+"items": 51,
 "new": 0
 },
 {
@@ -87,7 +87,7 @@
 "name": "Village de la Justice",
 "ok": true,
 "items": 3,
-"new": 0
+"new": 1
 },
 {
 "name": "France Assos Santé",
@@ -141,7 +141,7 @@
 "name": "ZDNet France",
 "ok": true,
 "items": 50,
-"new": 0
+"new": 1
 },
 {
 "name": "Le Monde Informatique – Sécurité",
@@ -153,7 +153,7 @@
 "name": "ZATAZ",
 "ok": true,
 "items": 10,
-"new": 0
+"new": 1
 },
 {
 "name": "BleepingComputer",
@@ -170,7 +170,7 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 68,
+"items": 65,
 "new": 0
 },
 {
@@ -194,13 +194,13 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 57,
+"items": 54,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 3,
+"items": 4,
 "new": 0
 },
 {
@@ -212,7 +212,7 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 23,
+"items": 16,
 "new": 0
 }
 ]

@@ -1,5 +1,82 @@
 [
 {
+"id": "4b15f1f7fddb014d",
+"title": "End of year message from EDPB Chair Anu Talus",
+"link": "https://www.edpb.europa.eu/news/end-of-year-message-from-edpb-chair-anu-talus_en",
+"summary": "When I look back on the year that has just gone by, the first thing that comes to mind is how the interplay between digital innovation and fundamental rights has grown ever more critical.",
+"source": "CEPD (EDPB)",
+"date": "2026-12-18T11:38:49+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-18T11:38:49+00:00",
+"official": true,
+"lang": "en"
+},
+{
+"id": "80a28dc27bac785b",
+"title": "Présidentielle 2027, le phishing vise les candidats comme lors des MacronLeaks",
+"link": "https://www.zdnet.fr/actualites/presidentielle-2027-le-phishing-vise-les-candidats-comme-lors-des-macronleaks-510465.htm#xtor=RSS-1",
+"summary": "Au moins quatre équipes de campagne ont été visées par un faux questionnaire usurpant l'identité de journalistes de Libération.",
+"source": "ZDNet France",
+"date": "2026-12-18T11:12:31+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-18T11:38:49+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "395bf144447e3e70",
+"title": "Quelle est la finalité du droit d'accès aux données personnelles prévu par l'article 15 du RGPD ? La résistance de la Cour d'appel de Paris. Par Florence Bitan, Avocat.",
+"link": "https://www.village-justice.com/articles/avis-aux-entreprises-aux-salaries-aux-passionnes-interpretation-rgpd-resistance,60722.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
+"summary": "Dans son arrêt du 3 décembre 2026 (CA Paris, pôle 6 ch. 2, 3 décembre 2026, RG n° 26/02613), la Cour d'appel de Paris limite le droit d'accès prévu par l'article 15 du RGPD en jugeant qu'il ne permet pas à un salarié de réclamer l'intégralité de sa messagerie professionnelle pour préparer un contentieux.",
+"source": "Village de la Justice",
+"date": "2026-12-18T11:00:00+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [
+"Jurisprudence"
+],
+"added": "2026-12-18T11:38:49+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "2b015a6c456ff464",
+"title": "Cormeilles-en-Parisis : Majin diffuse 225 979 documents",
+"link": "https://www.zataz.com/cormeilles-en-parisis-majin-diffuse-225-979-documents/",
+"summary": "Cyberattaque à Cormeilles-en-Parisis : Majin revendique la diffusion de 225 979 documents dérobés à la mairie.",
+"source": "ZATAZ",
+"date": "2026-12-18T10:06:09+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-18T11:38:49+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "d188e5713effe4b4",
+"title": "1Password links November security breach to fake job interview",
+"link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+"summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview.",
+"source": "BleepingComputer",
+"date": "2026-12-18T08:13:51+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-18T11:38:49+00:00",
+"official": false,
+"lang": "en"
+},
+{
 "id": "03ae1b5cd9473d93",
 "title": "Booking.com warns of third-party breach exposing ID verification data",
 "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
@@ -2087,189 +2164,6 @@
 ],
 "natures": [],
 "added": "2026-12-11T22:27:35+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "9cd220fbed0c3294",
-"title": "Données de santé : la CNIL autorise l’entrepôt de Vivalto Santé",
-"link": "https://www.silicon.fr/cloud-1370/donnees-de-sante-la-cnil-autorise-l-entrepot-de-vivalto-231080",
-"summary": "Vivalto Santé, troisième acteur de l'hospitalisation privée en France, a obtenu de la CNIL l'autorisation d'exploiter pour dix ans un entrepôt de données de santé.",
-"source": "Silicon.fr",
-"date": "2026-12-11T11:33:02+00:00",
-"topics": [
-"rgpd",
-"sante"
-],
-"natures": [],
-"added": "2026-12-11T22:27:35+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "e126a3d84934a23b",
-"title": "Cybersécurité : accord en CMP pour transposer NIS 2, DORA et REC",
-"link": "https://www.silicon.fr/cybersecurite-1371/cybersecurite-accord-en-cmp-pour-transposer-nis-2-dora-et-231078",
-"summary": "Députés et sénateurs se sont accordés sur la loi qui transpose NIS 2, DORA et REC. Reste le vote définitif d'un texte qui fixe les obligations cyber des entités régulées et de leurs dirigeants.",
-"source": "Silicon.fr",
-"date": "2026-12-11T11:30:28+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-11T22:27:35+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "66a252309adcfac1",
-"title": "GitHub says hackers breached 4,300 internal repos in May incident",
-"link": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
-"summary": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident.",
-"source": "BleepingComputer",
-"date": "2026-12-11T10:58:58+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-11T22:27:35+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "0e446c8fe1f5207e",
-"title": "Télémétrie industrielle : Flare révèle des milliers d'équipements exposés sur Internet",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/telemetrie-industrielle-flare-revele-des-milliers-d-equipements-exposes-sur-internet",
-"summary": "Une étude de Flare met en évidence les risques liés à l'exposition sur Internet de milliers de dispositifs de télémétrie utilisés dans la surveillance des crues, la gestion de l'eau et le positionnement de précision.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-11T10:14:15+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-11T22:27:35+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "099a13afde84ad54",
-"title": "Tesla : sa conduite assistée divise les Européens avant un vote décisif",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/tesla-sa-conduite-assistee-divise-les-europeens-avant-un-vote-decisif",
-"summary": "Alors que l'Union européenne pourrait autoriser le déploiement du logiciel Tesla Assisted Driving le 15 décembre, seuls 52 % des Européens interrogés dans six pays soutiennent son arrivée.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-11T08:12:30+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-11T22:27:35+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "fc8366bb329af176",
-"title": "Piratages de données : la Cnil met en demeure la DGFiP",
-"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQ1R5N1BsVksxRFEzcXJzRE9wOEV5LUtWQWk1S2hnSF9ucFJBRlExd29xYkZBVTh4aUhvZGkzbG1FWDI4bjhlSkZHY0hWb0tUV015R0t3UDFFSElqVUl2ekgteUkwRHl6SEhqa0pEWEIyMFJrQzRPalB0b0xKNlZfZ2dNcW5wOEFPdHRQOVFTYUJpWUFscmNzTFNERDdFbGQ5cDh3RnJ1YjFZa3gxaHdRcXpMeHEtS0F5aWxrYjl3MjRUSE1OeUN6Vk94d1BxZw?oc=5",
-"summary": "",
-"source": "Le Monde du Droit",
-"date": "2026-12-11T07:12:41+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-17T16:59:53+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "c011acdaaa3f2a5b",
-"title": "DMP : un décret précise les règles de transmission des lettres de liaison et d’accès aux données",
-"link": "https://dsih.fr/articles/6504/dmp-un-decret-precise-les-regles-de-transmission-des-lettres-de-liaison-et-dacces-aux-donnees",
-"summary": "Publié au Journal officiel du 10 décembre 2026, le décret n° 2026-1145 du 8 décembre modifie plusieurs dispositions relatives au dossier médical partagé (DMP).",
-"source": "DSIH",
-"date": "2026-12-11T00:00:00+00:00",
-"topics": [
-"sante"
-],
-"natures": [
-"Texte"
-],
-"added": "2026-12-11T22:27:35+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "2a67482d8c89ecf2",
-"title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-"link": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
-"summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks.",
-"source": "BleepingComputer",
-"date": "2026-12-10T23:15:51+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-10T23:35:31+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "5e68968e1c4f5a10",
-"title": "New TurnTag ICS malware changed settings in attacks on water utilities",
-"link": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
-"summary": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers.",
-"source": "BleepingComputer",
-"date": "2026-12-10T21:38:10+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-10T23:35:31+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "687df5bb18594cce",
-"title": "Prenez date ! 8 juin 2027 : 6e Journée de recherche sur la vie privée",
-"link": "https://linc.cnil.fr/prenez-date-8-juin-2027-6e-journee-de-recherche-sur-la-vie-privee",
-"summary": "La sixième édition du Privacy Research Day aura lieu le 8 juin 2027. Dans quelques semaines, la CNIL publiera un appel à communication invitant la communauté scientifique internationale à présenter ses travaux sur le thème de la protection de la vie privée et des données personnelles.",
-"source": "LINC (CNIL)",
-"date": "2026-12-10T21:25:41+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-10T21:25:41+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "ec87db216ebde29d",
-"title": "[Privacy Research Day 2026] Retours sur les ateliers",
-"link": "https://linc.cnil.fr/privacy-research-day-2026-retours-sur-les-ateliers",
-"summary": "Comme lors des éditions précédentes, la journée suivant le Privacy Research Day est l’occasion de présenter les activités de la CNIL et d’échanger avec les intervenants de la conférence lors d’une série d’ateliers.",
-"source": "LINC (CNIL)",
-"date": "2026-12-10T21:25:41+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-10T21:25:41+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "3961b2b8fcc97b53",
-"title": "[Privacy Research Day 2026] Retour sur la conférence",
-"link": "https://linc.cnil.fr/privacy-research-day-2026-retour-sur-la-conference",
-"summary": "La CNIL a organisé la 5ème édition de sa journée de recherche sur la protection de la vie privée le 24 juin 2026.",
-"source": "LINC (CNIL)",
-"date": "2026-12-10T21:25:41+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-10T21:25:41+00:00",
 "official": true,
 "lang": "fr"
 }
