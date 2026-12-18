@@ -1,5 +1,80 @@
 [
 {
+"id": "687df5bb18594cce",
+"title": "Prenez date ! 8 juin 2027 : 6e Journée de recherche sur la vie privée",
+"link": "https://linc.cnil.fr/prenez-date-8-juin-2027-6e-journee-de-recherche-sur-la-vie-privee",
+"summary": "La sixième édition du Privacy Research Day aura lieu le 8 juin 2027. Dans quelques semaines, la CNIL publiera un appel à communication invitant la communauté scientifique internationale à présenter ses travaux sur le thème de la protection de la vie privée et des données personnelles.",
+"source": "LINC (CNIL)",
+"date": "2026-12-18T13:25:45+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-18T13:25:45+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "ec87db216ebde29d",
+"title": "[Privacy Research Day 2026] Retours sur les ateliers",
+"link": "https://linc.cnil.fr/privacy-research-day-2026-retours-sur-les-ateliers",
+"summary": "Comme lors des éditions précédentes, la journée suivant le Privacy Research Day est l’occasion de présenter les activités de la CNIL et d’échanger avec les intervenants de la conférence lors d’une série d’ateliers.",
+"source": "LINC (CNIL)",
+"date": "2026-12-18T13:25:45+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-18T13:25:45+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "3961b2b8fcc97b53",
+"title": "[Privacy Research Day 2026] Retour sur la conférence",
+"link": "https://linc.cnil.fr/privacy-research-day-2026-retour-sur-la-conference",
+"summary": "La CNIL a organisé la 5ème édition de sa journée de recherche sur la protection de la vie privée le 24 juin 2026.",
+"source": "LINC (CNIL)",
+"date": "2026-12-18T13:25:45+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-18T13:25:45+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "b3e22a3f5f81386e",
+"title": "Face aux progrès de l'IA, l'Anssi recommande de renforcer la cryptographie RSA et ECC",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/face-aux-progres-de-l-ia-l-anssi-recommande-de-renforcer-la-cryptographie-rsa-et-ecc",
+"summary": "Les progrès de la cryptanalyse assistée par intelligence artificielle conduisent l'Anssi à revoir ses recommandations.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-18T12:03:45+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-18T13:25:45+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "06b66d76e2448413",
+"title": "Actualité du CEPD : avis sur les données d’infractions pénales et approbation des critères de certification « sous-traitant » de la CNIL",
+"link": "https://www.cnil.fr/fr/cepd-avis-donnees-infractions-penales",
+"summary": "Les 15 et 16 décembre 2026, le Comité européen de la protection des données (CEPD) a adopté un avis sur l’article 10 du RGPD à la suite d’une demande adressée au CEPD par l’autorité suédoise et a approuvé les critères de certification « sous-traitant » élaborés par la CNIL en tant que label européen de protection des…",
+"source": "CNIL",
+"date": "2026-12-18T12:00:00+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-18T13:25:45+00:00",
+"official": true,
+"lang": "fr"
+},
+{
 "id": "4b15f1f7fddb014d",
 "title": "End of year message from EDPB Chair Anu Talus",
 "link": "https://www.edpb.europa.eu/news/end-of-year-message-from-edpb-chair-anu-talus_en",
@@ -75,6 +150,38 @@
 "added": "2026-12-18T11:38:49+00:00",
 "official": false,
 "lang": "en"
+},
+{
+"id": "8996eb33e937e4a3",
+"title": "IA dans l'espace : pourquoi le vrai défi n'est pas le calcul, mais le transfert de données",
+"link": "https://www.zdnet.fr/actualites/ia-dans-lespace-pourquoi-le-vrai-defi-nest-pas-le-calcul-mais-le-transfert-de-donnees-510524.htm#xtor=RSS-1",
+"summary": "Liaisons laser, réseaux photoniques et IA en périphérie : face à l'explosion du trafic satellitaire (230 pétaoctets par jour d'ici 2033), les acteurs de la tech et du spatial cherchent à dépasser les limites des liaisons radio.",
+"source": "ZDNet France",
+"date": "2026-12-18T01:12:10+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-18T13:25:45+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "9573f03c572541f1",
+"title": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
+"summary": "Objet : Vulnérabilité dans Sonicwall Secure Mobile Access 1000\nUne gestion de version détaillée se trouve à la fin de ce document.",
+"source": "CERT-FR – Alertes",
+"date": "2026-12-18T00:00:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [
+"Alerte"
+],
+"added": "2026-12-18T13:25:45+00:00",
+"official": true,
+"lang": "fr"
 },
 {
 "id": "03ae1b5cd9473d93",
@@ -2118,53 +2225,6 @@
 "natures": [],
 "added": "2026-12-11T22:27:35+00:00",
 "official": false,
-"lang": "fr"
-},
-{
-"id": "99874dab03a6fa53",
-"title": "☕️ Le vol de données du FBI par ShinyHunters concernerait 100 000 personnes",
-"link": "https://next.ink/brief-article/le-vol-de-donnees-du-fbi-par-shinyhunters-concernerait-100-000-personnes/",
-"summary": "En septembre, le groupe de pirates ShinyHunters avait revendiqué le vol de données de plusieurs milliers d’employés du FBI qu’il n’avait finalement pas publiées après pourtant avoir posé un ultimatum.",
-"source": "Next",
-"date": "2026-12-11T13:24:54+00:00",
-"topics": [
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-12-11T22:27:35+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "8fba3a2e44bdb3cf",
-"title": "Vshell, des serveurs pirates exposent leurs cibles",
-"link": "https://www.zataz.com/vshell-des-serveurs-pirates-exposent-leurs-cibles/",
-"summary": "Des consoles Vshell révèlent des cibles en Afrique, en Asie et en Amérique latine. Cet article Vshell, des serveurs pirates exposent leurs cibles est apparu en premier sur ZATAZ.COM .",
-"source": "ZATAZ",
-"date": "2026-12-11T12:50:36+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-11T22:27:35+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "00ae8070d0635707",
-"title": "Algorithmes et décisions : comment savoir si les règles relatives aux décisions automatisées s’appliquent ?",
-"link": "https://www.cnil.fr/fr/decisions-automatisees-quelles-regles",
-"summary": "Vous utilisez un logiciel pour trier des candidatures, attribuer des aides ou orienter des usagers ? Le RGPD encadre les décisions prises sans intervention humaine significative lorsqu’elles ont des conséquences importantes pour une personne.",
-"source": "CNIL",
-"date": "2026-12-11T12:00:00+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-11T22:27:35+00:00",
-"official": true,
 "lang": "fr"
 }
 ]

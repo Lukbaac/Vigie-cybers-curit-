@@ -3,19 +3,19 @@
 "name": "CNIL",
 "ok": true,
 "items": 10,
-"new": 0
+"new": 1
 },
 {
 "name": "CEPD (EDPB)",
 "ok": true,
 "items": 10,
-"new": 1
+"new": 0
 },
 {
 "name": "LINC (CNIL)",
 "ok": true,
 "items": 10,
-"new": 0
+"new": 3
 },
 {
 "name": "Commission européenne – Numérique",
@@ -39,7 +39,7 @@
 "name": "CERT-FR – Alertes",
 "ok": true,
 "items": 40,
-"new": 0
+"new": 1
 },
 {
 "name": "CERT-FR – Actualités",
@@ -87,7 +87,7 @@
 "name": "Village de la Justice",
 "ok": true,
 "items": 3,
-"new": 1
+"new": 0
 },
 {
 "name": "France Assos Santé",
@@ -147,19 +147,19 @@
 "name": "Le Monde Informatique – Sécurité",
 "ok": true,
 "items": 50,
-"new": 0
+"new": 1
 },
 {
 "name": "ZATAZ",
 "ok": true,
 "items": 10,
-"new": 1
+"new": 0
 },
 {
 "name": "BleepingComputer",
 "ok": true,
 "items": 15,
-"new": 1
+"new": 0
 },
 {
 "name": "Google Actualités",
@@ -188,7 +188,7 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 60,
+"items": 62,
 "new": 0
 },
 {
@@ -206,7 +206,7 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 47,
+"items": 48,
 "new": 0
 },
 {
