@@ -1,5 +1,65 @@
 [
 {
+"id": "d15c21767a3592b5",
+"title": "Médecins n°107",
+"link": "https://www.conseil-national.medecin.fr/publications/bulletins-lordre-medecins/medecins-ndeg107",
+"summary": "Bulletin de l'Ordre des médecins de novembre-décembre 2026",
+"source": "Conseil national de l'Ordre des médecins",
+"date": "2026-12-18T16:33:26+00:00",
+"topics": [
+"sante"
+],
+"natures": [],
+"added": "2026-12-18T16:33:26+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "cc9936743c45cacc",
+"title": "Nvidia renforce la surveillance des utilisateurs de ses puces chez les fournisseurs cloud",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-renforce-la-surveillance-des-utilisateurs-de-ses-puces-chez-les-fournisseurs-cloud",
+"summary": "Nvidia demande aux fournisseurs de cloud spécialisés dans l'IA de mieux contrôler l'identité des entreprises qui utilisent leurs infrastructures, y compris les clients de leurs propres clients.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-18T15:54:19+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-18T16:33:26+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "43ff92f678e2a88c",
+"title": "☕️ Le magazine Newsweek attaque en justice OpenAI pour violation du copyright",
+"link": "https://next.ink/brief-article/le-magazine-newsweek-attaque-en-justice-openai-pour-violation-du-copyright/",
+"summary": "Encore une action en justice contre OpenAI concernant la violation du copyright. De nombreuses plaintes (ici, là ou encore ici) ont déjà été déposées contre diverses entreprises d’IA générative.",
+"source": "Next",
+"date": "2026-12-18T15:22:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-18T16:33:26+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "573ddfc4d5a0dd51",
+"title": "Régulation numérique : Meta débouté par la justice britannique face à Ofcom",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/regulation-numerique-meta-deboute-par-la-justice-britannique-face-a-ofcom",
+"summary": "Le groupe de Mark Zuckerberg a perdu son recours devant la Haute Cour de Londres contre Ofcom, le régulateur britannique des médias et des télécommunications.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-18T13:34:46+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-18T16:33:26+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "687df5bb18594cce",
 "title": "Prenez date ! 8 juin 2027 : 6e Journée de recherche sur la vie privée",
 "link": "https://linc.cnil.fr/prenez-date-8-juin-2027-6e-journee-de-recherche-sur-la-vie-privee",
@@ -71,6 +131,23 @@
 ],
 "natures": [],
 "added": "2026-12-18T13:25:45+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "9de8ff2611777296",
+"title": "Revoir le webinaire - La procédure de sanction simplifiée",
+"link": "https://www.cnil.fr/fr/webinaire-sanction-simplifiee",
+"summary": "La CNIL vous propose de décrypter un sujet ou une actualité en lien avec la protection des données à travers une série de webinaires.",
+"source": "CNIL",
+"date": "2026-12-18T12:00:00+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [
+"Sanction"
+],
+"added": "2026-12-18T16:33:26+00:00",
 "official": true,
 "lang": "fr"
 },
@@ -150,6 +227,21 @@
 "added": "2026-12-18T11:38:49+00:00",
 "official": false,
 "lang": "en"
+},
+{
+"id": "c8b59580434ea80b",
+"title": "Google Discover disparaît des lanceurs Android tiers : bug ou fermeture assumée ?",
+"link": "https://www.zdnet.fr/actualites/google-discover-disparait-des-lanceurs-android-tiers-bug-ou-fermeture-assumee-510553.htm#xtor=RSS-1",
+"summary": "Lawnchair, Smart Launcher, Nova et Hyperion n'affichent plus le flux d'actualités de Google depuis la dernière mise à jour de l'application.",
+"source": "ZDNet France",
+"date": "2026-12-18T04:12:20+00:00",
+"topics": [
+"numerique"
+],
+"natures": [],
+"added": "2026-12-18T16:33:26+00:00",
+"official": false,
+"lang": "fr"
 },
 {
 "id": "8996eb33e937e4a3",
@@ -2114,117 +2206,5 @@
 "added": "2026-12-11T22:27:35+00:00",
 "official": false,
 "lang": "en"
-},
-{
-"id": "e7d9fe4217df9a77",
-"title": "Printemps et Le Five : des données personnelles en vente, par un pirate informatique ?",
-"link": "https://www.zataz.com/printemps-et-le-five-des-donnees-personnelles-en-vente-par-un-pirate-informatique/",
-"summary": "Printemps.com et LeFive.fr : un pirate informatique revendique la vente de centaines de milliers de données personnelles en France.",
-"source": "ZATAZ",
-"date": "2026-12-11T16:24:22+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [],
-"added": "2026-12-11T22:27:35+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "17a6132f412235ff",
-"title": "NIS 2 et DORA : un accord parlementaire débloque la transposition française",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-et-dora-un-accord-parlementaire-debloque-la-transposition-francaise",
-"summary": "Après plusieurs mois d'impasse, députés et sénateurs sont parvenus à un compromis sur le projet de loi relatif à la résilience des infrastructures critiques et à la cybersécurité.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-11T14:58:19+00:00",
-"topics": [
-"cyber"
-],
-"natures": [
-"Texte"
-],
-"added": "2026-12-11T22:27:35+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "2cd56270e8fa7b3e",
-"title": "Résilience des infrastructures critiques et renforcement de la cybersécurité - texte de la commission N° 267",
-"link": "http://www.senat.fr/leg/pjl26-267.html",
-"summary": "Projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité : texte de la commission N° 267 déposé le 10 décembre 2026",
-"source": "Sénat – Textes",
-"date": "2026-12-11T14:55:08+00:00",
-"topics": [
-"cyber"
-],
-"natures": [
-"Texte"
-],
-"added": "2026-12-11T22:27:35+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "8ed90557dfb18c4f",
-"title": "Fuites à la DGFiP : six mois pour répondre à la CNIL",
-"link": "https://www.zataz.com/fuites-a-la-dgfip-six-mois-pour-repondre-a-la-cnil/",
-"summary": "Fuites à la DGFiP : la CNIL impose six mois de mise en conformité. Décryptage des manquements et des priorités.",
-"source": "ZATAZ",
-"date": "2026-12-11T14:46:32+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-11T22:27:35+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "cf58a1d49f90b5f5",
-"title": "Deux systèmes du Cyber Command américain ont été infiltrés par des pirates étrangers",
-"link": "https://next.ink/273751/deux-systemes-du-cyber-command-americain-ont-ete-infiltres-par-des-pirates-etrangers/",
-"summary": "Deux réseaux du Cyber Command des États-Unis ont été piratés récemment par « un adversaire étranger », sans qu’on sache les conséquences réelles.",
-"source": "Next",
-"date": "2026-12-11T14:39:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-11T22:27:35+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "a0bbc62c45185e61",
-"title": "PLFSS 2027 : Lecornu échappe à la censure dans un Hémicycle sous tension",
-"link": "http://www.lequotidiendumedecin.fr/sante-societe/politique-de-sante/plfss-2027-lecornu-echappe-la-censure-dans-un-hemicycle-sous-tension",
-"summary": "Rejetées vendredi 11 décembre, les deux motions de censure n’ont pas fait vaciller Sébastien Lecornu. Mais le débat sur le PLFSS 2027 a mis à nu les fractures de l’Assemblée.",
-"source": "Le Quotidien du médecin",
-"date": "2026-12-11T14:16:55+00:00",
-"topics": [
-"sante"
-],
-"natures": [
-"Texte"
-],
-"added": "2026-12-16T02:40:18+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "837fdc61dd60f6b2",
-"title": "Microsoft publie un correctif d'urgence pour une faille exploitée dans IIS",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-publie-un-correctif-d-urgence-pour-une-faille-exploitee-dans-iis",
-"summary": "Microsoft a diffusé une mise à jour de sécurité hors cycle pour corriger une vulnérabilité critique dans Internet Information Services (IIS).",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-11T13:52:02+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-11T22:27:35+00:00",
-"official": false,
-"lang": "fr"
 }
 ]
