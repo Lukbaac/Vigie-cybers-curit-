@@ -2206,22 +2206,5 @@
 "added": "2026-12-12T21:05:37+00:00",
 "official": false,
 "lang": "fr"
-},
-{
-"id": "4de1312a6e4ea174",
-"title": "Ryanair data breach at payment provider impacts 500,000 passengers",
-"link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-"summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers.",
-"source": "BleepingComputer",
-"date": "2026-12-11T20:16:48+00:00",
-"topics": [
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-12-11T22:27:35+00:00",
-"official": false,
-"lang": "en"
 }
 ]

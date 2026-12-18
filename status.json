@@ -99,7 +99,7 @@
 "name": "Le Quotidien du médecin",
 "ok": true,
 "items": 50,
-"new": 1
+"new": 0
 },
 {
 "name": "What's up Doc",
@@ -123,7 +123,7 @@
 "name": "Next",
 "ok": true,
 "items": 50,
-"new": 1
+"new": 0
 },
 {
 "name": "LeMagIT",
@@ -188,13 +188,13 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 65,
+"items": 68,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 50,
+"items": 51,
 "new": 0
 },
 {
@@ -206,7 +206,7 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 47,
+"items": 46,
 "new": 0
 },
 {
