@@ -31,8 +31,9 @@
 },
 {
 "name": "Sénat – Textes",
-"ok": false,
-"error": "<urlopen error [Errno 101] Network is unreachable>"
+"ok": true,
+"items": 50,
+"new": 0
 },
 {
 "name": "CERT-FR – Alertes",
@@ -150,13 +151,26 @@
 },
 {
 "name": "ZATAZ",
-"ok": false,
-"error": "HTTP Error 500: Internal Server Error"
+"ok": true,
+"items": 10,
+"new": 4
 },
 {
 "name": "BleepingComputer",
 "ok": true,
 "items": 15,
+"new": 1
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 100,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 66,
 "new": 0
 },
 {
@@ -168,43 +182,31 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 67,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
 "items": 100,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 100,
+"items": 62,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 63,
+"items": 39,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 41,
+"items": 3,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 4,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 49,
+"items": 50,
 "new": 0
 },
 {

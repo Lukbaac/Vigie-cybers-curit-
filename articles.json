@@ -1,5 +1,85 @@
 [
 {
+"id": "dd53c142f6d7bf42",
+"title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+"link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+"summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style.",
+"source": "BleepingComputer",
+"date": "2026-12-19T15:17:34+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-19T15:38:56+00:00",
+"official": false,
+"lang": "en"
+},
+{
+"id": "df61a0e8a562bcd6",
+"title": "Leocare piraté : les données d’assurés dérobées",
+"link": "https://www.zataz.com/leocare-pirate-les-donnees-dassures-derobees/",
+"summary": "Leocare victime d'un piratage : données personnelles, IBAN et immatriculations dérobés. Cet article Leocare piraté : les données d’assurés dérobées est apparu en premier sur ZATAZ.COM .",
+"source": "ZATAZ",
+"date": "2026-12-19T13:38:13+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [],
+"added": "2026-12-19T15:38:56+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "4c080e4344c2c16a",
+"title": "Auchan et Waltio : la vengeance d’un pirate informatique",
+"link": "https://www.zataz.com/pirate-informatique-waltio-auchan/",
+"summary": "Pirate informatique : Auchan et Waltio voient leurs données ressurgir, sur fond de règlement de comptes. Cet article Auchan et Waltio : la vengeance d’un pirate informatique est apparu en premier sur ZATAZ.COM .",
+"source": "ZATAZ",
+"date": "2026-12-19T12:51:40+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-19T15:38:56+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "8309822930ba2cec",
+"title": "Magic Box : quand les pirates jouent à la boîte mystère",
+"link": "https://www.zataz.com/magic-box-quand-les-pirates-jouent-a-la-boite-mystere/",
+"summary": "Magic box : une boîte mystère cybercriminelle expose des données personnelles. Cet article Magic Box : quand les pirates jouent à la boîte mystère est apparu en premier sur ZATAZ.COM .",
+"source": "ZATAZ",
+"date": "2026-12-19T12:29:11+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [],
+"added": "2026-12-19T15:38:56+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "7dff5ca5493fbc2d",
+"title": "Banque alimentaire : une fuite de données revendiquée",
+"link": "https://www.zataz.com/banque-alimentaire-pirate/",
+"summary": "Une fuite présumée expose des données personnelles et sociales attribuées aux bénéficiaires de la Banque alimentaire.",
+"source": "ZATAZ",
+"date": "2026-12-19T11:42:24+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-19T15:38:56+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "d15c21767a3592b5",
 "title": "Médecins n°107",
 "link": "https://www.conseil-national.medecin.fr/publications/bulletins-lordre-medecins/medecins-ndeg107",
