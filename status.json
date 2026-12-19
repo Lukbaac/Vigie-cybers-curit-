@@ -25,8 +25,9 @@
 },
 {
 "name": "Arcom",
-"ok": false,
-"error": "<urlopen error timed out>"
+"ok": true,
+"items": 10,
+"new": 0
 },
 {
 "name": "Sénat – Textes",
@@ -149,9 +150,8 @@
 },
 {
 "name": "ZATAZ",
-"ok": true,
-"items": 10,
-"new": 0
+"ok": false,
+"error": "HTTP Error 500: Internal Server Error"
 },
 {
 "name": "BleepingComputer",
@@ -186,13 +186,13 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 61,
+"items": 63,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 40,
+"items": 41,
 "new": 0
 },
 {
@@ -204,13 +204,13 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 48,
+"items": 49,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 14,
+"items": 13,
 "new": 0
 }
 ]
