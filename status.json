@@ -153,13 +153,31 @@
 "name": "ZATAZ",
 "ok": true,
 "items": 10,
-"new": 4
+"new": 0
 },
 {
 "name": "BleepingComputer",
 "ok": true,
 "items": 15,
-"new": 1
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 100,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 67,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 100,
+"new": 0
 },
 {
 "name": "Google Actualités",
@@ -176,31 +194,13 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 100,
+"items": 37,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 100,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 62,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 39,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 3,
+"items": 4,
 "new": 0
 },
 {

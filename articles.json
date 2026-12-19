@@ -2239,37 +2239,5 @@
 "added": "2026-12-12T21:05:37+00:00",
 "official": false,
 "lang": "fr"
-},
-{
-"id": "d39a5d4bbfae4ef8",
-"title": "EVE Online data breach exposes players' real-world identities",
-"link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-"summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities.",
-"source": "BleepingComputer",
-"date": "2026-12-12T17:50:56+00:00",
-"topics": [
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-12-13T22:19:42+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "0daf1e0705f76b2f",
-"title": "Le ministère de l’Économie de nouveau victime d’une cyberattaque, la direction générale du Trésor visée",
-"link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOSHVQam9ILTFBYmFQVE9aXzhfVFBiMS02UFZKUGFuc21tUnRpb2ZpRC1ERFA5VHpfeG5YeG1UTmxQRmI3RFZSbTNtd1hRZzFqTnhfd1Jib1Vfc09pSHktajdxVXRTeTlqWVdCWV9nSkVPb3JzVmtQTE9rUFFDZ2ZKLVExM0h1bTRta2g5NU1pZUpHanZndFk4dF9kdlNoU3ktUjRUVDdRRWRVMEtWaC05VE1qSm14WUp5dnFrWnV4YzJFZ1gxTklINkwzdlpXeW5melk5dXZnel9QN1VwQ1RyYXBkWkxoN3ViWjBBR01uTDVWSFpCQ1luZVhpeVhXejhHWGRtdw?oc=5",
-"summary": "",
-"source": "Ouest-France",
-"date": "2026-12-12T16:50:28+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-17T16:59:53+00:00",
-"official": false,
-"lang": "fr"
 }
 ]
