@@ -25,15 +25,13 @@
 },
 {
 "name": "Arcom",
-"ok": true,
-"items": 10,
-"new": 0
+"ok": false,
+"error": "<urlopen error timed out>"
 },
 {
 "name": "Sénat – Textes",
-"ok": true,
-"items": 51,
-"new": 0
+"ok": false,
+"error": "<urlopen error [Errno 101] Network is unreachable>"
 },
 {
 "name": "CERT-FR – Alertes",
@@ -170,7 +168,7 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 65,
+"items": 67,
 "new": 0
 },
 {
@@ -188,13 +186,13 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 68,
+"items": 61,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 51,
+"items": 40,
 "new": 0
 },
 {
@@ -206,13 +204,13 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 46,
+"items": 48,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 15,
+"items": 14,
 "new": 0
 }
 ]
