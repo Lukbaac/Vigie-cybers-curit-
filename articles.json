@@ -1,5 +1,36 @@
 [
 {
+"id": "733975974f0b1f02",
+"title": "Toyota France : 15 000 données B2B revendiquées par un pirate",
+"link": "https://www.zataz.com/toyota-france-15-000-donnees-b2b-revendiquees-par-un-pirate/",
+"summary": "Toyota France visé par une revendication de fuite de 15 000 données personnelles, commerciales et transactionnelles.",
+"source": "ZATAZ",
+"date": "2026-12-20T09:19:00+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [],
+"added": "2026-12-20T11:13:38+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "5550b3b9b87f3dce",
+"title": "Fuites de données : la NBA et la LNB dans le viseur",
+"link": "https://www.zataz.com/fuites-de-donnees-la-nba-et-la-lnb-dans-le-viseur/",
+"summary": "NBA et LNB : des pirates revendiquent des documents confidentiels du basketball professionnel. Cet article Fuites de données : la NBA et la LNB dans le viseur est apparu en premier sur ZATAZ.COM .",
+"source": "ZATAZ",
+"date": "2026-12-20T08:54:02+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-20T11:13:38+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "dd53c142f6d7bf42",
 "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
 "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
@@ -76,6 +107,21 @@
 "Fuite de données"
 ],
 "added": "2026-12-19T15:38:56+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "0d17c5bb237e30e2",
+"title": "Piratage au Crédit mutuel Arkéa, 220 millions d'euros volés sur cinq mois",
+"link": "https://www.zdnet.fr/actualites/piratage-au-credit-mutuel-arkea-220-millions-deuros-voles-sur-cinq-mois-510588.htm#xtor=RSS-1",
+"summary": "Neuf personnes ont été mises en examen après la cyberattaque visant le Crédit mutuel Arkéa. L'enquête judiciaire révèle un préjudice de 220 millions d'euros blanchis vers la crypto Monero, plus du double de la première estimation, et une faille exploitée pendant cinq mois avant le signalement de ZachXBT.",
+"source": "ZDNet France",
+"date": "2026-12-19T11:12:50+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-20T11:13:38+00:00",
 "official": false,
 "lang": "fr"
 },
@@ -2190,53 +2236,6 @@
 ],
 "natures": [],
 "added": "2026-12-14T23:31:59+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "1df7dbce5b6ee666",
-"title": "Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions",
-"link": "https://www.zataz.com/nouvelle-cyber-attaque-au-finistere-des-finances-lia-accelere-les-intrusions/",
-"summary": "Bercy suspend ses services informatiques après une cyberattaque. Microsoft confirme l’usage d’ARTEX contre NemesIIS.",
-"source": "ZATAZ",
-"date": "2026-12-13T07:32:24+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-13T20:24:51+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "5426ef989597f3ab",
-"title": "Convaincre ou manipuler ? L'éthique du numérique à l'épreuve des urnes, le 16 novembre à la CNIL",
-"link": "https://linc.cnil.fr/convaincre-ou-manipuler-lethique-du-numerique-lepreuve-des-urnes-le-16-novembre-la-cnil",
-"summary": "Protection des droits des électeurs, ingérences étrangères… lundi 16 novembre 2026, à partir de 14 h, la CNIL vous invite à son événement dédié aux enjeux éthiques associés aux communications politiques et aux ingérences.",
-"source": "LINC (CNIL)",
-"date": "2026-12-13T02:29:22+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-13T02:29:22+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "27a613f910e27da6",
-"title": "Les ministères de la santé, du travail et de l’économie visés par des cyberattaques, sans vol de données",
-"link": "https://www.lemonde.fr/pixels/article/2026/12/12/les-ministeres-de-la-sante-du-travail-et-de-l-economie-vises-par-des-cyberattaques-sans-vol-de-donnees_6821192_4408997.html",
-"summary": "Jeudi, la Commission nationale de l’informatique et des libertés avait mis en demeure la direction générale des finances publiques pour « de nombreux manquements », après deux intrusions cet été qui ont conduit au vol des données de près de 1 million de particuliers et professionnels.",
-"source": "Le Monde – Pixels",
-"date": "2026-12-12T20:39:54+00:00",
-"topics": [
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-12-12T21:05:37+00:00",
 "official": false,
 "lang": "fr"
 }

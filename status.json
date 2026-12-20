@@ -25,15 +25,13 @@
 },
 {
 "name": "Arcom",
-"ok": true,
-"items": 10,
-"new": 0
+"ok": false,
+"error": "<urlopen error timed out>"
 },
 {
 "name": "Sénat – Textes",
-"ok": true,
-"items": 50,
-"new": 0
+"ok": false,
+"error": "<urlopen error [Errno 101] Network is unreachable>"
 },
 {
 "name": "CERT-FR – Alertes",
@@ -103,9 +101,8 @@
 },
 {
 "name": "What's up Doc",
-"ok": true,
-"items": 10,
-"new": 0
+"ok": false,
+"error": "<urlopen error timed out>"
 },
 {
 "name": "Egora",
@@ -141,7 +138,7 @@
 "name": "ZDNet France",
 "ok": true,
 "items": 50,
-"new": 0
+"new": 1
 },
 {
 "name": "Le Monde Informatique – Sécurité",
@@ -153,7 +150,7 @@
 "name": "ZATAZ",
 "ok": true,
 "items": 10,
-"new": 0
+"new": 2
 },
 {
 "name": "BleepingComputer",
@@ -170,7 +167,7 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 67,
+"items": 69,
 "new": 0
 },
 {
@@ -188,13 +185,13 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 65,
+"items": 66,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 37,
+"items": 38,
 "new": 0
 },
 {
@@ -206,13 +203,13 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 50,
+"items": 45,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 13,
+"items": 11,
 "new": 0
 }
 ]
