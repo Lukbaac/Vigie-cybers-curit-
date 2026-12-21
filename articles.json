@@ -1,5 +1,157 @@
 [
 {
+"id": "4f574aedeedd117d",
+"title": "Entraîner une IA sur des données personnelles : le RGPD n’est pas l’obstacle que les entreprises imaginent",
+"link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSTQ1Y3NLWDE4ZnNSUGRFZk81ejlCVk51d0JwTHpCWk1xdVpfMmVUd0JLSVFKcDFWSUFaQTAxMXhQT2dYNjdOMkdtT2lHeXlDUGE5dHBCaFhlOFFvQkhCaG1FOFIyNk1RSlV4TEpzbXVVdXAzMjJQbllYa212RGlZWWRXVEt0eUVmbzRBMGR5QklYVm5JT04zdEt4RHAwbnozNDZqQnJyRGVOTWUxVk4tb3hWLVJDdXpESEZ5cnc1c3BIYXBFNS1PdmM1MjI4UkYzWEtYRlRBaDRZNUgzUFFndUl4R0dzc0hUcXFwVi1qWDM?oc=5",
+"summary": "",
+"source": "Alliancy",
+"date": "2026-12-21T13:06:31+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-21T13:35:13+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "d1f31e7b4f676a00",
+"title": "Puces IA : le Sénat américain renforce les contrôles à l'export après l'affaire Nvidia",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/puces-ia-le-senat-americain-renforce-les-controles-a-l-export-apres-l-affaire-nvidia",
+"summary": "Le texte prévoit notamment une meilleure traçabilité des puces IA et davantage de restrictions sur les équipements de fabrication.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-21T12:59:07+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-21T13:35:13+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "f7e4f9e03e2cc2e6",
+"title": "Approbation de la certification européenne « Sous-traitant RGPD », le futur label de confiance fondé sur un référentiel commun",
+"link": "https://www.cnil.fr/fr/approbation-certification-sous-traitant-rgpd",
+"summary": "Le Comité européen de la protection des données (CEPD) vient d’approuver une certification destinée aux sous-traitants établis en Europe.",
+"source": "CNIL",
+"date": "2026-12-21T12:00:00+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [
+"Doctrine"
+],
+"added": "2026-12-21T13:35:13+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "366e5f4144bed5dd",
+"title": "Cyberattaques du week-end : le préjudice d'Arkéa réévalué à 220 M€",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-du-week-end-le-prejudice-d-arkea-reevalue-a-220-m",
+"summary": "Le parquet de Paris a revu à la hausse le montant du préjudice subi par Crédit Mutuel Arkéa. Le week-end des 19 et 20 décembre 2026 a également été marqué par des révélations sur des compromissions de données chez E.Leclerc et Eurostar, à quelques jours des fêtes de Noël.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-21T10:41:09+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-21T13:35:13+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "5f9f1a682b0b0551",
+"title": "Leclerc, Carrefour Belgique, Yotpo : vague d’attaques sur les données des comptes fidélité",
+"link": "https://next.ink/275003/leclerc-carrefour-belgique-yotpo-vague-dattaques-sur-les-donnees-des-comptes-fidelite/",
+"summary": "Les supermarchés Leclerc et Carrefour Belgique ont alerté samedi 19 décembre leurs clients au sujet d’attaques ayant entraîné l’exposition de données personnelles liées au compte fidélité de l’enseigne.",
+"source": "Next",
+"date": "2026-12-21T09:28:00+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-21T13:35:13+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "d3bd13d79f7d879b",
+"title": "☕️ Cyberattaque d’Arkéa : 9 personnes mises en examen, un vol réévalué à 220 millions d’euros",
+"link": "https://next.ink/brief-article/cyberattaque-darkea-9-personnes-mises-en-examen-un-vol-reevalue-a-220-millions-deuros/",
+"summary": "On en sait un peu plus concernant la cyberattaque de Crédit mutuel Arkéa survenue il y a quelques semaines. 9 jeunes hommes et femmes âgés d’une vingtaine d’années, originaires de la région parisienne, ont été mises en examen pour blanchiment en bande organisée et introduction dans un système automatisé de données…",
+"source": "Next",
+"date": "2026-12-21T09:05:19+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-21T13:35:13+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "1495bc773ddf8d35",
+"title": "Pour Meredith Whittaker (Signal), les agents sont un danger pour la vie privée",
+"link": "https://next.ink/274881/pour-meredith-whittaker-signal-les-agents-sont-un-danger-pour-la-vie-privee/",
+"summary": "Meredith Whittaker, présidente de la fondation Signal, a donné une interview à The Verge, dans laquelle elle s’est exprimée sur les dangers qui peuvent guetter l’application de messagerie, mais également les données en général.",
+"source": "Next",
+"date": "2026-12-21T08:42:00+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-21T13:35:13+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "6ad4eed1dcb2d3ea",
+"title": "Satya Nadella (Microsoft) : l'IA brise l'équilibre de la cybersécurité, la défense doit être repensée",
+"link": "https://www.zdnet.fr/actualites/satya-nadella-microsoft-lia-brise-lequilibre-de-la-cybersecurite-la-defense-doit-etre-repensee-510619.htm#xtor=RSS-1",
+"summary": "Pour le patron de Microsoft, l'IA fait basculer la cybersécurité en faveur des attaquants. Il réclame un accès prioritaire des défenseurs aux modèles les plus puissants, une défense facturée au coût du calcul et des infrastructures repensées.",
+"source": "ZDNet France",
+"date": "2026-12-21T08:12:54+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-21T13:35:13+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "1f6d28b23da7c5b3",
+"title": "Microsoft avance de deux ans son calendrier post-quantique",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-avance-de-deux-ans-son-calendrier-post-quantique",
+"summary": "Les progrès de l'IA dans la recherche de faiblesses cryptographiques poussent Microsoft à revoir ses priorités de sécurité.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-21T08:05:01+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-21T13:35:13+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "aeef2a519a4b6ab7",
+"title": "« Ça y est, on est partis pour plusieurs semaines » : la cyberattaque de Pontarlier vécue de l’intérieur",
+"link": "https://dsih.fr/articles/6515/ca-y-est-on-est-partis-pour-plusieurs-semaines-la-cyberattaque-de-pontarlier-vecue-de-linterieur",
+"summary": "Dans la nuit du 18 au 19 octobre 2025, une cyberattaque paralyse le système d’information de l’hôpital de Pontarlier.",
+"source": "DSIH",
+"date": "2026-12-21T00:00:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-21T13:35:13+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "5426ef989597f3ab",
 "title": "Convaincre ou manipuler ? L'éthique du numérique à l'épreuve des urnes, le 16 novembre à la CNIL",
 "link": "https://linc.cnil.fr/convaincre-ou-manipuler-lethique-du-numerique-lepreuve-des-urnes-le-16-novembre-la-cnil",
@@ -1992,297 +2144,6 @@
 "Fuite de données"
 ],
 "added": "2026-12-14T23:31:59+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "8aa8945015513a81",
-"title": "Une nouvelle brèche dans la passoire numérique de l’Etat : trois ministères victimes d’une cyberattaque en moins d’une semaine",
-"link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPdUIybnUtNUZJdWhNQmlDOFFHYnVsZmdDa1RmamxUSlpPdV9MTnB6enkwOVVUTEFiQnVYTTdycnh0Z01YSmhQMHozZE9jTEJJTXF3SjM4RXk2ZjJoVXR3SDNvRUlWZ1gyQm1PZUVDOWhWYzZ0Y2VJejZjenlWc1NOOWxlQmhwb1ktbmNQQnR2SHJKU0ZidWhES2FGZXJKRGhtQUtJMWF4bHIzT2NXdklEcWFldGxQOERqTlRQNUgwS3FYVnhHOUJUbnI3ZG9ScHFRUDR1LXFwTUZya3JJUGhOVFRneXNGMWNEcllzVXJ3VGRiUDZyQnJ4ek9ZM2dxQkRoZEdBZlJObWotOTROb3k2cVZVcl9nU2Zma0ZoNnhRc1VQWDg?oc=5",
-"summary": "",
-"source": "L'Usine Digitale",
-"date": "2026-12-14T13:00:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-17T11:56:42+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "0b2fa3dfb9f1e5a1",
-"title": "8 conseils de la CNIL et VIGINUM pour sensibiliser aux risques de manipulation en ligne",
-"link": "https://www.cnil.fr/fr/conseils-risques-manipulation",
-"summary": "Sur Internet, nos traces, nos habitudes et même nos émotions peuvent être utilisées pour tenter de nous manipuler.",
-"source": "CNIL",
-"date": "2026-12-14T12:00:00+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-14T23:31:59+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "110557c2d8b9bb26",
-"title": "Des jeux vidéo pour ralentir les cyberattaques par agent IA",
-"link": "https://www.zataz.com/agent-ia-jeu-video/",
-"summary": "Cyberattaque : un agent IA consacre 104 de ses 120 minutes à un jeu vidéo. Au fond du donjon l’attendait une fausse clé admin.",
-"source": "ZATAZ",
-"date": "2026-12-14T11:14:17+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-14T23:31:59+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "ded62e26b7c1f7ac",
-"title": "L’iPhone 21 Pro pourrait reprendre l’une des meilleures idées du Galaxy S26 Ultra",
-"link": "https://www.zdnet.fr/actualites/liphone-21-pro-pourrait-emprunter-au-galaxy-s26-ultra-sa-fonction-phare-510052.htm#xtor=RSS-1",
-"summary": "Apple envisagerait d’intégrer une technologie d’affichage confidentiel à ses iPhone Pro. Baptisée « Privacy Island », cette fonctionnalité permettrait de masquer certaines informations sensibles aux personnes qui regardent l’écran de biais.",
-"source": "ZDNet France",
-"date": "2026-12-14T11:12:58+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-14T23:31:59+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "35d88e5af934db76",
-"title": "Deloitte discloses data breach affecting employee payroll info",
-"link": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
-"summary": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September.",
-"source": "BleepingComputer",
-"date": "2026-12-14T10:40:07+00:00",
-"topics": [
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-12-15T02:26:26+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "54b074501fcf0631",
-"title": "Le Royaume-Uni accuse la Russie d’avoir cyberattaqué son secteur énergétique",
-"link": "https://next.ink/273866/le-royaume-uni-accuse-la-russie-davoir-cyberattaque-son-secteur-energetique/",
-"summary": "Alors que le G20 va réunir les dirigeants de ses membres à Miami, le Premier ministre britannique, Andy Burnham, a révélé que son pays avait été victime d’une cyberattaque russe contre son secteur énergétique.",
-"source": "Next",
-"date": "2026-12-14T09:32:47+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-14T23:31:59+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "615867aa5807c791",
-"title": "Piratage de l’OM et du RN : le pirate était déjà en prison !",
-"link": "https://www.zataz.com/piratage-de-lom-et-du-rn-le-pirate-etait-deja-en-prison/",
-"summary": "Affaire 84city : un suspect interpellé, un agent IA au cœur de l’enquête et des ventes de données revendiquées.",
-"source": "ZATAZ",
-"date": "2026-12-14T09:27:11+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-14T23:31:59+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "641291873c57f97b",
-"title": "France / Algérie : un pirate revendique des vols de données",
-"link": "https://www.zataz.com/algerie-un-pirate-revendique-des-vols-de-donnees/",
-"summary": "Un pirate revendique des vols de données d’entreprises, notamment en Algérie. ZATAZ analyse la piste des accès NumiditCloud.",
-"source": "ZATAZ",
-"date": "2026-12-14T08:47:54+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-15T02:26:26+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "7609a80630e7d276",
-"title": "EY France mobilise 600 experts dans un pôle Défense et Sécurité",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ey-france-mobilise-600-experts-dans-un-pole-defense-et-securite",
-"summary": "EY France regroupe ses compétences en cybersécurité, cloud, intelligence artificielle et conseil stratégique au sein d'un pôle Défense et Sécurité.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-14T08:15:01+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-14T23:31:59+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "ee31c6d9fa7204a8",
-"title": "Cyberattaque des réfrigérateurs de supermarchés : « Une fois détournés, ces équipements peuvent devenir des armes numériques »",
-"link": "https://www.lemonde.fr/idees/article/2026/12/14/cyberattaque-des-refrigerateurs-de-supermarches-une-fois-detournes-ces-equipements-peuvent-devenir-des-armes-numeriques_6821532_3232.html",
-"summary": "Les fabricants et les responsables politiques doivent garantir la sécurité des objets connectés de leur conception à la régulation du marché, affirme, dans une tribune au « Monde », Thibaud Binétruy, président de l’association InterCERT, spécialisée dans la détection des cyberattaques.",
-"source": "Le Monde – Pixels",
-"date": "2026-12-14T08:00:06+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-14T23:31:59+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "327e3aa96a327f93",
-"title": "L’effet placebo des nouvelles missions de la Cnil",
-"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPX05sbWo2eENnVjJVSFVTMXM4NmVtamhlSE8tOWMycGVfOWlLLTZNalZuNlUwQzNFUDBxZ3llUVc3ekpzSHdJTjYtUlpQYzNSSGZ2Z3ZObkVTVVZIdXd6bzZLRG9FVWozVkNtVEE4cDhzSFJ3VUZ0X19keGhPSWdXSnRsMHpiX2JmakFmS0xraVRKN2FWR3RzLTlXNUo?oc=5",
-"summary": "",
-"source": "Contexte",
-"date": "2026-12-14T08:00:00+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-16T16:19:58+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "8c2d0f5940f06da1",
-"title": "Cybersécurité : seules 26 % des organisations s’estiment capables de corriger une faille critique en moins de 24 heures",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-seules-26-des-organisations-s-estiment-capables-de-corriger-une-faille-critique-en-moins-de-24-heures",
-"summary": "L’intelligence artificielle accélère la découverte et l’exploitation des vulnérabilités, obligeant les entreprises à revoir leurs stratégies de cyberdéfense.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-14T07:30:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-14T23:31:59+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "88e81e9cca2c3b72",
-"title": "Pannes Azure et Microsoft 365, ministères piratés : un week-end sous tension pour l'IT",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ministeres-pirates-pannes-microsoft-365-les-revelations-d-un-week-end-sous-tension",
-"summary": "La direction générale du Trésor et les ministères de la Santé et du Travail ont révélé avoir été victimes de cyberattaques, tandis que plusieurs incidents techniques ont perturbé Microsoft 365, notamment Outlook, Word et Excel, au cours du week-end des 12 et 13 décembre 2026.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-14T07:15:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-14T23:31:59+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "43656c5b38b352e3",
-"title": "Stéphane Bouché, Secuserve : Ordinateur quantique : vos e-mails d’aujourd’hui pourraient être lus demain",
-"link": "https://www.zdnet.fr/tribune/stephane-bouche-secuserve-ordinateur-quantique-vos-e-mails-daujourdhui-pourraient-etre-lus-demain-509487.htm#xtor=RSS-1",
-"summary": "« Récolter maintenant, déchiffrer plus tard » : c'est la menace que l'ordinateur quantique fait déjà peser sur vos courriels d'aujourd'hui.",
-"source": "ZDNet France",
-"date": "2026-12-14T05:12:13+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-14T23:31:59+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "50dc8b349cbc8430",
-"title": "Bulletin d'actualité CERTFR-2026-ACT-052 (14 décembre 2026)",
-"link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-052/",
-"summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités.",
-"source": "CERT-FR – Actualités",
-"date": "2026-12-14T00:00:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-14T23:31:59+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "64a0fa5e5cbf2220",
-"title": "HospiConnect : une étape, pas la ligne d’arrivée",
-"link": "https://dsih.fr/articles/6509/hospiconnect-une-etape-pas-la-ligne-darrivee",
-"summary": "Le 4 novembre 2026, l’Agence du numérique en santé (ANS) a présenté les cibles révisées du programme HospiConnect / HOP’EN 2.",
-"source": "DSIH",
-"date": "2026-12-14T00:00:00+00:00",
-"topics": [
-"sante"
-],
-"natures": [],
-"added": "2026-12-14T23:31:59+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "4f2ac2c001dab859",
-"title": "Fuites de données de santé : comment distinguer une revendication d’un incident avéré ?",
-"link": "https://dsih.fr/articles/6507/fuites-de-donnees-de-sante-comment-distinguer-une-revendication-dun-incident-avere",
-"summary": "Après l’attaque du site vitrine de 1001RDV en novembre, Logicielnet a contesté la fuite de données de patients revendiquée par un pirate.",
-"source": "DSIH",
-"date": "2026-12-14T00:00:00+00:00",
-"topics": [
-"rgpd",
-"sante",
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-12-14T23:31:59+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "f8eabaae714cae83",
-"title": "L’IA laissera des traces. Qui pourra les lire ?",
-"link": "https://dsih.fr/articles/6505/lia-laissera-des-traces-qui-pourra-les-lire",
-"summary": "Quand un professionnel ouvre pour la première fois le dossier médical partagé d’un patient, Mon espace santé le lui signale : le patient reçoit une notification et retrouve à tout moment, dans son historique, l’ensemble des accès.",
-"source": "DSIH",
-"date": "2026-12-14T00:00:00+00:00",
-"topics": [
-"sante"
-],
-"natures": [],
-"added": "2026-12-14T23:31:59+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "7799b0789f7a2fb3",
-"title": "Attaque IA d'Hugging Face : quels futurs possibles pour la cyber",
-"link": "https://dsih.fr/articles/6512/attaque-ia-dhugging-face-quels-futurs-possibles-pour-la-cyber",
-"summary": "Été 2026, la société Hugging Face a été victime d'une attaque de grande ampleur, orchestrée par un essaim d'agents ChatGPT qu'OpenAI faisait tourner, dans un contexte de test, dans un environnement supposé isolé[1].",
-"source": "DSIH",
-"date": "2026-12-14T00:00:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-20T12:54:24+00:00",
 "official": false,
 "lang": "fr"
 }
