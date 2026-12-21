@@ -64,6 +64,21 @@
 "lang": "fr"
 },
 {
+"id": "b22aca2d207a2935",
+"title": "Le jeudi où la Pologne a frôlé la panne sèche",
+"link": "https://www.lemagit.fr/actualites/366656023/Le-jeudi-ou-la-Pologne-a-frole-la-panne-seche",
+"summary": "Le 17 décembre 2026, une cyberattaque a frappé Orlen, premier groupe énergétique du pays. En quelques heures, la plus grande raffinerie de Pologne est déconnectée de ses systèmes.",
+"source": "LeMagIT",
+"date": "2026-12-21T13:25:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-21T19:59:29+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "4f574aedeedd117d",
 "title": "Entraîner une IA sur des données personnelles : le RGPD n’est pas l’obstacle que les entreprises imaginent",
 "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSTQ1Y3NLWDE4ZnNSUGRFZk81ejlCVk51d0JwTHpCWk1xdVpfMmVUd0JLSVFKcDFWSUFaQTAxMXhQT2dYNjdOMkdtT2lHeXlDUGE5dHBCaFhlOFFvQkhCaG1FOFIyNk1RSlV4TEpzbXVVdXAzMjJQbllYa212RGlZWWRXVEt0eUVmbzRBMGR5QklYVm5JT04zdEt4RHAwbnozNDZqQnJyRGVOTWUxVk4tb3hWLVJDdXpESEZ5cnc1c3BIYXBFNS1PdmM1MjI4UkYzWEtYRlRBaDRZNUgzUFFndUl4R0dzc0hUcXFwVi1qWDM?oc=5",
@@ -2098,66 +2113,6 @@
 "summary": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems.",
 "source": "BleepingComputer",
 "date": "2026-12-14T20:59:49+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-14T23:31:59+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "c02d0d2cba45a6ce",
-"title": "Face au recul de la santé périnatale, l'Académie de médecine et la HAS plaident pour un observatoire national dédié",
-"link": "http://www.lequotidiendumedecin.fr/actu-medicale/face-au-recul-de-la-sante-perinatale-lacademie-de-medecine-et-la-has-plaident-pour-un-observatoire",
-"summary": "Alors que les données de Santé publique France dressent un tableau préoccupant de la santé périnatale en France, l'Académie de médecine et la Haute Autorité de santé unissent leur force pour apporter leur soutien au développement du système national d’observation obstétrical, périnatal et infantile (Snoopi).",
-"source": "Le Quotidien du médecin",
-"date": "2026-12-14T19:00:10+00:00",
-"topics": [
-"sante"
-],
-"natures": [],
-"added": "2026-12-14T23:31:59+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "147933d31eafbd08",
-"title": "Cybercriminalité : vaste opération internationale contre le groupe de pirates Akira, soupçonné d’avoir extorqué plus de 355 millions d’euros",
-"link": "https://www.lemonde.fr/pixels/article/2026/12/14/cybercriminalite-vaste-operation-internationale-contre-le-groupe-de-pirates-akira-soupconne-d-avoir-extorque-plus-de-355-millions-d-euros_6821610_4408996.html",
-"summary": "Actif depuis mars 2023, Akira a fait plus de 12 000 victimes dans le monde, dont des entreprises, des hôpitaux, des établissements scolaires et des administrations publiques.",
-"source": "Le Monde – Pixels",
-"date": "2026-12-14T17:28:49+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-14T23:31:59+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "276d2b93b2fb2289",
-"title": "Cybersécurité, agents, armes : l’INESIA livre son premier diagnostic des risques de l’IA",
-"link": "https://www.silicon.fr/cybersecurite-1371/cybersecurite-agents-armes-linesia-livre-son-premier-diagnostic-des-risques-de-lia-231140",
-"summary": "L’Institut national pour l’évaluation et la sécurité de l’intelligence artificielle (INESIA) a présenté ses premiers rapports techniques.",
-"source": "Silicon.fr",
-"date": "2026-12-14T16:44:55+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-15T13:02:02+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "898ba13ce58d7a3c",
-"title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-"link": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-"summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency.",
-"source": "BleepingComputer",
-"date": "2026-12-14T16:36:17+00:00",
 "topics": [
 "cyber"
 ],
