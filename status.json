@@ -158,7 +158,7 @@
 "name": "BleepingComputer",
 "ok": true,
 "items": 15,
-"new": 0
+"new": 1
 },
 {
 "name": "Google Actualités",
@@ -180,14 +180,13 @@
 },
 {
 "name": "Google Actualités",
-"ok": true,
-"items": 100,
-"new": 0
+"ok": false,
+"error": "HTTP Error 429: Too Many Requests"
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 62,
+"items": 65,
 "new": 0
 },
 {

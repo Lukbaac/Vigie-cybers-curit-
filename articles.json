@@ -343,6 +343,21 @@
 "lang": "fr"
 },
 {
+"id": "f595eb2636fcbbf5",
+"title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+"link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+"summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware.",
+"source": "BleepingComputer",
+"date": "2026-12-19T15:26:32+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-21T23:16:02+00:00",
+"official": false,
+"lang": "en"
+},
+{
 "id": "dd53c142f6d7bf42",
 "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
 "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
