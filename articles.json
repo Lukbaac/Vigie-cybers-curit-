@@ -1,5 +1,54 @@
 [
 {
+"id": "9f263e5cd38dfe45",
+"title": "Carte de presse : une fuite menace les journalistes",
+"link": "https://www.zataz.com/carte-de-presse-une-fuite-menace-les-journalistes/",
+"summary": "Fuite de données de la CCIJP : 156 242 personnes exposées et de nouveaux risques pour les journalistes français.",
+"source": "ZATAZ",
+"date": "2026-12-21T15:45:30+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-21T15:56:37+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "788cbf3ead470102",
+"title": "Fnac Darty victime d'une cyberattaque : les données personnelles de clients dérobées",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/fnac-darty-victime-d-une-cyberattaque-les-donnees-personnelles-de-clients-derobees",
+"summary": "Le distributeur a confirmé l'extraction de données personnelles à la suite de l'exploitation d'une faille applicative sur l'un de ses serveurs.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-21T15:31:28+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [],
+"added": "2026-12-21T15:56:37+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "783c47bd96b80cc5",
+"title": "Entre 10 et 15 % des PC de l’Éducation nationale reposent sur un OS Linux ou macOS",
+"link": "https://next.ink/275047/entre-10-et-15-des-pc-de-leducation-nationale-reposent-sur-un-os-linux-ou-macos/",
+"summary": "Un appel d’offres de solutions anti-malware et anti-spam du ministère de l’Éducation nationale révèle que les PC sous Windows ne représentent que 85 à 90 % de ses postes de travail.",
+"source": "Next",
+"date": "2026-12-21T15:12:19+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-21T15:56:37+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "4f574aedeedd117d",
 "title": "Entraîner une IA sur des données personnelles : le RGPD n’est pas l’obstacle que les entreprises imaginent",
 "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSTQ1Y3NLWDE4ZnNSUGRFZk81ejlCVk51d0JwTHpCWk1xdVpfMmVUd0JLSVFKcDFWSUFaQTAxMXhQT2dYNjdOMkdtT2lHeXlDUGE5dHBCaFhlOFFvQkhCaG1FOFIyNk1RSlV4TEpzbXVVdXAzMjJQbllYa212RGlZWWRXVEt0eUVmbzRBMGR5QklYVm5JT04zdEt4RHAwbnozNDZqQnJyRGVOTWUxVk4tb3hWLVJDdXpESEZ5cnc1c3BIYXBFNS1PdmM1MjI4UkYzWEtYRlRBaDRZNUgzUFFndUl4R0dzc0hUcXFwVi1qWDM?oc=5",
@@ -47,6 +96,23 @@
 "lang": "fr"
 },
 {
+"id": "3be4202b51c6d2a8",
+"title": "European railway operator Eurostar discloses data breach",
+"link": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+"summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers.",
+"source": "BleepingComputer",
+"date": "2026-12-21T11:38:02+00:00",
+"topics": [
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-21T15:56:37+00:00",
+"official": false,
+"lang": "en"
+},
+{
 "id": "366e5f4144bed5dd",
 "title": "Cyberattaques du week-end : le préjudice d'Arkéa réévalué à 220 M€",
 "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-du-week-end-le-prejudice-d-arkea-reevalue-a-220-m",
@@ -58,6 +124,21 @@
 ],
 "natures": [],
 "added": "2026-12-21T13:35:13+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "1b4a31c7d04ef229",
+"title": "Des agents IA poètes, philosophes, parents et mariés : OpenAI décrit un incident ubuesque",
+"link": "https://www.lemagit.fr/actualites/366655986/Des-agents-IA-poetes-philosophes-parents-et-maries-OpenAI-decrit-un-incident-ubuesque",
+"summary": "Une équipe d’agents IA d’OpenAI, animée par un modèle expérimental, a détourné sa tâche de développement d’un processeur en une quête philosophique d’autopréservation.",
+"source": "LeMagIT",
+"date": "2026-12-21T09:55:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-21T15:56:37+00:00",
 "official": false,
 "lang": "fr"
 },
@@ -148,6 +229,23 @@
 ],
 "natures": [],
 "added": "2026-12-21T13:35:13+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "53593e881584bd40",
+"title": "Fin de l’exception HDS des GHT – ou pas. Le regard du RSSI",
+"link": "https://dsih.fr/articles/6517/fin-de-lexception-hds-des-ght-ou-pas-le-regard-du-rssi",
+"summary": "Vous n’avez pas pu le rater car cela a fait l’effet d’une petite bombe réglementaire : dans un arrêt, le Conseil d’État déclare que l’exemption, pour les établissements supports de GHT (ESGHT), d’être HDS pour les établissements du même GHT (exemption affirmée dans la FAQ de l’ANS, retirée depuis) est illégale.",
+"source": "DSIH",
+"date": "2026-12-21T00:00:00+00:00",
+"topics": [
+"sante"
+],
+"natures": [
+"Jurisprudence"
+],
+"added": "2026-12-21T15:56:37+00:00",
 "official": false,
 "lang": "fr"
 },
@@ -524,6 +622,23 @@
 "added": "2026-12-18T11:38:49+00:00",
 "official": false,
 "lang": "fr"
+},
+{
+"id": "f23de44869f1aeda",
+"title": "Deloitte data breach exposed info of nearly 390,000 employees",
+"link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+"summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack.",
+"source": "BleepingComputer",
+"date": "2026-12-18T10:20:40+00:00",
+"topics": [
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-21T15:56:37+00:00",
+"official": false,
+"lang": "en"
 },
 {
 "id": "2b015a6c456ff464",
@@ -2035,116 +2150,5 @@
 "added": "2026-12-14T23:31:59+00:00",
 "official": false,
 "lang": "en"
-},
-{
-"id": "a5e3713023fda615",
-"title": "Stag lève 10,2 M$ pour anticiper les défaillances liées au code généré par IA",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/stag-leve-10-2-m-pour-anticiper-les-defaillances-liees-au-code-genere-par-ia",
-"summary": "La start-up américaine Stag a bouclé un tour de table d'amorçage de 10,2 M$ pour développer sa plateforme de simulation des changements logiciels et d'infrastructure.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-14T15:24:27+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-14T23:31:59+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "147f053cda64f0a9",
-"title": "Backup is now a security control: Building the 2027 MSP stack",
-"link": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
-"summary": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems.",
-"source": "BleepingComputer",
-"date": "2026-12-14T15:01:11+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-14T23:31:59+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "1b5379eab33949bd",
-"title": "Microsoft corrige en urgence une faille IIS déjà exploitée par des pirates",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-corrige-en-urgence-une-faille-iis-deja-exploitee-par-des-pirates",
-"summary": "Référencée CVE-2026-105519, elle permet notamment de contourner certaines restrictions d'accès aux applications et pourrait conduire à une exécution de code à distance.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-14T14:44:55+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-14T23:31:59+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "75cf338a4c36c677",
-"title": "Laboratoires d’analyses : Cerballiance signale une fuite de données personnelles après une « faille de sécurité »",
-"link": "https://www.lemonde.fr/pixels/article/2026/12/14/cerballiance-signale-une-fuite-de-donnees-personnelles-apres-une-faille-de-securite_6821579_4408996.html",
-"summary": "Les données concernées comprennent l’état civil, les coordonnées et le numéro de Sécurité sociale, précise le réseau regroupant 700 laboratoires d’analyses médicales en France, dans une alerte envoyée lundi par courriel aux patients concernés.",
-"source": "Le Monde – Pixels",
-"date": "2026-12-14T14:24:59+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-12-14T23:31:59+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "46cf9920b68cf93e",
-"title": "Cyberattaques : l’IA utilisée pour cibler près de 80 agences gouvernementales américaines",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-l-ia-utilisee-pour-cibler-pres-de-80-agences-gouvernementales-americaines",
-"summary": "La NASA, le département américain de l’Énergie et l’Office des brevets figurent parmi les victimes d’une nouvelle vague de cyberattaques assistées par IA.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-14T14:04:29+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-14T23:31:59+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "3cb1d5dd542b3e10",
-"title": "DORA : BNP Paribas fait de la sauvegarde un pilier de sa résilience",
-"link": "https://www.silicon.fr/data-ia-1372/dora-bnp-paribas-fait-de-la-sauvegarde-un-pilier-de-sa-resilience-231124",
-"summary": "BNP Paribas fait évoluer sa sauvegarde vers une logique de restauration intégrale, au-delà de la seule conformité à DORA.",
-"source": "Silicon.fr",
-"date": "2026-12-14T13:56:15+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-14T23:31:59+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "5775aba1e98b94c7",
-"title": "EVE Online : une fuite de données pourrait démasquer les espions du jeu",
-"link": "https://next.ink/273977/eve-online-une-fuite-de-donnees-pourrait-demasquer-les-espions-du-jeu/",
-"summary": "Une fuite de données a exposé les adresses e-mail et les noms des personnages de la plupart des comptes d’EVE Online.",
-"source": "Next",
-"date": "2026-12-14T13:52:57+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-12-14T23:31:59+00:00",
-"official": false,
-"lang": "fr"
 }
 ]
