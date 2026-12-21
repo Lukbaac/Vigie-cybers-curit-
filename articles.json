@@ -2090,35 +2090,5 @@
 "added": "2026-12-14T23:31:59+00:00",
 "official": true,
 "lang": "fr"
-},
-{
-"id": "a0ba47e25fe0a8bf",
-"title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-"link": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-"summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript.",
-"source": "BleepingComputer",
-"date": "2026-12-14T21:56:54+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-14T23:31:59+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "8b4c150c767e6708",
-"title": "Official Windows Mailbird installer compromised to push malware",
-"link": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-"summary": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems.",
-"source": "BleepingComputer",
-"date": "2026-12-14T20:59:49+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-14T23:31:59+00:00",
-"official": false,
-"lang": "en"
 }
 ]
