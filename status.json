@@ -57,7 +57,7 @@
 "name": "Conseil national de l'Ordre des médecins",
 "ok": true,
 "items": 10,
-"new": 0
+"new": 7
 },
 {
 "name": "noyb",
@@ -117,13 +117,13 @@
 "name": "Le Monde – Pixels",
 "ok": true,
 "items": 20,
-"new": 1
+"new": 0
 },
 {
 "name": "Next",
 "ok": true,
 "items": 50,
-"new": 1
+"new": 0
 },
 {
 "name": "LeMagIT",
@@ -141,19 +141,19 @@
 "name": "ZDNet France",
 "ok": true,
 "items": 50,
-"new": 1
+"new": 0
 },
 {
 "name": "Le Monde Informatique – Sécurité",
 "ok": true,
 "items": 50,
-"new": 3
+"new": 1
 },
 {
 "name": "ZATAZ",
 "ok": true,
 "items": 10,
-"new": 1
+"new": 0
 },
 {
 "name": "BleepingComputer",
@@ -188,13 +188,13 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 58,
+"items": 59,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 38,
+"items": 39,
 "new": 0
 },
 {
@@ -206,8 +206,8 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 48,
-"new": 1
+"items": 51,
+"new": 0
 },
 {
 "name": "Google Actualités",

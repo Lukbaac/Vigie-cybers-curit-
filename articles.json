@@ -1,5 +1,127 @@
 [
 {
+"id": "2faabebd9cf9a5f6",
+"title": "Procédure d'autorisation d'exercice des PADHUE (Liste B)",
+"link": "https://www.conseil-national.medecin.fr/publications/documentation/fiches-pratiques/procedure-dautorisation-dexercice-padhue-liste-0",
+"summary": "Procédure d'autorisation d'exercice des praticiens à diplômes hors Union européenne (Liste B) - dispositions spécifiques aux médecins réfugiés.",
+"source": "Conseil national de l'Ordre des médecins",
+"date": "2026-12-22T14:39:37+00:00",
+"topics": [
+"sante"
+],
+"natures": [],
+"added": "2026-12-22T14:39:37+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "117275689a9956f3",
+"title": "Procédure d'autorisation d'exercice des PADHUE (Liste A)",
+"link": "https://www.conseil-national.medecin.fr/publications/documentation/fiches-pratiques/procedure-dautorisation-dexercice-padhue-liste",
+"summary": "Procédure d'autorisation d'exercice des praticiens à diplômes hors Union européenne (Liste A)",
+"source": "Conseil national de l'Ordre des médecins",
+"date": "2026-12-22T14:39:37+00:00",
+"topics": [
+"sante"
+],
+"natures": [],
+"added": "2026-12-22T14:39:37+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "f0336c1529c87fef",
+"title": "Autorisation d'exercice par la procédure \"Hocsman\"",
+"link": "https://www.conseil-national.medecin.fr/publications/documentation/fiches-pratiques/autorisation-dexercice-procedure-hocsman",
+"summary": "Autorisation d'exercice par la procédure \"Hocsman\" (régime général européen)",
+"source": "Conseil national de l'Ordre des médecins",
+"date": "2026-12-22T14:39:37+00:00",
+"topics": [
+"sante"
+],
+"natures": [],
+"added": "2026-12-22T14:39:37+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "b99285f3235b3fb8",
+"title": "Procédure d'autorisation ministérielle d'exercice dite du régime général",
+"link": "https://www.conseil-national.medecin.fr/publications/documentation/fiches-pratiques/procedure-dautorisation-ministerielle-dexercice-regime",
+"summary": "Procédure d'autorisation ministérielle d'exercice dite du régime général (jurisprudence DREESSEN)",
+"source": "Conseil national de l'Ordre des médecins",
+"date": "2026-12-22T14:39:37+00:00",
+"topics": [
+"sante"
+],
+"natures": [
+"Jurisprudence"
+],
+"added": "2026-12-22T14:39:37+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "ef848bb9276891fd",
+"title": "Procédure d'autorisation temporaire d'exercice",
+"link": "https://www.conseil-national.medecin.fr/publications/documentation/fiches-pratiques/procedure-dautorisation-temporaire-dexercice",
+"summary": "Procédure d'autorisation temporaire d'exercice pour la réalisation d'une formation complémentaire en France",
+"source": "Conseil national de l'Ordre des médecins",
+"date": "2026-12-22T14:39:37+00:00",
+"topics": [
+"sante"
+],
+"natures": [],
+"added": "2026-12-22T14:39:37+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "090acfffe32a8a63",
+"title": "Arrangement de reconnaissance mutuelle - France/Québec",
+"link": "https://www.conseil-national.medecin.fr/publications/documentation/fiches-pratiques/arrangement-reconnaissance-mutuelle-francequebec",
+"summary": "Dispositif de reconnaissance mutuelle des qualifications des médecins entre le Québec et la France qui permet à des médecins diplômés au Québec ou en France de solliciter une autorisation d’exercice de la médecine en France ou au Québec.",
+"source": "Conseil national de l'Ordre des médecins",
+"date": "2026-12-22T14:39:37+00:00",
+"topics": [
+"sante"
+],
+"natures": [],
+"added": "2026-12-22T14:39:37+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "437476ce13b1bed9",
+"title": "Autorisation d'exercice provisoire - AEP",
+"link": "https://www.conseil-national.medecin.fr/publications/documentation/fiches-pratiques/autorisation-dexercice-provisoire-aep",
+"summary": "Informations pratiques pour solliciter une autorisation d'exercice provisoire (PADHUE)",
+"source": "Conseil national de l'Ordre des médecins",
+"date": "2026-12-22T14:39:37+00:00",
+"topics": [
+"sante"
+],
+"natures": [],
+"added": "2026-12-22T14:39:37+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "b17f2bcf883e8691",
+"title": "Android, l'IA s'invite dans les logiciels malveillants, selon Zscaler",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/android-l-ia-s-invite-dans-les-logiciels-malveillants-selon-zscaler",
+"summary": "L'IA intervient désormais à plusieurs étapes des attaques visant les smartphones Android, de la conception des malwares à leur exécution.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-22T13:55:30+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-22T14:39:37+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "987d0a9fb9557ee0",
 "title": "La Cnil rappelle les bonnes pratiques à adopter en cas de fuite de données personnelles",
 "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNXzVVd3VBc1VKVHpraExfcVRSSXQ5UUN6c1BoSW1uTl80WUhyV0pwM2dtU1FoTEdwaHo4QS01em1wdVlhQUF4Z3JaUDFKQU04d2dRcGpIXzZ1LXR4QVhnUi03VUNiT3lPcXMxeGw1aktxOHhrVVVnUnlFTFZUb1FiUXQ4cmE5eEo1OFpsTXp4aW13S3BCX1cyUXhYWUdZV0xVTDc4RWtycTlGY1RYaFh1eUNlSXhnYU5pX2o4UXZaX1BITWE2aGRMVl9Fay1kRFJKRlRPRU9EUm9YMDhLdTZOeV85MkZZb203clN3Zzk0UGg3QTZFVllXX1ptLTFZVUp0?oc=5",
@@ -1772,38 +1894,6 @@
 ],
 "natures": [],
 "added": "2026-12-16T01:36:22+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "e7411080f7f40961",
-"title": "[Données personnelles] À la CJUE, TikTok demande des comptes sur le calcul des amendes RGPD",
-"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbS01a284b3Fac0p6MXJSOTZWN2QxTi1wMU5US0xsVEhOekNDRjV6THM1QWU2RDlfdngtRzhTcnUwWWZ5ckQySVE3QVIzOVBoTmVtNFd6MUpVOTNvMHl2aXhTOHpRQVh4NFpQUXpJblVfYTBldXRQV1dJampZOFVxSFZxM2NRbE0wdWdWd2xVYUR2cWVxRnNmUWZBaEZmZXJxWTJ5UjFTNVpvUXFKcVVNTHQ2cUIycVVw?oc=5",
-"summary": "",
-"source": "Contexte",
-"date": "2026-12-15T13:16:40+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [
-"Jurisprudence"
-],
-"added": "2026-12-16T01:36:22+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "99713ac13be01705",
-"title": "Le numéro de téléphone du salarié : vers un droit à la continuité de l'identité numérique ? Par Yann-Maël Larher, Docteur en droit.",
-"link": "https://www.village-justice.com/articles/numero-telephone-salarie-vers-droit-continuite-identite-numerique,60541.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
-"summary": "La rupture du contrat de travail peut-elle conduire un salarié à perdre le numéro de téléphone initialement personnel qu'il utilise depuis plusieurs décennies ?",
-"source": "Village de la Justice",
-"date": "2026-12-15T13:02:02+00:00",
-"topics": [
-"numerique"
-],
-"natures": [],
-"added": "2026-12-15T13:02:02+00:00",
 "official": false,
 "lang": "fr"
 }
