@@ -25,15 +25,13 @@
 },
 {
 "name": "Arcom",
-"ok": true,
-"items": 10,
-"new": 0
+"ok": false,
+"error": "<urlopen error timed out>"
 },
 {
 "name": "Sénat – Textes",
-"ok": true,
-"items": 52,
-"new": 0
+"ok": false,
+"error": "<urlopen error [Errno 101] Network is unreachable>"
 },
 {
 "name": "CERT-FR – Alertes",
@@ -91,9 +89,8 @@
 },
 {
 "name": "France Assos Santé",
-"ok": true,
-"items": 10,
-"new": 0
+"ok": false,
+"error": "<urlopen error timed out>"
 },
 {
 "name": "Le Quotidien du médecin",
@@ -129,7 +126,7 @@
 "name": "LeMagIT",
 "ok": true,
 "items": 20,
-"new": 1
+"new": 0
 },
 {
 "name": "Silicon.fr",
@@ -159,7 +156,7 @@
 "name": "BleepingComputer",
 "ok": true,
 "items": 15,
-"new": 0
+"new": 1
 },
 {
 "name": "Google Actualités",
@@ -207,7 +204,7 @@
 "name": "Google Actualités",
 "ok": true,
 "items": 55,
-"new": 1
+"new": 0
 },
 {
 "name": "Google Actualités",
