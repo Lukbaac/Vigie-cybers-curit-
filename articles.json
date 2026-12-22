@@ -1,5 +1,131 @@
 [
 {
+"id": "987d0a9fb9557ee0",
+"title": "La Cnil rappelle les bonnes pratiques à adopter en cas de fuite de données personnelles",
+"link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNXzVVd3VBc1VKVHpraExfcVRSSXQ5UUN6c1BoSW1uTl80WUhyV0pwM2dtU1FoTEdwaHo4QS01em1wdVlhQUF4Z3JaUDFKQU04d2dRcGpIXzZ1LXR4QVhnUi03VUNiT3lPcXMxeGw1aktxOHhrVVVnUnlFTFZUb1FiUXQ4cmE5eEo1OFpsTXp4aW13S3BCX1cyUXhYWUdZV0xVTDc4RWtycTlGY1RYaFh1eUNlSXhnYU5pX2o4UXZaX1BITWE2aGRMVl9Fay1kRFJKRlRPRU9EUm9YMDhLdTZOeV85MkZZb203clN3Zzk0UGg3QTZFVllXX1ptLTFZVUp0?oc=5",
+"summary": "",
+"source": "franceinfo",
+"date": "2026-12-22T12:32:36+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-22T12:59:20+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "8ddaca1ad8b920ed",
+"title": "SafePay revendique le vol de schémas techniques et de rapports de bugs d'Apple",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/safepay-revendique-le-vol-de-schemas-techniques-et-de-rapports-de-bugs-d-apple",
+"summary": "Le groupe cybercriminel SafePay affirme détenir des documents relatifs à des produits Apple en cours de développement ainsi que plus de 5 000 enregistrements issus du système interne de suivi des anomalies du constructeur.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-22T12:30:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-22T12:59:20+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "af0348ccfa7791f4",
+"title": "Cyberattaques agentiques : les entreprises invitées à se préparer à une déconnexion d'Internet",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-agentiques-les-entreprises-invitees-a-se-preparer-a-une-deconnexion-d-internet",
+"summary": "Face à la multiplication des compromissions de masse facilitées par l’IA agentique, les autorités françaises de cyberdéfense appellent les organisations à réduire immédiatement leur exposition à Internet.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-22T10:49:57+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-22T12:59:20+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "176dab75a0330437",
+"title": "CyberStrikeAI, le framework IA qui accélère les opérations des cybercriminels",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberstrikeai-le-framework-ia-qui-accelere-les-operations-des-cybercriminels",
+"summary": "Microsoft alerte sur l'utilisation malveillante de CyberStrikeAI, un outil de tests d'intrusion piloté par l'IA.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-22T09:14:46+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-22T12:59:20+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "d9e7c6e39c579e23",
+"title": "Une proposition de loi propose d’étendre le « plaider coupable » à la cybercriminalité",
+"link": "https://next.ink/275128/une-proposition-de-loi-propose-detendre-le-plaider-coupable-a-la-cybercriminalite/",
+"summary": "Le texte, qui ne vise que les personnes morales, permettrait d’accélérer le traitement judiciaire des affaires, mais donc aussi le paiement des amendes, plafonnées à 30 % du chiffre d’affaires moyen annuel calculé sur les trois dernières années.",
+"source": "Next",
+"date": "2026-12-22T07:06:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [
+"Texte"
+],
+"added": "2026-12-22T12:59:20+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "11b6f2adc2f0fbe9",
+"title": "SkinnyTok : derrière la panique autour du hashtag, « un effet de loupe médiatique » et politique",
+"link": "https://www.lemonde.fr/pixels/article/2026/12/22/skinnytok-derriere-la-panique-autour-du-hashtag-un-effet-de-loupe-mediatique-et-politique_6824307_4408996.html",
+"summary": "Le gouvernement et la presse s’étaient émus de la diffusion de contenus faisant l’apologie de l’anorexie sous ce mot-clé.",
+"source": "Le Monde – Pixels",
+"date": "2026-12-22T04:00:18+00:00",
+"topics": [
+"numerique"
+],
+"natures": [],
+"added": "2026-12-22T12:59:20+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "7189ad1ce0ac66de",
+"title": "Attaques agentiques : l’une des meilleurs parades, la coupure",
+"link": "https://www.zdnet.fr/actualites/attaques-agentiques-lune-des-meilleurs-parades-la-coupure-510762.htm#xtor=RSS-1",
+"summary": "Face aux cyberattaques dopées à l’IA comme Artex ou la faille NemesIIS, l’Anssi et le C4 recommandent désormais l’isolation sans délai d’internet.",
+"source": "ZDNet France",
+"date": "2026-12-22T02:12:20+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-22T12:59:20+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "facfadd3d190d480",
+"title": "Cyberattaque : les données d’AlphaTango dérobées",
+"link": "https://www.zataz.com/alphatango/",
+"summary": "AlphaTango piraté : les données personnelles, techniques et géographiques des exploitants de drones exposées. Cet article Cyberattaque : les données d’AlphaTango dérobées est apparu en premier sur ZATAZ.COM .",
+"source": "ZATAZ",
+"date": "2026-12-21T23:11:33+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [],
+"added": "2026-12-22T12:59:20+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "5b34141287386e8b",
 "title": "Le PDG de Microsoft alerte sur le coût croissant de la cybersécurité face à l'IA",
 "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/le-pdg-de-microsoft-alerte-sur-le-cout-croissant-de-la-cybersecurite-face-a-l-ia",
@@ -1679,431 +1805,6 @@
 "natures": [],
 "added": "2026-12-15T13:02:02+00:00",
 "official": false,
-"lang": "fr"
-},
-{
-"id": "2b2e96478fc90372",
-"title": "NemesIIS : après les rançongiciels, place au ver",
-"link": "https://www.lemagit.fr/actualites/366655822/NemesIIS-apres-les-rancongiciels-place-au-ver",
-"summary": "La vulnérabilité CVE-2026-142748 continue de faire parler d'elle, avec notamment non pas un mais deux ransomware déployés dans le sillage de son exploitation, ainsi qu'un ver.",
-"source": "LeMagIT",
-"date": "2026-12-15T12:26:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-16T01:36:22+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "bdddc502fa7d0873",
-"title": "Article 2/3 : Jeux de données et Expérimentations",
-"link": "https://linc.cnil.fr/article-23-jeux-de-donnees-et-experimentations",
-"summary": "Afin de réaliser leurs expériences de détections, le PEReN a d’abord dû créer un jeu de données de deepfakes possédant certaines caractéristiques.",
-"source": "LINC (CNIL)",
-"date": "2026-12-15T12:13:08+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-15T12:13:08+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "5163397cbe93eed5",
-"title": "Rapport social unique",
-"link": "https://www.cnil.fr/fr/rapport-social-unique",
-"summary": "Le rapport social unique (RSU) rassemble les données essentielles sur l’emploi, la formation, les rémunérations et l’égalité professionnelle au sein de la CNIL.",
-"source": "CNIL",
-"date": "2026-12-15T12:00:00+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-15T12:13:08+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "79acdf60b95c501c",
-"title": "Cyberattaques contre 700 supermarchés : l'UE sanctionne une unité iranienne",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-contre-700-supermarches-l-ue-sanctionne-une-unite-iranienne",
-"summary": "Après les cyberattaques ayant perturbé les installations frigorifiques de 700 supermarchés français, l'Union européenne sanctionne trois ressortissants iraniens et une unité cyber-offensive liée aux Gardiens de la révolution islamique.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-15T12:00:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [
-"Sanction"
-],
-"added": "2026-12-15T12:13:08+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "7a0eeac501bfbc1a",
-"title": "Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request",
-"link": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en",
-"summary": "Background information Date of final decision: 20/10/2026 National case Controller: Natural person Legal References: Article 5 (Principles relating to processing of personal data), Article 12 (Transparent information, communication and modalities for the exercise of the rights of the data subject), Article 15 (Right…",
-"source": "CEPD (EDPB)",
-"date": "2026-12-15T12:00:00+00:00",
-"topics": [
-"rgpd",
-"sante"
-],
-"natures": [
-"Sanction"
-],
-"added": "2026-12-16T01:36:22+00:00",
-"official": true,
-"lang": "en"
-},
-{
-"id": "b95594f903117639",
-"title": "NIS2 et fuites de données : ce que change le texte",
-"link": "https://www.zataz.com/nis2-et-fuites-de-donnees-ce-que-change-le-texte/",
-"summary": "Le projet de loi Résilience transpose NIS2 et précise l’information du public face aux risques après une fuite de données.",
-"source": "ZATAZ",
-"date": "2026-12-15T10:41:15+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [
-"Texte",
-"Fuite de données"
-],
-"added": "2026-12-15T12:13:08+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "604eb10ca9c3ad14",
-"title": "iLovePDF victime d'une fuite de données après une intrusion",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ilovepdf-victime-d-une-fuite-de-donnees-apres-une-intrusion",
-"summary": "Le service de traitement de fichiers PDF iLovePDF a confirmé un accès non autorisé à une partie de ses systèmes informatiques.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-15T10:17:02+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-12-15T12:13:08+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "d6ed376aaa92fd59",
-"title": "Cybersécurité : Red Hat corrige plus de 1 000 failles inconnues pour contrer les menaces liées à l’IA",
-"link": "https://www.zdnet.fr/actualites/cybersecurite-red-hat-corrige-plus-de-1-000-failles-inconnues-pour-contrer-les-menaces-liees-a-lia-510115.htm#xtor=RSS-1",
-"summary": "Avec Lightwell, Red Hat et IBM accélèrent la détection et la correction des vulnérabilités non divulguées dans les environnements logiciels d’entreprise.",
-"source": "ZDNet France",
-"date": "2026-12-15T10:12:12+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-15T12:13:08+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "241332acbef28f3a",
-"title": "Apple Safari 27 bloque les identifiants publicitaires alternatifs aux cookies tiers",
-"link": "https://www.zdnet.fr/actualites/apple-safari-27-bloque-les-identifiants-publicitaires-alternatifs-aux-cookies-tiers-510136.htm#xtor=RSS-1",
-"summary": "Depuis le déploiement de Safari 27 sur iOS et macOS, Apple bloque au niveau réseau plusieurs identifiants publicitaires censés remplacer les cookies tiers, dont ID5, UID2 et LiveRamp.",
-"source": "ZDNet France",
-"date": "2026-12-15T10:12:08+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-15T12:13:08+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "8a136bc71d88d984",
-"title": "Microsoft warns of freezes, performance issues on PCs without TPM",
-"link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
-"summary": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates.",
-"source": "BleepingComputer",
-"date": "2026-12-15T09:54:27+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-15T12:13:08+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "e2197115a2259c7f",
-"title": "La cybersécurité reste un point faible des TPE-PME françaises",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/la-cybersecurite-reste-un-point-faible-des-tpe-pme-francaises",
-"summary": "Si les petites entreprises françaises sont convaincues de l'intérêt d'une présence en ligne, la sécurisation de leurs sites web reste perfectible.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-15T09:24:39+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-15T12:13:08+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "25c4a64832dec183",
-"title": "Hackers automate NemesIIS exploitation with self-spreading malware",
-"link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-"summary": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748.",
-"source": "BleepingComputer",
-"date": "2026-12-15T08:55:30+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-15T12:13:08+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "911e4f27c0081ad2",
-"title": "noyb takes Luxembourgish and Austrian DPAs to court for shielding Amazon",
-"link": "https://noyb.eu/en/noyb-takes-luxembourgish-and-austrian-dpas-court-shielding-amazon",
-"summary": "Data Subject Rights Almost 8 years ago (!), noyb filed a relatively simple complaint against Amazon, because it failed to fully answer a user’s access request (Article 15 GDPR).",
-"source": "noyb",
-"date": "2026-12-15T06:00:00+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-15T08:07:28+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "46f9ebe783e02d65",
-"title": "Données confidentielles et relations amoureuses au travail : que dit le droit français ?",
-"link": "https://www.lemonde.fr/vie-au-travail/article/2026/12/15/donnees-confidentielles-et-relations-amoureuses-au-travail-que-dit-le-droit-francais_6821774_6768900.html",
-"summary": "Après l’affaire Nvidia, le juriste Jean-Emmanuel Ray analyse dans sa chronique ce que risque un salarié à l’origine d’une fuite de données, notamment du fait d’une relation.",
-"source": "Le Monde – Pixels",
-"date": "2026-12-15T05:00:12+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-12-15T08:07:28+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "facb36c4ce6783ba",
-"title": "Google Workspace propose désormais des « mini » agents de collaboration, dotés de leur propre identité d'entreprise",
-"link": "https://www.zdnet.fr/actualites/google-workspace-propose-desormais-des-mini-agents-de-collaboration-dotes-de-leur-propre-identite-dentreprise-510191.htm#xtor=RSS-1",
-"summary": "Mais les nouveaux agents IA de Google disposent-ils de suffisamment de mesures de sécurité pour permettre aux entreprises d'automatiser leurs tâches en toute sécurité ?",
-"source": "ZDNet France",
-"date": "2026-12-15T03:12:40+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-16T01:36:22+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "4d48a154701dcc21",
-"title": "Dell Pro : des PC qui protègent votre PME même sans équipe IT",
-"link": "https://www.zdnet.fr/publicite/dell-pro-des-pc-qui-protegent-votre-pme-meme-sans-equipe-it-510169.htm#xtor=RSS-1",
-"summary": "Près de 4 TPE-PME sur 10 ont subi un incident de cybersécurité en un an, selon France Num. La menace est réelle et suppose un suivi quotidien.",
-"source": "ZDNet France",
-"date": "2026-12-15T01:12:28+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-15T12:13:08+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "75bdfd6997e02590",
-"title": "Réutilisation des données de santé : la fin de la zone grise, place à la conformité by design !",
-"link": "https://dsih.fr/articles/6511/reutilisation-des-donnees-de-sante-la-fin-de-la-zone-grise-place-a-la-conformite-by-design",
-"summary": "Longtemps perçue comme une zone grise, la réutilisation des données de santé (« secondary use ») bénéficie aujourd'hui en France d'un cadre bien balisé, le référentiel relatif aux entrepôts de données de santé et la jurisprudence de sanctions en précisant concrètement les exigences.",
-"source": "DSIH",
-"date": "2026-12-15T00:00:00+00:00",
-"topics": [
-"sante"
-],
-"natures": [
-"Jurisprudence",
-"Doctrine"
-],
-"added": "2026-12-15T08:07:28+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "2faabebd9cf9a5f6",
-"title": "Procédure d'autorisation d'exercice des PADHUE (Liste B)",
-"link": "https://www.conseil-national.medecin.fr/publications/documentation/fiches-pratiques/procedure-dautorisation-dexercice-padhue-liste-0",
-"summary": "Procédure d'autorisation d'exercice des praticiens à diplômes hors Union européenne (Liste B) - dispositions spécifiques aux médecins réfugiés.",
-"source": "Conseil national de l'Ordre des médecins",
-"date": "2026-12-14T23:31:59+00:00",
-"topics": [
-"sante"
-],
-"natures": [],
-"added": "2026-12-14T23:31:59+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "117275689a9956f3",
-"title": "Procédure d'autorisation d'exercice des PADHUE (Liste A)",
-"link": "https://www.conseil-national.medecin.fr/publications/documentation/fiches-pratiques/procedure-dautorisation-dexercice-padhue-liste",
-"summary": "Procédure d'autorisation d'exercice des praticiens à diplômes hors Union européenne (Liste A)",
-"source": "Conseil national de l'Ordre des médecins",
-"date": "2026-12-14T23:31:59+00:00",
-"topics": [
-"sante"
-],
-"natures": [],
-"added": "2026-12-14T23:31:59+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "f0336c1529c87fef",
-"title": "Autorisation d'exercice par la procédure \"Hocsman\"",
-"link": "https://www.conseil-national.medecin.fr/publications/documentation/fiches-pratiques/autorisation-dexercice-procedure-hocsman",
-"summary": "Autorisation d'exercice par la procédure \"Hocsman\" (régime général européen)",
-"source": "Conseil national de l'Ordre des médecins",
-"date": "2026-12-14T23:31:59+00:00",
-"topics": [
-"sante"
-],
-"natures": [],
-"added": "2026-12-14T23:31:59+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "b99285f3235b3fb8",
-"title": "Procédure d'autorisation ministérielle d'exercice dite du régime général",
-"link": "https://www.conseil-national.medecin.fr/publications/documentation/fiches-pratiques/procedure-dautorisation-ministerielle-dexercice-regime",
-"summary": "Procédure d'autorisation ministérielle d'exercice dite du régime général (jurisprudence DREESSEN)",
-"source": "Conseil national de l'Ordre des médecins",
-"date": "2026-12-14T23:31:59+00:00",
-"topics": [
-"sante"
-],
-"natures": [
-"Jurisprudence"
-],
-"added": "2026-12-14T23:31:59+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "ef848bb9276891fd",
-"title": "Procédure d'autorisation temporaire d'exercice",
-"link": "https://www.conseil-national.medecin.fr/publications/documentation/fiches-pratiques/procedure-dautorisation-temporaire-dexercice",
-"summary": "Procédure d'autorisation temporaire d'exercice pour la réalisation d'une formation complémentaire en France",
-"source": "Conseil national de l'Ordre des médecins",
-"date": "2026-12-14T23:31:59+00:00",
-"topics": [
-"sante"
-],
-"natures": [],
-"added": "2026-12-14T23:31:59+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "090acfffe32a8a63",
-"title": "Arrangement de reconnaissance mutuelle - France/Québec",
-"link": "https://www.conseil-national.medecin.fr/publications/documentation/fiches-pratiques/arrangement-reconnaissance-mutuelle-francequebec",
-"summary": "Dispositif de reconnaissance mutuelle des qualifications des médecins entre le Québec et la France qui permet à des médecins diplômés au Québec ou en France de solliciter une autorisation d’exercice de la médecine en France ou au Québec.",
-"source": "Conseil national de l'Ordre des médecins",
-"date": "2026-12-14T23:31:59+00:00",
-"topics": [
-"sante"
-],
-"natures": [],
-"added": "2026-12-14T23:31:59+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "437476ce13b1bed9",
-"title": "Autorisation d'exercice provisoire - AEP",
-"link": "https://www.conseil-national.medecin.fr/publications/documentation/fiches-pratiques/autorisation-dexercice-provisoire-aep",
-"summary": "Informations pratiques pour solliciter une autorisation d'exercice provisoire (PADHUE)",
-"source": "Conseil national de l'Ordre des médecins",
-"date": "2026-12-14T23:31:59+00:00",
-"topics": [
-"sante"
-],
-"natures": [],
-"added": "2026-12-14T23:31:59+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "af67d6055e0a63d2",
-"title": "Exercice médical et port ostensible de signes religieux",
-"link": "https://www.conseil-national.medecin.fr/publications/documentation/fiches-pratiques/exercice-medical-port-ostensible-signes-religieux",
-"summary": "Souvent interrogé sur la question du port ostensible de signes religieux dans l’exercice médical, le Cnom explicite sa position.",
-"source": "Conseil national de l'Ordre des médecins",
-"date": "2026-12-14T23:31:59+00:00",
-"topics": [
-"sante"
-],
-"natures": [],
-"added": "2026-12-14T23:31:59+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "c1b57dac756b73e4",
-"title": "Communication du médecin sur internet",
-"link": "https://www.conseil-national.medecin.fr/publications/documentation/fiches-pratiques/communication-medecin-internet",
-"summary": "Cette fiche pratique vise à expliciter le cadre déontologique qui s’applique aux médecins lorsqu’ils communiquent en ligne.",
-"source": "Conseil national de l'Ordre des médecins",
-"date": "2026-12-14T23:31:59+00:00",
-"topics": [
-"sante"
-],
-"natures": [],
-"added": "2026-12-14T23:31:59+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "44e28a0b60d50d7d",
-"title": "Protection de l'enfance et secret médical",
-"link": "https://www.conseil-national.medecin.fr/publications/documentation/fiches-pratiques/protection-lenfance-secret-medical",
-"summary": "La loi autorise, sous conditions strictes, le partage d’informations couvertes par le secret médical dans le cadre de la protection de l’enfance.",
-"source": "Conseil national de l'Ordre des médecins",
-"date": "2026-12-14T23:31:59+00:00",
-"topics": [
-"sante"
-],
-"natures": [],
-"added": "2026-12-14T23:31:59+00:00",
-"official": true,
 "lang": "fr"
 }
 ]
