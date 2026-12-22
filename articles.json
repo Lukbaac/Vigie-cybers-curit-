@@ -1,5 +1,23 @@
 [
 {
+"id": "20bb4e57d1b4b848",
+"title": "La fuite de données visant les journalistes français confirme la vulnérabilité générale face aux cyberattaques",
+"link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZ2t3bTAzN2x5OC16aW1OQXFPdTBtNHNEY2hqQkQ2QXNHM0pSbUEwY1g1WGpYaUh0a2lXWHY0azZobEdoc1B6Sy1YRWR3TTVqT0htb09meW5WMGd1R0JOLWM0eXdtQWZGOW9tSl9DRWxqN2s0aHVwLVNZVkxndEI1TGxsOUQtVW93aEF6Q1h1RHo0LThSNUNtdTk2UTlVLU5tMFlxbXhpcUFVbVR3UWFwbkZJZ3pDaFZLQ3c3Wk5xTkY3MGx2c3o4dnkwcHpla3V2TWV6bGRmUHp4SmR6eXNYSjZLUnVjT0o2?oc=5",
+"summary": "",
+"source": "Mediapart",
+"date": "2026-12-22T19:22:06+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-22T21:03:05+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "d3941e1e5565c42c",
 "title": "☕️ AlphaTango, le portail officiel des utilisateurs de drones, est victime d’une cyberattaque",
 "link": "https://next.ink/brief-article/alphatango-le-portail-officiel-des-utilisateurs-de-drones-est-victime-dune-cyberattaque/",
@@ -181,6 +199,21 @@
 ],
 "natures": [],
 "added": "2026-12-22T14:39:37+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "c471ef2647ad4f09",
+"title": "En 2027, les offres SecNumCloud du Français OUTSCALE rejoindront la marketplace de l’Américain AWS",
+"link": "https://www.lemagit.fr/actualites/366656159/En-2027-les-offres-SecNumCloud-du-Francais-OUTSCALE-rejoindront-la-marketplace-de-lamericain-AWS",
+"summary": "Pour étendre l’accès à ses instances qualifiées SecNumCloud, la filiale cloud de Dassault Systèmes s’associe à AWS pour les vendre depuis la fameuse Marketplace.",
+"source": "LeMagIT",
+"date": "2026-12-22T13:21:00+00:00",
+"topics": [
+"numerique"
+],
+"natures": [],
+"added": "2026-12-22T21:03:05+00:00",
 "official": false,
 "lang": "fr"
 },
@@ -1878,20 +1911,5 @@
 "added": "2026-12-16T02:40:18+00:00",
 "official": true,
 "lang": "fr"
-},
-{
-"id": "44d51d4265d82579",
-"title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-"link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-"summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware.",
-"source": "BleepingComputer",
-"date": "2026-12-15T20:00:03+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-16T01:36:22+00:00",
-"official": false,
-"lang": "en"
 }
 ]
