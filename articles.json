@@ -1,5 +1,68 @@
 [
 {
+"id": "d3941e1e5565c42c",
+"title": "☕️ AlphaTango, le portail officiel des utilisateurs de drones, est victime d’une cyberattaque",
+"link": "https://next.ink/brief-article/alphatango-le-portail-officiel-des-utilisateurs-de-drones-est-victime-dune-cyberattaque/",
+"summary": "AlphaTango, le portail officiel destiné aux utilisateurs de drones de la Direction de la sécurité de l’aviation civile (DSAC), a été victime d’une cyberattaque.",
+"source": "Next",
+"date": "2026-12-22T16:40:49+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [],
+"added": "2026-12-22T17:47:02+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "b40b894716086405",
+"title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+"link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+"summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions.",
+"source": "BleepingComputer",
+"date": "2026-12-22T16:32:08+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-22T17:47:02+00:00",
+"official": false,
+"lang": "en"
+},
+{
+"id": "b8300a25bca2ff6c",
+"title": "☕️ L’Italie s’attaque aux modifications unilatérales des abonnements de Google et Microsoft",
+"link": "https://next.ink/brief-article/litalie-sattaque-aux-modifications-unilaterales-des-abonnements-de-google-et-microsoft/",
+"summary": "L’Autorité de la concurrence italienne (AGCM) a ouvert une enquête sur Google et Microsoft. Dans le viseur du régulateur transalpin : les modifications unilatérales des conditions d’abonnement pour respectivement Gemini et le Game Pass.",
+"source": "Next",
+"date": "2026-12-22T15:59:15+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-22T17:47:02+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "9458488b01a72e3c",
+"title": "« Le combat n'est pas fini du tout », Dr Kamyar Dadsetan, président du syndicat MS3",
+"link": "http://www.lequotidiendumedecin.fr/liberal-soins-de-ville/le-combat-nest-pas-fini-du-tout-dr-kamyar-dadsetan-president-du-syndicat-ms3",
+"summary": "À compter du 1er janvier prochain, le déremboursement des prescriptions des médecins en secteur 3 entrera en vigueur.",
+"source": "Le Quotidien du médecin",
+"date": "2026-12-22T15:14:39+00:00",
+"topics": [
+"sante"
+],
+"natures": [
+"Texte"
+],
+"added": "2026-12-22T17:47:02+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "2faabebd9cf9a5f6",
 "title": "Procédure d'autorisation d'exercice des PADHUE (Liste B)",
 "link": "https://www.conseil-national.medecin.fr/publications/documentation/fiches-pratiques/procedure-dautorisation-dexercice-padhue-liste-0",
@@ -198,6 +261,21 @@
 "Texte"
 ],
 "added": "2026-12-22T12:59:20+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "bd111613aa7200e6",
+"title": "Nathalie Granier, Login Sécurité : Cybersécurité : protéger les systèmes ne suffit plus, il faut protéger ceux qui les défendent",
+"link": "https://www.zdnet.fr/tribune/nathalie-granier-login-securite-cybersecurite-proteger-les-systemes-ne-suffit-plus-il-faut-proteger-ceux-qui-les-defendent-509993.htm#xtor=RSS-1",
+"summary": "Tant que le sous-effectif des équipes de sécurité reste un simple sujet RH, il échappe aux grilles de risque cyber.",
+"source": "ZDNet France",
+"date": "2026-12-22T05:12:18+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-22T17:47:02+00:00",
 "official": false,
 "lang": "fr"
 },
@@ -1815,86 +1893,5 @@
 "added": "2026-12-16T01:36:22+00:00",
 "official": false,
 "lang": "en"
-},
-{
-"id": "4dcd128232f31fe6",
-"title": "BNP Paribas : la filiale de paiement fractionné Floa victime d'un vol de données incluant des IBAN",
-"link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNa0xDdkI4Yl91TldCNU9CV1doQ2NFd2VFZGFkaDhRbUtDLWVEY2w2YnFpWldBOGFQNjBCMDluVVI2WXBhVHpUYWt4UDZvcmdTZm5vdW9rWFlTamg4QkVneFoxcm5URWdrMkc1NlNkV0hpUW9BWGRDcWtUME90ZHJIY0tKTi1hcE5IWGx5ZjBhT2llSF9zbjBRVXdzSFdpWHIyaHlWOGt3Rnh4MmVyWW4way1FWmFYQ096RTNsS3M0QVVneXFLM1Fwa21QTnFPaW5HcjV4c3hJRTkwWmFBaVk4TEk5TzV0eEFBZ21hek85NmExV1k?oc=5",
-"summary": "",
-"source": "Les Echos",
-"date": "2026-12-15T17:06:21+00:00",
-"topics": [
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-12-16T01:36:22+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "5aa07d29155b80ab",
-"title": "Loi de transposition NIS 2 adoptée : les prochaines étapes",
-"link": "https://www.lexing.law/avocats/loi-de-transposition-nis-2-adoptee-les-prochaines-etapes/2026/12/15/?utm_source=rss&utm_medium=rss&utm_campaign=loi-de-transposition-nis-2-adoptee-les-prochaines-etapes",
-"summary": "Accueil› Actualités› Publications ANALYSE CYBERSÉCURITÉ NIS 2 CONFORMITÉ Loi de transposition NIS 2 adoptée : les prochaines étapes Le Parlement […] L’article Loi de transposition NIS 2 adoptée : les prochaines étapes est apparu en premier sur Lexing Avocats .",
-"source": "Lexing Alain Bensoussan",
-"date": "2026-12-15T16:35:32+00:00",
-"topics": [
-"cyber"
-],
-"natures": [
-"Texte"
-],
-"added": "2026-12-16T01:36:22+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "3109862e3dc144ee",
-"title": "Cybersécurité : le Parlement adopte la transposition de NIS 2",
-"link": "https://www.silicon.fr/cybersecurite-1371/cybersecurite-le-parlement-adopte-la-transposition-de-nis-2-231163",
-"summary": "Après le vote favorable de l'Assemblée puis du Sénat, la France adopte enfin la loi transposant NIS 2, DORA et REC.",
-"source": "Silicon.fr",
-"date": "2026-12-15T16:19:43+00:00",
-"topics": [
-"cyber"
-],
-"natures": [
-"Texte"
-],
-"added": "2026-12-16T01:36:22+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "71077a4195fb1531",
-"title": "☕️ Apple facilite la migration vers le remplaçant d’une app",
-"link": "https://next.ink/brief-article/apple-facilite-la-migration-vers-le-remplacant-dune-app/",
-"summary": "Le règlement sur les marchés numériques (DMA) oblige Apple à accepter dans l’App Store les navigateurs web alternatifs fonctionnant avec leur propre moteur de rendu – comprenez : autre chose que WebKit.",
-"source": "Next",
-"date": "2026-12-15T15:19:00+00:00",
-"topics": [
-"numerique"
-],
-"natures": [],
-"added": "2026-12-16T01:36:22+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "7a80a0750f4b12de",
-"title": "Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire",
-"link": "https://www.zataz.com/retrospective-2026-cybercriminalite/",
-"summary": "Cybercriminalité 2026 : retour sur les piratages, fuites de données et sabotages qui ont marqué l’année. Cet article Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire est apparu en premier sur ZATAZ.COM .",
-"source": "ZATAZ",
-"date": "2026-12-15T15:00:04+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-16T01:36:22+00:00",
-"official": false,
-"lang": "fr"
 }
 ]

@@ -25,15 +25,13 @@
 },
 {
 "name": "Arcom",
-"ok": true,
-"items": 10,
-"new": 0
+"ok": false,
+"error": "<urlopen error timed out>"
 },
 {
 "name": "Sénat – Textes",
-"ok": true,
-"items": 52,
-"new": 0
+"ok": false,
+"error": "<urlopen error [Errno 101] Network is unreachable>"
 },
 {
 "name": "CERT-FR – Alertes",
@@ -57,7 +55,7 @@
 "name": "Conseil national de l'Ordre des médecins",
 "ok": true,
 "items": 10,
-"new": 7
+"new": 0
 },
 {
 "name": "noyb",
@@ -99,13 +97,12 @@
 "name": "Le Quotidien du médecin",
 "ok": true,
 "items": 50,
-"new": 0
+"new": 1
 },
 {
 "name": "What's up Doc",
-"ok": true,
-"items": 10,
-"new": 0
+"ok": false,
+"error": "<urlopen error timed out>"
 },
 {
 "name": "Egora",
@@ -123,7 +120,7 @@
 "name": "Next",
 "ok": true,
 "items": 50,
-"new": 0
+"new": 2
 },
 {
 "name": "LeMagIT",
@@ -141,13 +138,13 @@
 "name": "ZDNet France",
 "ok": true,
 "items": 50,
-"new": 0
+"new": 1
 },
 {
 "name": "Le Monde Informatique – Sécurité",
 "ok": true,
 "items": 50,
-"new": 1
+"new": 0
 },
 {
 "name": "ZATAZ",
@@ -159,6 +156,18 @@
 "name": "BleepingComputer",
 "ok": true,
 "items": 15,
+"new": 1
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 100,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 77,
 "new": 0
 },
 {
@@ -170,31 +179,19 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 74,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
 "items": 100,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 100,
+"items": 57,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 59,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 39,
+"items": 37,
 "new": 0
 },
 {
@@ -206,7 +203,7 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 51,
+"items": 53,
 "new": 0
 },
 {
