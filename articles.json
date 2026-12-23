@@ -1,5 +1,35 @@
 [
 {
+"id": "32a326985973d245",
+"title": "Australian agencies pause online services over holidays to thwart hackers",
+"link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+"summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution.",
+"source": "BleepingComputer",
+"date": "2026-12-23T20:19:22+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-23T20:54:52+00:00",
+"official": false,
+"lang": "en"
+},
+{
+"id": "eddce57f8f85b865",
+"title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+"link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+"summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page.",
+"source": "BleepingComputer",
+"date": "2026-12-23T17:40:49+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-23T20:54:52+00:00",
+"official": false,
+"lang": "en"
+},
+{
 "id": "484bb73005ae6b9a",
 "title": "Des centaines de fuites de données en 2026, annus horribilis de la cybersécurité",
 "link": "https://next.ink/275357/des-centaines-de-fuites-de-donnees-en-2026-annus-horribilis-de-la-cybersecurite/",
@@ -12,6 +42,24 @@
 ],
 "natures": [],
 "added": "2026-12-23T17:40:19+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "cc64338298dd4be8",
+"title": "Cyberattaques : ces bons réflexes à adopter si vous êtes concerné par une fuite de données personnelles",
+"link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNnU1azJiQnJKYktxQ0ZrMGIySTZySG9QVW9tdndPOThqR3p6YWxESnl5cXh6a0N6VU5SUGhTNmhUbF93eWRPLWh6aUNYMkVvcnJUQm5ublVWRWloS1VqV3BKaWt4ZTN5VExXWlBzQVNmb2pjbWlVN0tuZk53X3l0ZlZrUzRRc0tQcVN1cnhrVkYzWVQ0RjVicllMRkVfT1Q1RTBuVUtkTE1SR1RhTTdVdUozdEJhbHZYRjREX1pSVHA0RzhWekJFZzFKVk9OUkFrbGlwMEZqZmZ2Nm5uU1Z1dm4xaUZvbEU?oc=5",
+"summary": "",
+"source": "Le Figaro",
+"date": "2026-12-23T15:19:03+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-23T20:54:52+00:00",
 "official": false,
 "lang": "fr"
 },
@@ -57,6 +105,36 @@
 ],
 "natures": [],
 "added": "2026-12-23T12:43:41+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "aa1a1fcbc59640e2",
+"title": "IA souveraine : Cohere absorbe Aleph Alpha mais reste flou sur le maintien des modèles allemands et SecNumCloud",
+"link": "https://www.zdnet.fr/actualites/ia-souveraine-cohere-absorbe-aleph-alpha-pour-defier-les-geants-americains-en-europe-510846.htm#xtor=RSS-1",
+"summary": "Le canadien et l'allemand finalisent leur rapprochement avec le soutien de 600 millions de dollars du groupe Schwarz.",
+"source": "ZDNet France",
+"date": "2026-12-23T07:12:55+00:00",
+"topics": [
+"numerique"
+],
+"natures": [],
+"added": "2026-12-23T20:54:52+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "c0c97dfbaea11078",
+"title": "Les 4 compétences indispensables aux pros de la sécurité alors que l'IA bouleverse les descriptions de poste",
+"link": "https://www.zdnet.fr/actualites/les-4-competences-indispensables-aux-pros-de-la-securite-alors-que-lia-bouleverse-les-descriptions-de-poste-509808.htm#xtor=RSS-1",
+"summary": "Réussir dans le domaine de la cybersécurité n'a jamais été facile. Mais l'IA rend la tâche encore plus ardue. Voici comment lancer votre carrière, d'après une nouvelle étude.",
+"source": "ZDNet France",
+"date": "2026-12-23T07:12:51+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-23T20:54:52+00:00",
 "official": false,
 "lang": "fr"
 },
@@ -432,6 +510,21 @@
 "Texte"
 ],
 "added": "2026-12-22T12:59:20+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "73b69dbbcf8ab623",
+"title": "☕️ Apple corrige une faille de sécurité déjà corrigée en août",
+"link": "https://next.ink/brief-article/apple-corrige-une-faille-de-securite-deja-corrigee-en-aout/",
+"summary": "Une semaine après les versions 27.3 de ses systèmes d’exploitation, Apple remet le couvert avec une mise à jour 27.3.1 consacrée à la sécurité : iOS 27.3.1 et iPadOS 27.3.1 sont disponibles, tout comme macOS Golden Gate 27.3.1, tvOS 27.3.1, watchOS 27.3.1, visionOS 27.3.1, ainsi que les logiciels 27.3.1 du HomePod et…",
+"source": "Next",
+"date": "2026-12-22T06:46:36+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-23T20:54:52+00:00",
 "official": false,
 "lang": "fr"
 },
@@ -1787,52 +1880,5 @@
 "added": "2026-12-17T16:59:53+00:00",
 "official": true,
 "lang": "fr"
-},
-{
-"id": "4651cb50dd50c0a3",
-"title": "L’application Linxo victime d’un vol de données ; 400 000 personnes « potentiellement concernées »",
-"link": "https://www.lemonde.fr/pixels/article/2026/12/16/l-application-linxo-victime-d-un-vol-de-donnees-400-000-personnes-potentiellement-concernees_6822276_4408996.html",
-"summary": "Linxo assure que les identifiants et mots de passe des comptes bancaires agrégés au sein de l’application n’ont pas été compromis et qu’aucune opération bancaire n’a pu être réalisée sans l’accord des utilisateurs.",
-"source": "Le Monde – Pixels",
-"date": "2026-12-16T20:09:54+00:00",
-"topics": [
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-12-16T22:47:02+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "b8d645fae3361806",
-"title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-"link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-"summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices.",
-"source": "BleepingComputer",
-"date": "2026-12-16T19:04:36+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-17T13:49:33+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "d48dfdfb3e97620c",
-"title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-"link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-"summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges.",
-"source": "BleepingComputer",
-"date": "2026-12-16T18:15:05+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-16T20:06:26+00:00",
-"official": false,
-"lang": "en"
 }
 ]
