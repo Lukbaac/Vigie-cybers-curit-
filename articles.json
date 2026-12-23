@@ -109,6 +109,21 @@
 "lang": "fr"
 },
 {
+"id": "d4b7e7c996affb42",
+"title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+"link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+"summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild.",
+"source": "BleepingComputer",
+"date": "2026-12-23T09:34:17+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-23T21:36:53+00:00",
+"official": false,
+"lang": "en"
+},
+{
 "id": "aa1a1fcbc59640e2",
 "title": "IA souveraine : Cohere absorbe Aleph Alpha mais reste flou sur le maintien des modèles allemands et SecNumCloud",
 "link": "https://www.zdnet.fr/actualites/ia-souveraine-cohere-absorbe-aleph-alpha-pour-defier-les-geants-americains-en-europe-510846.htm#xtor=RSS-1",
