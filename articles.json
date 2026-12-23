@@ -1,5 +1,35 @@
 [
 {
+"id": "d1816d2f56962ad9",
+"title": "Conférence-séminaire de danah boyd à la CNIL - mercredi 13 janvier 2027",
+"link": "https://linc.cnil.fr/conference-seminaire-de-danah-boyd-la-cnil-mercredi-13-janvier-2027",
+"summary": "De la Fabrique à la protection des données lors d'un recensement, la chercheuse danah boyh sera à la CNIL le mercredi 13 janvier pour présenter et discuter son dernier ouvrage : La Fabrique des données.",
+"source": "LINC (CNIL)",
+"date": "2026-12-23T14:24:40+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-23T14:24:40+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "26f75b91b1605293",
+"title": "La fabrique des IA open source",
+"link": "https://linc.cnil.fr/la-fabrique-des-ia-open-source",
+"summary": "La récente levée de fonds de Mistral AI, largement mise en avant dans les médias français, rappelle que l’open source demeure un mode de production stratégique dans l’industrie de l’intelligence artificielle.",
+"source": "LINC (CNIL)",
+"date": "2026-12-23T14:24:40+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-23T14:24:40+00:00",
+"official": true,
+"lang": "fr"
+},
+{
 "id": "dd80871be8f27e20",
 "title": "Cyberattaques en série : derrière la flambée des fuites de données, des outils d’attaque par IA massivement utilisés",
 "link": "https://www.lemonde.fr/pixels/article/2026/12/23/cyberattaques-en-serie-derriere-la-flambee-des-fuites-de-donnees-des-outils-d-attaque-par-ia-massivement-utilises_6824871_4408996.html",
@@ -57,6 +87,23 @@
 "natures": [],
 "added": "2026-12-23T12:43:41+00:00",
 "official": false,
+"lang": "fr"
+},
+{
+"id": "e97dd947ce706486",
+"title": "Convention judiciaire d'intérêt public et domaine de la cybercriminalité - texte N° 178",
+"link": "http://www.senat.fr/leg/ppl26-178.html",
+"summary": "Proposition de loi visant à étendre la convention judiciaire d'intérêt public au domaine de la cybercriminalité : texte N° 178 de Mme Nadège HAVET, déposé au Sénat le 17 novembre 2026",
+"source": "Sénat – Textes",
+"date": "2026-12-23T02:07:38+00:00",
+"topics": [
+"cyber"
+],
+"natures": [
+"Texte"
+],
+"added": "2026-12-23T14:24:40+00:00",
+"official": true,
 "lang": "fr"
 },
 {
@@ -1148,6 +1195,21 @@
 "added": "2026-12-18T11:38:49+00:00",
 "official": false,
 "lang": "en"
+},
+{
+"id": "3ebec68c9ba04701",
+"title": "SOC : si l’IA prend le boulot des L1, qui forme les futurs analystes seniors ?",
+"link": "https://www.lemagit.fr/dessin/SOC-si-lIA-prend-le-boulot-des-L1-qui-forme-les-futurs-analystes-seniors",
+"summary": "Des experts en cybersécurité alertent : éliminer les postes d’analyste junior dans les centres opérationnels de sécurité risque de conduire à un déficit de compétences.",
+"source": "LeMagIT",
+"date": "2026-12-18T04:25:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-23T14:24:40+00:00",
+"official": false,
+"lang": "fr"
 },
 {
 "id": "c8b59580434ea80b",

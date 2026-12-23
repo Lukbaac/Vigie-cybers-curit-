@@ -15,7 +15,7 @@
 "name": "LINC (CNIL)",
 "ok": true,
 "items": 10,
-"new": 0
+"new": 2
 },
 {
 "name": "Commission européenne – Numérique",
@@ -31,8 +31,9 @@
 },
 {
 "name": "Sénat – Textes",
-"ok": false,
-"error": "<urlopen error [Errno 101] Network is unreachable>"
+"ok": true,
+"items": 67,
+"new": 1
 },
 {
 "name": "CERT-FR – Alertes",
@@ -98,7 +99,7 @@
 "name": "Le Quotidien du médecin",
 "ok": true,
 "items": 50,
-"new": 2
+"new": 0
 },
 {
 "name": "What's up Doc",
@@ -116,19 +117,19 @@
 "name": "Le Monde – Pixels",
 "ok": true,
 "items": 20,
-"new": 1
+"new": 0
 },
 {
 "name": "Next",
 "ok": true,
 "items": 50,
-"new": 1
+"new": 0
 },
 {
 "name": "LeMagIT",
 "ok": true,
 "items": 20,
-"new": 0
+"new": 1
 },
 {
 "name": "Silicon.fr",
@@ -187,13 +188,13 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 58,
+"items": 57,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 38,
+"items": 37,
 "new": 0
 },
 {
@@ -211,7 +212,7 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 21,
+"items": 20,
 "new": 0
 }
 ]
