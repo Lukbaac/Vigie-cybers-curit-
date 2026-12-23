@@ -1,5 +1,65 @@
 [
 {
+"id": "dd80871be8f27e20",
+"title": "Cyberattaques en série : derrière la flambée des fuites de données, des outils d’attaque par IA massivement utilisés",
+"link": "https://www.lemonde.fr/pixels/article/2026/12/23/cyberattaques-en-serie-derriere-la-flambee-des-fuites-de-donnees-des-outils-d-attaque-par-ia-massivement-utilises_6824871_4408996.html",
+"summary": "Ces dernières semaines, un nouveau type d’outil de piratage dopé à l’intelligence artificielle est arrivé dans les mains des pirates.",
+"source": "Le Monde – Pixels",
+"date": "2026-12-23T12:30:11+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-23T12:43:41+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "25af9b16250c6d74",
+"title": "Meta aurait partagé 90 To de livres piratés sur BitTorrent",
+"link": "https://next.ink/275292/meta-aurait-partage-90-to-de-livres-pirates-sur-bittorrent/",
+"summary": "Meta aurait eu le sens du partage sur BitTorrent. Pour récupérer les livres piratés nécessaires à l’entraînement de ses modèles d’IA, le groupe aurait envoyé quelque 90 To de données à d’autres internautes.",
+"source": "Next",
+"date": "2026-12-23T06:42:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-23T12:43:41+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "769d595465311154",
+"title": "Spécial bilan 2026 : la médecine et la santé publique",
+"link": "http://www.lequotidiendumedecin.fr/actu-medicale/special-bilan-2026-la-medecine-et-la-sante-publique",
+"summary": "Après de multiples rebondissements, la loi sur le droit à l'aide à mourir a été adoptée cet été, sans mettre fin aux inquiétudes.",
+"source": "Le Quotidien du médecin",
+"date": "2026-12-23T05:00:00+00:00",
+"topics": [
+"sante"
+],
+"natures": [],
+"added": "2026-12-23T12:43:41+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "a46f97a766db9172",
+"title": "Le bout du tunnel pour les deux lois sur la fin de vie",
+"link": "http://www.lequotidiendumedecin.fr/actu-medicale/le-bout-du-tunnel-pour-les-deux-lois-sur-la-fin-de-vie",
+"summary": "L’année 2026 a été marquée par le vote – unanime – de la loi sur l’accès aux soins palliatifs et celui – beaucoup plus disputé – de celle sur le droit à l'aide à mourir.",
+"source": "Le Quotidien du médecin",
+"date": "2026-12-23T05:00:00+00:00",
+"topics": [
+"sante"
+],
+"natures": [],
+"added": "2026-12-23T12:43:41+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "084bd074643d6dae",
 "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
 "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
@@ -1740,191 +1800,6 @@
 "natures": [],
 "added": "2026-12-16T16:19:58+00:00",
 "official": false,
-"lang": "fr"
-},
-{
-"id": "9116715980b8671a",
-"title": "SOC : si l’IA prend le boulot des L1, qui forme les futurs analystes seniors ?",
-"link": "https://www.lemagit.fr/actualites/366656012/SOC-si-lIA-prend-le-boulot-des-L1-qui-forme-les-futurs-analystes-senior",
-"summary": "Des experts en cybersécurité alertent : éliminer les postes d’analyste junior dans les centres opérationnels de sécurité risque de conduire à un déficit de compétences.",
-"source": "LeMagIT",
-"date": "2026-12-16T12:28:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-16T20:06:26+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "31c57dc072b38371",
-"title": "FantomApp fête son premier anniversaire : un an pour accompagner les jeunes à mieux protéger leur vie privée sur les réseaux sociaux",
-"link": "https://www.cnil.fr/fr/fantomapp-un-an-pour-accompagner-les-jeunes",
-"summary": "Lancée par la CNIL il y a un an, l’application FantomApp s’impose comme un outil pédagogique innovant pour sensibiliser les jeunes aux enjeux de la protection des données sur les réseaux sociaux.",
-"source": "CNIL",
-"date": "2026-12-16T12:00:00+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-16T16:19:58+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "61fecd7295552c7d",
-"title": "EDPB adopts opinion on processing of personal data about criminal offences and approves French DPA “GDPR processor” certification criteria as European data protection seal",
-"link": "https://www.edpb.europa.eu/news/edpb-adopts-opinion-on-processing-of-personal-data-about-criminal-offences-and-approves-french_en",
-"summary": "Brussels, 16 December – During its latest plenary, the EDPB has adopted an Opinion on Art.10 GDPR following an Art. 64(2) GDPR request to the Board by the Swedish Data Protection Authority (DPA).",
-"source": "CEPD (EDPB)",
-"date": "2026-12-16T12:00:00+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-16T16:19:58+00:00",
-"official": true,
-"lang": "en"
-},
-{
-"id": "b48415f750371084",
-"title": "AliExpress outlines corrective measures to terminate breaches of the Digital Services Act",
-"link": "https://digital-strategy.ec.europa.eu/en/news/aliexpress-outlines-corrective-measures-terminate-breaches-digital-services-act",
-"summary": "The European Commission has accepted AliExpress’ action plan to remedy its infringements of the Digital Services Act (DSA).",
-"source": "Commission européenne – Numérique",
-"date": "2026-12-16T12:00:00+00:00",
-"topics": [
-"numerique"
-],
-"natures": [],
-"added": "2026-12-16T16:19:58+00:00",
-"official": true,
-"lang": "en"
-},
-{
-"id": "65082d37fc36b43a",
-"title": "Guidelines on trusted flaggers under the Digital Services Act",
-"link": "https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act",
-"summary": "The guidelines on trusted flaggers under the Digital Services Act (DSA) support the effective functioning of the mechanism and reinforce its safeguards.",
-"source": "Commission européenne – Numérique",
-"date": "2026-12-16T10:25:00+00:00",
-"topics": [
-"numerique"
-],
-"natures": [
-"Doctrine"
-],
-"added": "2026-12-16T16:19:58+00:00",
-"official": true,
-"lang": "en"
-},
-{
-"id": "9b4f23d332935350",
-"title": "Apple Watch et écoute IA, pourquoi Apple freine sur l’enregistrement en réunion",
-"link": "https://www.zdnet.fr/actualites/une-apple-watch-qui-ecoute-vos-conversations-apple-reporte-le-lancement-de-ses-fonctionnalites-ia-510249.htm#xtor=RSS-1",
-"summary": "En écartant Siri Recap et Live Rewind de watchOS 27.3, Apple reconnaît les limites juridiques et techniques de l’écoute continue sur ses Apple Watch Series 12 et Ultra 4.",
-"source": "ZDNet France",
-"date": "2026-12-16T10:12:45+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-16T16:19:58+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "891017e4819a19f2",
-"title": "Frustré, un chercheur publie les détails d’une faille iOS qu’Apple n’a pas corrigée",
-"link": "https://next.ink/274201/frustre-un-chercheur-publie-les-details-dune-faille-ios-quapple-na-pas-corrigee/",
-"summary": "Un chercheur, agacé d’une trop longue attente suite à un signalement, a fini par publier les détails d’une faille de sécurité, ainsi que son code d’exploitation.",
-"source": "Next",
-"date": "2026-12-16T09:00:33+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-18T20:06:22+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "cebddd228adceee1",
-"title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-"link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-"summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday.",
-"source": "BleepingComputer",
-"date": "2026-12-16T08:29:14+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-16T16:19:58+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "2093a9041331024d",
-"title": "OpenAI demande à Washington de créer une agence fédérale pour encadrer les IA les plus puissantes",
-"link": "https://www.zdnet.fr/actualites/openai-demande-a-washington-de-creer-une-agence-federale-pour-encadrer-les-ia-les-plus-puissantes-510246.htm#xtor=RSS-1",
-"summary": "En proposant à Washington de créer un régulateur fédéral, OpenAI opère un virage stratégique qui rapproche paradoxalement les géants américains de la logique de l'AI Act européen, tout en dressant une barrière financière face aux acteurs open source.",
-"source": "ZDNet France",
-"date": "2026-12-16T07:47:25+00:00",
-"topics": [
-"numerique"
-],
-"natures": [],
-"added": "2026-12-16T07:47:25+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "81bb82c0154662d6",
-"title": "Floa : une fuite de données interne expose les IBAN de milliers de clients",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/floa-une-fuite-de-donnees-interne-expose-les-iban-de-milliers-de-clients",
-"summary": "Floa, filiale de BNP Paribas spécialisée dans le paiement fractionné, a confirmé le vol de données personnelles et bancaires de certains de ses clients.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-16T07:30:00+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-12-16T07:47:25+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "d1816d2f56962ad9",
-"title": "Conférence-séminaire de danah boyd à la CNIL - mercredi 13 janvier 2027",
-"link": "https://linc.cnil.fr/conference-seminaire-de-danah-boyd-la-cnil-mercredi-13-janvier-2027",
-"summary": "De la Fabrique à la protection des données lors d'un recensement, la chercheuse danah boyh sera à la CNIL le mercredi 13 janvier pour présenter et discuter son dernier ouvrage : La Fabrique des données.",
-"source": "LINC (CNIL)",
-"date": "2026-12-16T02:40:18+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-16T02:40:18+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "26f75b91b1605293",
-"title": "La fabrique des IA open source",
-"link": "https://linc.cnil.fr/la-fabrique-des-ia-open-source",
-"summary": "La récente levée de fonds de Mistral AI, largement mise en avant dans les médias français, rappelle que l’open source demeure un mode de production stratégique dans l’industrie de l’intelligence artificielle.",
-"source": "LINC (CNIL)",
-"date": "2026-12-16T02:40:18+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-16T02:40:18+00:00",
-"official": true,
 "lang": "fr"
 }
 ]
