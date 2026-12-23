@@ -1,5 +1,21 @@
 [
 {
+"id": "484bb73005ae6b9a",
+"title": "Des centaines de fuites de données en 2026, annus horribilis de la cybersécurité",
+"link": "https://next.ink/275357/des-centaines-de-fuites-de-donnees-en-2026-annus-horribilis-de-la-cybersecurite/",
+"summary": "En 2026, des centaines de services (au bas mot) ont été piratés et des centaines de millions de données personnelles dérobées.",
+"source": "Next",
+"date": "2026-12-23T17:05:08+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [],
+"added": "2026-12-23T17:40:19+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "d1816d2f56962ad9",
 "title": "Conférence-séminaire de danah boyd à la CNIL - mercredi 13 janvier 2027",
 "link": "https://linc.cnil.fr/conference-seminaire-de-danah-boyd-la-cnil-mercredi-13-janvier-2027",
@@ -1818,50 +1834,5 @@
 "added": "2026-12-16T20:06:26+00:00",
 "official": false,
 "lang": "en"
-},
-{
-"id": "beff3ad1c82a3019",
-"title": "Oracle corrige une faille critique vieille de 24 ans dans Oracle Database",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/oracle-corrige-une-faille-critique-vieille-de-24-ans-dans-oracle-database",
-"summary": "Présente dans Oracle Database depuis une version de 2002, la vulnérabilité Oracle24Shell permet d'exécuter du code à distance sans authentification.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-16T15:18:47+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-16T16:19:58+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "69feaeeb109fd5a5",
-"title": "Cdiscount victime d’un piratage ; les coordonnées bancaires des clients non compromises",
-"link": "https://www.lemonde.fr/pixels/article/2026/12/16/cdiscount-victime-d-un-piratage-les-coordonnees-bancaires-des-clients-non-compromises_6822218_4408996.html",
-"summary": "Il n’y a pas eu d’intrusion dans le système d’information de l’entreprise, mais les noms, prénoms, dates de naissance, adresses et mots de passe ont pu être récupérés, dit-elle.",
-"source": "Le Monde – Pixels",
-"date": "2026-12-16T15:11:42+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-16T16:19:58+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "2a54dcca2b8d4893",
-"title": "Un endocrinologue corse de 80 ans mis en examen pour des agressions sexuelles sur 34 patients",
-"link": "http://www.lequotidiendumedecin.fr/liberal-soins-de-ville/justice/un-endocrinologue-corse-de-80-ans-mis-en-examen-pour-des-agressions-sexuelles-sur-34-patients",
-"summary": "Signalé par l'Ordre des médecins, un endocrinologue exerçant en Corse est poursuivi pour des agressions sexuelles présumées sur au moins 34 patients, dont deux mineures.",
-"source": "Le Quotidien du médecin",
-"date": "2026-12-16T14:30:18+00:00",
-"topics": [
-"sante"
-],
-"natures": [],
-"added": "2026-12-16T16:19:58+00:00",
-"official": false,
-"lang": "fr"
 }
 ]
