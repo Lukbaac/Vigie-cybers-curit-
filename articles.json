@@ -1,5 +1,20 @@
 [
 {
+"id": "bae3e44b676bdb16",
+"title": "Contrôle de l'honorabilité des médecins",
+"link": "https://www.conseil-national.medecin.fr/publications/communiques-presse/controle-lhonorabilite-medecins",
+"summary": "Contrôle de l'honorabilité des médecins : une avancée majeure pour la protection des patients\nEn adoptant le projet de loi relatif à la protection des enfants, le Parlement renforce le contrôle de l’honorabilité des professionnels de santé.",
+"source": "Conseil national de l'Ordre des médecins",
+"date": "2026-12-24T14:26:05+00:00",
+"topics": [
+"sante"
+],
+"natures": [],
+"added": "2026-12-24T14:26:05+00:00",
+"official": true,
+"lang": "fr"
+},
+{
 "id": "b4873d901f332e7e",
 "title": "SecNumCloud et C5 sont un « pis-aller » qui fragmente l’Europe, dit le Cigref",
 "link": "https://www.zdnet.fr/actualites/appel-de-paris-secnumcloud-et-c5-sont-un-pis-aller-qui-fragmente-leurope-dit-le-cigref-510920.htm#xtor=RSS-1",
@@ -646,6 +661,21 @@
 ],
 "natures": [],
 "added": "2026-12-22T12:59:20+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "1b0d940f5065d887",
+"title": "ShinyHunters : deux Français inculpés aux États-Unis",
+"link": "https://www.zataz.com/shinyhunters-deux-francais-inculpes-aux-etats-unis/",
+"summary": "ShinyHunters : deux Français inculpés aux États-Unis pour piratage, extorsion et exploitation de BreachForums.",
+"source": "ZATAZ",
+"date": "2026-12-21T21:46:33+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-24T14:26:05+00:00",
 "official": false,
 "lang": "fr"
 },
@@ -1546,71 +1576,6 @@
 ],
 "natures": [],
 "added": "2026-12-17T19:59:24+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "35a1cc6f65c13536",
-"title": "Ardian : la société de gestion victime d’une cyberattaque, qualifiée d’« incident majeur »",
-"link": "https://www.lemonde.fr/pixels/article/2026/12/17/ardian-la-societe-de-gestion-victime-d-une-cyberattaque-qualifiee-d-incident-majeur_6822552_4408996.html",
-"summary": "Le géant français de l’investissement auprès d’une clientèle de grands institutionnels financiers annonce avoir été victime d’une cyberattaque, assurant que l’entreprise avait « immédiatement pris les mesures nécessaires pour gérer cet incident ».",
-"source": "Le Monde – Pixels",
-"date": "2026-12-17T14:01:04+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-17T16:59:53+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "9c7e44635632ba4b",
-"title": "Vestiaire Collective : fuite de données d’anciens clients",
-"link": "https://www.zataz.com/vestiaire-collective-fuite-de-donnees-danciens-clients/",
-"summary": "Vestiaire Collective révèle une fuite de données touchant les données personnelles d’anciens utilisateurs. Cet article Vestiaire Collective : fuite de données d’anciens clients est apparu en premier sur ZATAZ.COM .",
-"source": "ZATAZ",
-"date": "2026-12-17T13:34:28+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-12-17T13:49:33+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "6183de788c54d1c2",
-"title": "TikTok fined $2 bilion in Europe over addictive design",
-"link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
-"summary": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being.",
-"source": "BleepingComputer",
-"date": "2026-12-17T13:24:48+00:00",
-"topics": [
-"numerique"
-],
-"natures": [
-"Sanction"
-],
-"added": "2026-12-17T13:49:33+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "1ec0c251869934dd",
-"title": "I-Tracing mise sur l'IA agentique pour accélérer la qualification des vulnérabilités critiques",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/i-tracing-mise-sur-l-ia-agentique-pour-accelerer-la-qualification-des-vulnerabilites-critiques",
-"summary": "Avec Agentic VOC, I-Tracing développe un service de qualification des vulnérabilités reposant sur des agents IA.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-17T13:15:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-17T13:49:33+00:00",
 "official": false,
 "lang": "fr"
 }
