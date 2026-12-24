@@ -1,5 +1,53 @@
 [
 {
+"id": "3481967a6c4034c3",
+"title": "MaQuestionMedicale : une fuite de données revendiquée",
+"link": "https://www.zataz.com/maquestionmedicale-une-fuite-de-donnees-revendiquee/",
+"summary": "MaQuestionMedicale : un pirate revendique une fuite concernant 158 463 personnes et des pharmacies. Cet article MaQuestionMedicale : une fuite de données revendiquée est apparu en premier sur ZATAZ.COM .",
+"source": "ZATAZ",
+"date": "2026-12-24T16:33:58+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-24T17:29:23+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "17551d4ac7473434",
+"title": "Maty : près de deux millions de personnes ciblées par une fuite présumée",
+"link": "https://www.zataz.com/maty-pres-de-deux-millions-de-personnes-ciblees-par-une-fuite-presumee/",
+"summary": "Un pirate revendique la vente de près de deux millions de fiches personnelles attribuées au bijoutier Maty. Cet article Maty : près de deux millions de personnes ciblées par une fuite présumée est apparu en premier sur ZATAZ.COM .",
+"source": "ZATAZ",
+"date": "2026-12-24T16:12:01+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-24T17:29:23+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "54468cc51f163739",
+"title": "BNP Paribas Factor suspend son portail après la détection d'opérations inhabituelles",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/bnp-paribas-factor-suspend-son-portail-apres-la-detection-d-operations-inhabituelles",
+"summary": "La filiale de BNP Paribas spécialisée dans l'affacturage a suspendu l'accès à son portail de gestion des opérations par mesure de précaution.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-24T15:21:41+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-24T17:29:23+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "bae3e44b676bdb16",
 "title": "Contrôle de l'honorabilité des médecins",
 "link": "https://www.conseil-national.medecin.fr/publications/communiques-presse/controle-lhonorabilite-medecins",
@@ -57,6 +105,23 @@
 "natures": [],
 "added": "2026-12-24T12:49:33+00:00",
 "official": false,
+"lang": "fr"
+},
+{
+"id": "e0e3921e467ff565",
+"title": "Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
+"summary": "Le 24 décembre 2026, l'éditeur PaperCut a publié une annonce anticipée d'une mise à jour de sécurité importante des produits PaperCut NG et MF, planifiée le 29 décembre 2026.",
+"source": "CERT-FR – Alertes",
+"date": "2026-12-24T00:00:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [
+"Alerte"
+],
+"added": "2026-12-24T17:29:23+00:00",
+"official": true,
 "lang": "fr"
 },
 {
@@ -1483,96 +1548,6 @@
 "date": "2026-12-17T18:00:00+00:00",
 "topics": [
 "rgpd"
-],
-"natures": [],
-"added": "2026-12-17T19:59:24+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "440450d67fc55c59",
-"title": "Newsletter de décembre 2026",
-"link": "https://www.conseil-national.medecin.fr/publications/newsletter/newsletter-decembre-2026",
-"summary": "Newsletter du Conseil national de l'Ordre des médecins de décembre 2026. Le Parlement a voté, le 17 décembre, le projet de loi relatif à la protection des enfants.",
-"source": "Conseil national de l'Ordre des médecins",
-"date": "2026-12-17T16:59:53+00:00",
-"topics": [
-"sante"
-],
-"natures": [],
-"added": "2026-12-17T16:59:53+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "86842ec31aa92fe1",
-"title": "Peut-on être licencié pour avoir utilisé ChatGPT ou une autre IA au travail ? Par Louis-Marie Longin, Avocat.",
-"link": "https://www.village-justice.com/articles/peut-etre-licencie-pour-avoir-utilise-chatgpt-une-autre-travail,60697.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
-"summary": "L'utilisation de ChatGPT au travail peut-il mener au licenciement ? Six cas pratiques, sanctions, charte IA, RGPD et données clients, preuves et recours.",
-"source": "Village de la Justice",
-"date": "2026-12-17T16:59:53+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-17T16:59:53+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "17f864a0e6ab4733",
-"title": "PHP corrige cinq failles critiques dans ses versions 8.2 à 8.6",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-corrige-cinq-failles-critiques-dans-ses-versions-8-2-a-8-6",
-"summary": "L'équipe de développement de PHP a publié ce 17 décembre les correctifs de sécurité annoncés la veille. Parmi les vulnérabilités corrigées, plusieurs peuvent conduire à l'exécution de code à distance ou à des injections SQL.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-17T16:53:48+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-17T16:59:53+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "b56575d16a18ef92",
-"title": "NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la Députée Marie-Agnès Poussier-Winsback",
-"link": "https://www.zataz.com/nis2-victimes-cyberattaques/",
-"summary": "NIS 2, cyberattaques et fuites de données : Marie-Agnès Poussier-Winsback répond aux questions de ZATAZ. Cet article NIS 2 : ce qui va changer pour les victimes de cyberattaques.",
-"source": "ZATAZ",
-"date": "2026-12-17T16:28:19+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-17T16:59:53+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "8172d18743d387c4",
-"title": "Pare-feu Cisco : le CERT-FR alerte sur une vulnérabilité critique activement exploitée",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/pare-feu-cisco-le-cert-fr-alerte-sur-une-vulnerabilite-critique-activement-exploitee",
-"summary": "L'Agence nationale de la sécurité des systèmes d'information (Anssi) a publié, ce 17 décembre, une alerte concernant les pare-feu Cisco Secure Firewall ASA et FTD.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-17T16:11:48+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-17T16:59:53+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "d7e5f9e72ae77fc8",
-"title": "Ce que l’IA change dans le métier d’expert en cybersécurité",
-"link": "https://www.zataz.com/expert-cybersecurite-intelligence-artificielle/",
-"summary": "L'intelligence artificielle transforme le métier d'expert en cybersécurité, ses outils, ses missions et ses compétences.",
-"source": "ZATAZ",
-"date": "2026-12-17T15:00:09+00:00",
-"topics": [
-"cyber"
 ],
 "natures": [],
 "added": "2026-12-17T19:59:24+00:00",
