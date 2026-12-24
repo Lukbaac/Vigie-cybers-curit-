@@ -1,5 +1,50 @@
 [
 {
+"id": "b4873d901f332e7e",
+"title": "SecNumCloud et C5 sont un « pis-aller » qui fragmente l’Europe, dit le Cigref",
+"link": "https://www.zdnet.fr/actualites/appel-de-paris-secnumcloud-et-c5-sont-un-pis-aller-qui-fragmente-leurope-dit-le-cigref-510920.htm#xtor=RSS-1",
+"summary": "L’association désigne l’IA appliquée à la cyberdéfense comme première priorité d’achat commun, mais refuse de jouer le rôle de centrale d’achat et appelle à remplacer les qualifications cloud nationales par un schéma européen unique.",
+"source": "ZDNet France",
+"date": "2026-12-24T10:12:37+00:00",
+"topics": [
+"numerique"
+],
+"natures": [],
+"added": "2026-12-24T12:49:33+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "3d6942c3264864a0",
+"title": "ZD Tech : Avec OpenAI GPT 6.3 Astra, vos documents déchiquetés ne sont plus en sécurité",
+"link": "https://www.zdnet.fr/actualites/zd-tech-avec-openai-gpt-6-3-astra-vos-documents-dechiquetes-ne-sont-plus-en-securite-510791.htm#xtor=RSS-1",
+"summary": "En 20 minutes, un étudiant de Stanford a reconstitué 90 % de documents déchiquetés de l'affaire Epstein grâce à GPT 6.3 Astra d'OpenAI.",
+"source": "ZDNet France",
+"date": "2026-12-24T08:12:46+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-24T12:49:33+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "276ba8048c9cd2f9",
+"title": "Comment les cybercriminels délèguent leurs attaques à des agents IA",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/comment-les-cybercriminels-deleguent-leurs-attaques-a-des-agents-ia",
+"summary": "En cinq jours, un attaquant a sollicité plus de 17 000 fois deux modèles de langage pour cibler des établissements financiers.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-24T08:00:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-24T12:49:33+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "32a326985973d245",
 "title": "Australian agencies pause online services over holidays to thwart hackers",
 "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
@@ -1567,333 +1612,6 @@
 "natures": [],
 "added": "2026-12-17T13:49:33+00:00",
 "official": false,
-"lang": "fr"
-},
-{
-"id": "95923b1d07821311",
-"title": "Batterie de nouveaux LLM chez Google, dont Gemini Titanium pour la cybersécurité",
-"link": "https://next.ink/274414/batterie-de-nouveaux-llm-chez-google-dont-gemini-titanium-pour-la-cybersecurite/",
-"summary": "Google vient de lancer plusieurs nouveaux modèles, tous spécialisés. L’annonce principale est Titanium, qui permet à l’entreprise de venir jouer sur le terrain des LLM spécialisés dans la cybersécurité, à la manière de Fable/Mythos chez Anthropic et GPT-6 Cyber chez OpenAI.",
-"source": "Next",
-"date": "2026-12-17T12:47:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-17T13:49:33+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "d5e13d5782d64e39",
-"title": "Une faille critique dans les pare-feux Cisco activement exploitée",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/une-faille-critique-dans-les-pare-feux-cisco-activement-exploitee",
-"summary": "Cisco alerte sur l'exploitation active d'une vulnérabilité critique dans ses pare-feux Secure Firewall ASA et FTD.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-17T12:30:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-17T13:49:33+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "d38ef773975dc9b6",
-"title": "Microsoft: Users may need to reinstall Windows to fix update failures",
-"link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-"summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update.",
-"source": "BleepingComputer",
-"date": "2026-12-17T12:21:42+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-17T13:49:33+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "31e8ae7055777135",
-"title": "Bruxelles inflige 1,9 milliard d’euros d’amende à TikTok, l’entreprise conteste",
-"link": "https://next.ink/274443/bruxelles-inflige-19-milliard-deuros-damende-a-tiktok-lentreprise-conteste/",
-"summary": "La Commission européenne a annoncé jeudi avoir infligé une amende de 1,91 milliard d’euros pour infraction au règlement sur les services numériques (DSA).",
-"source": "Next",
-"date": "2026-12-17T12:16:16+00:00",
-"topics": [
-"numerique"
-],
-"natures": [
-"Sanction"
-],
-"added": "2026-12-17T13:49:33+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "5e089cdce295b9fa",
-"title": "IA : quatre États américains veulent suspendre le développement des modèles jugés à haut risque",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-quatre-etats-americains-veulent-suspendre-le-developpement-des-modeles-juges-a-haut-risque",
-"summary": "Le Kentucky, le Nouveau-Mexique, le New Hampshire et le Rhode Island ont engagé des poursuites contre neuf entreprises spécialisées dans l'IA, dont OpenAI, Google, Meta et Anthropic.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-17T12:08:37+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-17T13:49:33+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "ca4f915074c45bbe",
-"title": "Ordre du jour de la séance plénière du 17 décembre 2026",
-"link": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-17-decembre-2026",
-"summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 17 décembre 2026 à 9 h 30 avec l’ordre du jour suivant :",
-"source": "CNIL",
-"date": "2026-12-17T12:00:00+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-17T13:49:33+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "44a352ae61c91cbb",
-"title": "Polish DPA fines courier company EUR 2 728 232 for GDPR breach",
-"link": "https://www.edpb.europa.eu/news/polish-dpa-fines-courier-company-eur-2-728-232-for-gdpr-breach_en",
-"summary": "The Polish Data Protection Authority (DPA) initiated administrative proceedings ex officio, following an inspection conducted at the company's registered office.",
-"source": "CEPD (EDPB)",
-"date": "2026-12-17T12:00:00+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-17T19:59:24+00:00",
-"official": true,
-"lang": "en"
-},
-{
-"id": "96c4d7e8e7d9ffaa",
-"title": "Polish DPA fines housing community EUR 1 155 for failing to notify data breach",
-"link": "https://www.edpb.europa.eu/news/polish-dpa-fines-housing-community-eur-1-155-for-failing-to-notify-data-breach_en",
-"summary": "Background information Date of final decision: 07/04/2026 National case Controller: Housing community Legal Reference: Article 33 (Notification of a personal data breach to the supervisory authority) Decision: Administrative fine Keywords: Controller/processor, Fines Summary of the Decision Origin of the case The case…",
-"source": "CEPD (EDPB)",
-"date": "2026-12-17T12:00:00+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-12-17T19:59:24+00:00",
-"official": true,
-"lang": "en"
-},
-{
-"id": "3aff55d69abf1acb",
-"title": "Polish DPA fines food delivery platform Glovo EUR 1 404 000",
-"link": "https://www.edpb.europa.eu/news/polish-dpa-fines-food-delivery-platform-glovo-eur-1-404-000_en",
-"summary": "Background information Date of final decision: 19/02/2026 National case Controller: Restaurant Partner Polska Ltd.",
-"source": "CEPD (EDPB)",
-"date": "2026-12-17T12:00:00+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-17T19:59:24+00:00",
-"official": true,
-"lang": "en"
-},
-{
-"id": "521b8c35691d6642",
-"title": "Polish DPA fines Lumus Foundation EUR 5 220 for breach notification and DPO failures",
-"link": "https://www.edpb.europa.eu/news/polish-dpa-fines-lumus-foundation-eur-5-220-for-breach-notification-and-dpo-failures_en",
-"summary": "Background information Date of final decision: 10/02/2026 National case Controller: Lumus Foundation Legal references: Article 33 (Notification of a personal data breach to the supervisory authority), Article 34 (Communication of a personal data breach to the data subject), Article 37 (Designation of the data…",
-"source": "CEPD (EDPB)",
-"date": "2026-12-17T12:00:00+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-12-17T19:59:24+00:00",
-"official": true,
-"lang": "en"
-},
-{
-"id": "bae3e44b676bdb16",
-"title": "Contrôle de l'honorabilité des médecins",
-"link": "https://www.conseil-national.medecin.fr/publications/communiques-presse/controle-lhonorabilite-medecins",
-"summary": "Contrôle de l'honorabilité des médecins : une avancée majeure pour la protection des patients\nEn adoptant le projet de loi relatif à la protection des enfants, le Parlement renforce le contrôle de l’honorabilité des professionnels de santé.",
-"source": "Conseil national de l'Ordre des médecins",
-"date": "2026-12-17T11:56:42+00:00",
-"topics": [
-"sante"
-],
-"natures": [],
-"added": "2026-12-17T11:56:42+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "bb2af624734b4c88",
-"title": "PHP prépare de nouveaux correctifs pour des failles critiques",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-prepare-de-nouveaux-correctifs-pour-des-failles-critiques",
-"summary": "Après les alertes d'octobre et de novembre, l'équipe de sécurité de PHP s'apprête à publier de nouveaux correctifs ce jeudi 17 décembre.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-17T10:55:11+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-17T11:56:42+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "915d3434b32d1884",
-"title": "Action de groupe en matière de données personnelles",
-"link": "https://www.lexing.law/avocats/action-de-groupe-en-matiere-de-donnees-personnelles/2026/12/17/?utm_source=rss&utm_medium=rss&utm_campaign=action-de-groupe-en-matiere-de-donnees-personnelles",
-"summary": "À l’occasion de la conférence Lexing du 16 décembre 2026 consacrée à l’action de groupe en matière de données personnelles, Virginie Bensoussan-Brulé est revenue sur les évolutions du cadre juridique, les conditions de mise en œuvre de ces actions et les stratégies de prévention et de défense à adopter.",
-"source": "Lexing Alain Bensoussan",
-"date": "2026-12-17T10:48:47+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-17T11:56:42+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "252c51205216767d",
-"title": "OpenAI, Google, Meta… La course à l’intelligence artificielle menacée d’un coup d’arrêt aux États-Unis",
-"link": "https://www.zdnet.fr/actualites/openai-google-meta-la-course-a-lintelligence-artificielle-menacee-dun-coup-darret-aux-etats-unis-510369.htm#xtor=RSS-1",
-"summary": "Plusieurs géants de l’intelligence artificielle sont poursuivis en justice pour leurs pratiques en matière de sécurité.",
-"source": "ZDNet France",
-"date": "2026-12-17T10:12:23+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-17T11:56:42+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "94b0f5e33b2f4b61",
-"title": "New GhostBroker Android malware uses 133 exploits to root devices",
-"link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
-"summary": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices.",
-"source": "BleepingComputer",
-"date": "2026-12-17T10:00:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-17T11:56:42+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "73177fb2b28341a9",
-"title": "OPINION. « La CNIL épingle la DGFIP : authentification faible, postes non maîtrisés, privilèges excessifs, détection ratée »",
-"link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOa3Y2aVZFLWVYWlVsUmdWcFprc2JLc0had2lUM2ZQR05TM0luODdWem5wbEVENzR2T190WmFNekg4OF93c0NjS3MyNmlmdlI1MzB1TGZyY0FjVF83Z3dXcWFtcWxndWl0SDlFMGd0bXc2Q1dhbkZsQ1lEV0VURklkcjdfc1FsZ1BDaGVHSEdyUkJnS1d3U0ZyOFg2VjJBbE9ObGFNUEdOVC1feDA0eU91SGZqTDBveFo1NnRaLXo5RGx0eFVjODRFYXN4ZEpWdExqSnpXdEd5bS1BanhNMzRCc0VWeGFWVUxJUkNNdWE3dEpCNHg4a2dWUWpCakg?oc=5",
-"summary": "",
-"source": "La Tribune",
-"date": "2026-12-17T07:55:01+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-17T11:56:42+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "568b32081cbc021d",
-"title": "NemesIIS : un ver automatise les attaques contre les serveurs Microsoft IIS",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nemesiis-un-ver-automatise-les-attaques-contre-les-serveurs-microsoft-iis",
-"summary": "La vulnérabilité critique NemesIIS est désormais exploitée par un ver informatique capable de se propager de manière autonome.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-17T07:15:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-17T11:56:42+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "7e13b21ea4972ec8",
-"title": "Anthropic, OpenAI et Meta mettent au jour un réseau de recrutement militaire russe exploitant l'IA",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-openai-et-meta-mettent-au-jour-un-reseau-de-recrutement-militaire-russe-exploitant-l-ia",
-"summary": "Une société informatique basée à Moscou aurait détourné plusieurs outils d'IA générative pour recruter des ressortissants étrangers destinés à combattre en Ukraine.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-17T07:00:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-17T11:56:42+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "25817a02b56c0938",
-"title": "US Justice Department confirms cyberattack amid AI hacking wave",
-"link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-"summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability.",
-"source": "BleepingComputer",
-"date": "2026-12-17T01:34:34+00:00",
-"topics": [
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-12-17T11:56:42+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "2e02405169c04eaa",
-"title": "Vulnérabilité dans Cisco ASA et FTD (17 décembre 2026)",
-"link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/",
-"summary": "Le 16 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131524. Celle-ci se trouve dans le serveur Web du VPN de Secure Firewall Adaptive Security Appliance (ASA) et de Secure Firewall Threat Defense (FTD).",
-"source": "CERT-FR – Alertes",
-"date": "2026-12-17T00:00:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [
-"Alerte"
-],
-"added": "2026-12-17T16:59:53+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "a1a1f392d3eaef1c",
-"title": "Evolution des publications vulnérabilités du CERT FR (17 décembre 2026)",
-"link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-053/",
-"summary": "Depuis plus de 26 ans, le CERT-FR publie sur son site des avis de sécurité, alertes et bulletins d’actualité destinés à informer des vulnérabilités affectant des logiciels utilisés par ses bénéficiaires.",
-"source": "CERT-FR – Actualités",
-"date": "2026-12-17T00:00:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-17T16:59:53+00:00",
-"official": true,
 "lang": "fr"
 }
 ]
