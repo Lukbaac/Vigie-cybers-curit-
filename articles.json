@@ -1,5 +1,20 @@
 [
 {
+"id": "87194862eb34cdd6",
+"title": "iPhone ou iPad de vos proches sous iOS 27 : activez cette fonction anti-arnaques cachée avant de repartir des fêtes",
+"link": "https://www.zdnet.fr/pratique/iphone-ou-ipad-de-vos-proches-sous-ios-27-activez-cette-fonction-anti-arnaques-cachee-avant-de-repartir-des-fetes-509650.htm#xtor=RSS-1",
+"summary": "Entre les faux SMS de livraison de colis de Noël, les arnaques au faux conseiller bancaire et les tentatives de piratage qui explosent pendant les fêtes de fin d'année, les smartphones de vos parents ou grands-parents sont en première ligne.",
+"source": "ZDNet France",
+"date": "2026-12-25T02:12:36+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-25T14:19:59+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "696cb3bbdef53a08",
 "title": "Sécurité pratique : utilisateurs des clés de sécurité YubiKey, vérifiez un point précis !",
 "link": "https://www.zdnet.fr/pratique/securite-pratique-utilisateurs-des-cles-de-securite-yubikey-verifiez-un-point-precis-510980.htm#xtor=RSS-1",
@@ -1285,83 +1300,6 @@
 "natures": [],
 "added": "2026-12-18T16:33:26+00:00",
 "official": false,
-"lang": "fr"
-},
-{
-"id": "6823f4e70395f78c",
-"title": "Arrêts de travail, solidarité territoriale, taxe lapin… ce que le PLFSS 2027 prévoit finalement pour la médecine de ville",
-"link": "http://www.lequotidiendumedecin.fr/liberal-soins-de-ville/arrets-de-travail-solidarite-territoriale-taxe-lapin-ce-que-le-plfss-2027-prevoit-finalement-pour-la",
-"summary": "Après avoir multiplié les recours au 49.3, Sébastien Lecornu a pu sauver le dernier budget de la Sécurité sociale de l'ère Macron de la censure, grâce notamment au choix du Rassemblement national de ne pas faire tomber le gouvernement.",
-"source": "Le Quotidien du médecin",
-"date": "2026-12-18T13:52:26+00:00",
-"topics": [
-"sante"
-],
-"natures": [
-"Texte"
-],
-"added": "2026-12-18T20:06:22+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "573ddfc4d5a0dd51",
-"title": "Régulation numérique : Meta débouté par la justice britannique face à Ofcom",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/regulation-numerique-meta-deboute-par-la-justice-britannique-face-a-ofcom",
-"summary": "Le groupe de Mark Zuckerberg a perdu son recours devant la Haute Cour de Londres contre Ofcom, le régulateur britannique des médias et des télécommunications.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-18T13:34:46+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-18T16:33:26+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "687df5bb18594cce",
-"title": "Prenez date ! 8 juin 2027 : 6e Journée de recherche sur la vie privée",
-"link": "https://linc.cnil.fr/prenez-date-8-juin-2027-6e-journee-de-recherche-sur-la-vie-privee",
-"summary": "La sixième édition du Privacy Research Day aura lieu le 8 juin 2027. Dans quelques semaines, la CNIL publiera un appel à communication invitant la communauté scientifique internationale à présenter ses travaux sur le thème de la protection de la vie privée et des données personnelles.",
-"source": "LINC (CNIL)",
-"date": "2026-12-18T13:25:45+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-18T13:25:45+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "ec87db216ebde29d",
-"title": "[Privacy Research Day 2026] Retours sur les ateliers",
-"link": "https://linc.cnil.fr/privacy-research-day-2026-retours-sur-les-ateliers",
-"summary": "Comme lors des éditions précédentes, la journée suivant le Privacy Research Day est l’occasion de présenter les activités de la CNIL et d’échanger avec les intervenants de la conférence lors d’une série d’ateliers.",
-"source": "LINC (CNIL)",
-"date": "2026-12-18T13:25:45+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-18T13:25:45+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "3961b2b8fcc97b53",
-"title": "[Privacy Research Day 2026] Retour sur la conférence",
-"link": "https://linc.cnil.fr/privacy-research-day-2026-retour-sur-la-conference",
-"summary": "La CNIL a organisé la 5ème édition de sa journée de recherche sur la protection de la vie privée le 24 juin 2026.",
-"source": "LINC (CNIL)",
-"date": "2026-12-18T13:25:45+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-18T13:25:45+00:00",
-"official": true,
 "lang": "fr"
 }
 ]
