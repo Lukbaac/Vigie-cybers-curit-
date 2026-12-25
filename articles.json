@@ -1,5 +1,20 @@
 [
 {
+"id": "696cb3bbdef53a08",
+"title": "Sécurité pratique : utilisateurs des clés de sécurité YubiKey, vérifiez un point précis !",
+"link": "https://www.zdnet.fr/pratique/securite-pratique-utilisateurs-des-cles-de-securite-yubikey-verifiez-un-point-precis-510980.htm#xtor=RSS-1",
+"summary": "Les produits de cette marque sont une excellente solution de protection contre le phishing. Mais saviez-vous que leur micrologiciel ne peut pas être mis à jour ?",
+"source": "ZDNet France",
+"date": "2026-12-25T01:12:07+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-25T12:39:56+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "440450d67fc55c59",
 "title": "Newsletter de décembre 2026",
 "link": "https://www.conseil-national.medecin.fr/publications/newsletter/newsletter-decembre-2026",
@@ -1345,209 +1360,6 @@
 "rgpd"
 ],
 "natures": [],
-"added": "2026-12-18T13:25:45+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "b3e22a3f5f81386e",
-"title": "Face aux progrès de l'IA, l'Anssi recommande de renforcer la cryptographie RSA et ECC",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/face-aux-progres-de-l-ia-l-anssi-recommande-de-renforcer-la-cryptographie-rsa-et-ecc",
-"summary": "Les progrès de la cryptanalyse assistée par intelligence artificielle conduisent l'Anssi à revoir ses recommandations.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-18T12:03:45+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-18T13:25:45+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "06b66d76e2448413",
-"title": "Actualité du CEPD : avis sur les données d’infractions pénales et approbation des critères de certification « sous-traitant » de la CNIL",
-"link": "https://www.cnil.fr/fr/cepd-avis-donnees-infractions-penales",
-"summary": "Les 15 et 16 décembre 2026, le Comité européen de la protection des données (CEPD) a adopté un avis sur l’article 10 du RGPD à la suite d’une demande adressée au CEPD par l’autorité suédoise et a approuvé les critères de certification « sous-traitant » élaborés par la CNIL en tant que label européen de protection des…",
-"source": "CNIL",
-"date": "2026-12-18T12:00:00+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-18T13:25:45+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "9de8ff2611777296",
-"title": "Revoir le webinaire - La procédure de sanction simplifiée",
-"link": "https://www.cnil.fr/fr/webinaire-sanction-simplifiee",
-"summary": "La CNIL vous propose de décrypter un sujet ou une actualité en lien avec la protection des données à travers une série de webinaires.",
-"source": "CNIL",
-"date": "2026-12-18T12:00:00+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [
-"Sanction"
-],
-"added": "2026-12-18T16:33:26+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "4b15f1f7fddb014d",
-"title": "End of year message from EDPB Chair Anu Talus",
-"link": "https://www.edpb.europa.eu/news/end-of-year-message-from-edpb-chair-anu-talus_en",
-"summary": "When I look back on the year that has just gone by, the first thing that comes to mind is how the interplay between digital innovation and fundamental rights has grown ever more critical.",
-"source": "CEPD (EDPB)",
-"date": "2026-12-18T11:38:49+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-18T11:38:49+00:00",
-"official": true,
-"lang": "en"
-},
-{
-"id": "80a28dc27bac785b",
-"title": "Présidentielle 2027, le phishing vise les candidats comme lors des MacronLeaks",
-"link": "https://www.zdnet.fr/actualites/presidentielle-2027-le-phishing-vise-les-candidats-comme-lors-des-macronleaks-510465.htm#xtor=RSS-1",
-"summary": "Au moins quatre équipes de campagne ont été visées par un faux questionnaire usurpant l'identité de journalistes de Libération.",
-"source": "ZDNet France",
-"date": "2026-12-18T11:12:31+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-18T11:38:49+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "395bf144447e3e70",
-"title": "Quelle est la finalité du droit d'accès aux données personnelles prévu par l'article 15 du RGPD ? La résistance de la Cour d'appel de Paris. Par Florence Bitan, Avocat.",
-"link": "https://www.village-justice.com/articles/avis-aux-entreprises-aux-salaries-aux-passionnes-interpretation-rgpd-resistance,60722.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
-"summary": "Dans son arrêt du 3 décembre 2026 (CA Paris, pôle 6 ch. 2, 3 décembre 2026, RG n° 26/02613), la Cour d'appel de Paris limite le droit d'accès prévu par l'article 15 du RGPD en jugeant qu'il ne permet pas à un salarié de réclamer l'intégralité de sa messagerie professionnelle pour préparer un contentieux.",
-"source": "Village de la Justice",
-"date": "2026-12-18T11:00:00+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [
-"Jurisprudence"
-],
-"added": "2026-12-18T11:38:49+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "f23de44869f1aeda",
-"title": "Deloitte data breach exposed info of nearly 390,000 employees",
-"link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-"summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack.",
-"source": "BleepingComputer",
-"date": "2026-12-18T10:20:40+00:00",
-"topics": [
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-12-21T15:56:37+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "2b015a6c456ff464",
-"title": "Cormeilles-en-Parisis : Majin diffuse 225 979 documents",
-"link": "https://www.zataz.com/cormeilles-en-parisis-majin-diffuse-225-979-documents/",
-"summary": "Cyberattaque à Cormeilles-en-Parisis : Majin revendique la diffusion de 225 979 documents dérobés à la mairie.",
-"source": "ZATAZ",
-"date": "2026-12-18T10:06:09+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-18T11:38:49+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "d188e5713effe4b4",
-"title": "1Password links November security breach to fake job interview",
-"link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-"summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview.",
-"source": "BleepingComputer",
-"date": "2026-12-18T08:13:51+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-18T11:38:49+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "3ebec68c9ba04701",
-"title": "SOC : si l’IA prend le boulot des L1, qui forme les futurs analystes seniors ?",
-"link": "https://www.lemagit.fr/dessin/SOC-si-lIA-prend-le-boulot-des-L1-qui-forme-les-futurs-analystes-seniors",
-"summary": "Des experts en cybersécurité alertent : éliminer les postes d’analyste junior dans les centres opérationnels de sécurité risque de conduire à un déficit de compétences.",
-"source": "LeMagIT",
-"date": "2026-12-18T04:25:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-23T14:24:40+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "c8b59580434ea80b",
-"title": "Google Discover disparaît des lanceurs Android tiers : bug ou fermeture assumée ?",
-"link": "https://www.zdnet.fr/actualites/google-discover-disparait-des-lanceurs-android-tiers-bug-ou-fermeture-assumee-510553.htm#xtor=RSS-1",
-"summary": "Lawnchair, Smart Launcher, Nova et Hyperion n'affichent plus le flux d'actualités de Google depuis la dernière mise à jour de l'application.",
-"source": "ZDNet France",
-"date": "2026-12-18T04:12:20+00:00",
-"topics": [
-"numerique"
-],
-"natures": [],
-"added": "2026-12-18T16:33:26+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "8996eb33e937e4a3",
-"title": "IA dans l'espace : pourquoi le vrai défi n'est pas le calcul, mais le transfert de données",
-"link": "https://www.zdnet.fr/actualites/ia-dans-lespace-pourquoi-le-vrai-defi-nest-pas-le-calcul-mais-le-transfert-de-donnees-510524.htm#xtor=RSS-1",
-"summary": "Liaisons laser, réseaux photoniques et IA en périphérie : face à l'explosion du trafic satellitaire (230 pétaoctets par jour d'ici 2033), les acteurs de la tech et du spatial cherchent à dépasser les limites des liaisons radio.",
-"source": "ZDNet France",
-"date": "2026-12-18T01:12:10+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-18T13:25:45+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "9573f03c572541f1",
-"title": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
-"link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
-"summary": "Objet : Vulnérabilité dans Sonicwall Secure Mobile Access 1000\nUne gestion de version détaillée se trouve à la fin de ce document.",
-"source": "CERT-FR – Alertes",
-"date": "2026-12-18T00:00:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [
-"Alerte"
-],
 "added": "2026-12-18T13:25:45+00:00",
 "official": true,
 "lang": "fr"
