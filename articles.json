@@ -1,5 +1,81 @@
 [
 {
+"id": "687df5bb18594cce",
+"title": "Prenez date ! 8 juin 2027 : 6e Journée de recherche sur la vie privée",
+"link": "https://linc.cnil.fr/prenez-date-8-juin-2027-6e-journee-de-recherche-sur-la-vie-privee",
+"summary": "La sixième édition du Privacy Research Day aura lieu le 8 juin 2027. Dans quelques semaines, la CNIL publiera un appel à communication invitant la communauté scientifique internationale à présenter ses travaux sur le thème de la protection de la vie privée et des données personnelles.",
+"source": "LINC (CNIL)",
+"date": "2026-12-25T17:26:29+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-25T17:26:29+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "ec87db216ebde29d",
+"title": "[Privacy Research Day 2026] Retours sur les ateliers",
+"link": "https://linc.cnil.fr/privacy-research-day-2026-retours-sur-les-ateliers",
+"summary": "Comme lors des éditions précédentes, la journée suivant le Privacy Research Day est l’occasion de présenter les activités de la CNIL et d’échanger avec les intervenants de la conférence lors d’une série d’ateliers.",
+"source": "LINC (CNIL)",
+"date": "2026-12-25T17:26:29+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-25T17:26:29+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "3961b2b8fcc97b53",
+"title": "[Privacy Research Day 2026] Retour sur la conférence",
+"link": "https://linc.cnil.fr/privacy-research-day-2026-retour-sur-la-conference",
+"summary": "La CNIL a organisé la 5ème édition de sa journée de recherche sur la protection de la vie privée le 24 juin 2026.",
+"source": "LINC (CNIL)",
+"date": "2026-12-25T17:26:29+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-25T17:26:29+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "179c2b692d23d073",
+"title": "Cyberattaques en série à Noël, de la place Beauvau à Suez et TotalEnergies",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies",
+"summary": "Deux enquêtes judiciaires ouvertes après des attaques contre un système du ministère de l'Intérieur et le télépaiement des amendes, au moins 24 portails clients suspendus chez Suez, des données personnelles touchées à Lyon, à Dijon et à l'aéroport de Nice.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-25T15:27:38+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [],
+"added": "2026-12-25T17:26:29+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "4a3ad37d1c0fc8ac",
+"title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+"link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+"summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root.",
+"source": "BleepingComputer",
+"date": "2026-12-25T15:21:32+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-25T17:26:29+00:00",
+"official": false,
+"lang": "en"
+},
+{
 "id": "87194862eb34cdd6",
 "title": "iPhone ou iPad de vos proches sous iOS 27 : activez cette fonction anti-arnaques cachée avant de repartir des fêtes",
 "link": "https://www.zdnet.fr/pratique/iphone-ou-ipad-de-vos-proches-sous-ios-27-activez-cette-fonction-anti-arnaques-cachee-avant-de-repartir-des-fetes-509650.htm#xtor=RSS-1",
@@ -120,6 +196,21 @@
 "natures": [],
 "added": "2026-12-24T14:26:05+00:00",
 "official": true,
+"lang": "fr"
+},
+{
+"id": "8e11e36ab419f7c5",
+"title": "Pays-Bas : la justice interdit à Meta de vendre ses lunettes connectées",
+"link": "https://next.ink/275629/pays-bas-la-justice-interdit-a-meta-de-vendre-ses-lunettes-connectees/",
+"summary": "La justice néerlandaise a remis à Meta un cadeau empoisonné en cette veille de Noël : l’interdiction de vendre ses lunettes connectées.",
+"source": "Next",
+"date": "2026-12-24T14:03:27+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-25T17:26:29+00:00",
+"official": false,
 "lang": "fr"
 },
 {
@@ -245,6 +336,23 @@
 "Fuite de données"
 ],
 "added": "2026-12-23T20:54:52+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "921d0fa83eacbd3d",
+"title": "Tout juste votée, la taxe lapin déjà sur la sellette ?",
+"link": "http://www.lequotidiendumedecin.fr/liberal-soins-de-ville/tout-juste-votee-la-taxe-lapin-deja-sur-la-sellette",
+"summary": "Lundi 21 décembre, trois recours contestant plusieurs articles du PLFSS 2027 ont été déposés par les élus devant le Conseil constitutionnel.",
+"source": "Le Quotidien du médecin",
+"date": "2026-12-23T14:39:19+00:00",
+"topics": [
+"sante"
+],
+"natures": [
+"Texte"
+],
+"added": "2026-12-25T17:26:29+00:00",
 "official": false,
 "lang": "fr"
 },
@@ -805,6 +913,23 @@
 "lang": "fr"
 },
 {
+"id": "86f5103ce9372abf",
+"title": "PLFSS 2027 : peu convaincus par la copie, les syndicats médicaux libéraux appellent à changer de braquet",
+"link": "http://www.lequotidiendumedecin.fr/liberal-soins-de-ville/plfss-2027-peu-convaincus-par-la-copie-les-syndicats-medicaux-liberaux-appellent-changer-de-braquet",
+"summary": "Le texte définitif du PLFSS 2027 a été adopté par les députés vendredi 18 décembre. Pour autant le montant de l'Ondam (+ 2,2 %) et surtout et celui du sous-ondam pour les soins de ville (+ 1,2 %) par rapport à l'an passé ne convainquent guère les syndicats libéraux.",
+"source": "Le Quotidien du médecin",
+"date": "2026-12-21T17:20:39+00:00",
+"topics": [
+"sante"
+],
+"natures": [
+"Texte"
+],
+"added": "2026-12-25T17:26:29+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "5b34141287386e8b",
 "title": "Le PDG de Microsoft alerte sur le coût croissant de la cybersécurité face à l'IA",
 "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/le-pdg-de-microsoft-alerte-sur-le-cout-croissant-de-la-cybersecurite-face-a-l-ia",
@@ -1254,51 +1379,6 @@
 ],
 "natures": [],
 "added": "2026-12-20T11:13:38+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "d15c21767a3592b5",
-"title": "Médecins n°107",
-"link": "https://www.conseil-national.medecin.fr/publications/bulletins-lordre-medecins/medecins-ndeg107",
-"summary": "Bulletin de l'Ordre des médecins de novembre-décembre 2026",
-"source": "Conseil national de l'Ordre des médecins",
-"date": "2026-12-18T16:33:26+00:00",
-"topics": [
-"sante"
-],
-"natures": [],
-"added": "2026-12-18T16:33:26+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "cc9936743c45cacc",
-"title": "Nvidia renforce la surveillance des utilisateurs de ses puces chez les fournisseurs cloud",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-renforce-la-surveillance-des-utilisateurs-de-ses-puces-chez-les-fournisseurs-cloud",
-"summary": "Nvidia demande aux fournisseurs de cloud spécialisés dans l'IA de mieux contrôler l'identité des entreprises qui utilisent leurs infrastructures, y compris les clients de leurs propres clients.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-18T15:54:19+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-18T16:33:26+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "43ff92f678e2a88c",
-"title": "☕️ Le magazine Newsweek attaque en justice OpenAI pour violation du copyright",
-"link": "https://next.ink/brief-article/le-magazine-newsweek-attaque-en-justice-openai-pour-violation-du-copyright/",
-"summary": "Encore une action en justice contre OpenAI concernant la violation du copyright. De nombreuses plaintes (ici, là ou encore ici) ont déjà été déposées contre diverses entreprises d’IA générative.",
-"source": "Next",
-"date": "2026-12-18T15:22:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-18T16:33:26+00:00",
 "official": false,
 "lang": "fr"
 }
