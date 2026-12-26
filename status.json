@@ -25,13 +25,15 @@
 },
 {
 "name": "Arcom",
-"ok": false,
-"error": "<urlopen error timed out>"
+"ok": true,
+"items": 10,
+"new": 0
 },
 {
 "name": "Sénat – Textes",
-"ok": false,
-"error": "<urlopen error [Errno 101] Network is unreachable>"
+"ok": true,
+"items": 61,
+"new": 0
 },
 {
 "name": "CERT-FR – Alertes",
@@ -89,8 +91,9 @@
 },
 {
 "name": "France Assos Santé",
-"ok": false,
-"error": "<urlopen error timed out>"
+"ok": true,
+"items": 10,
+"new": 0
 },
 {
 "name": "Le Quotidien du médecin",
@@ -100,8 +103,9 @@
 },
 {
 "name": "What's up Doc",
-"ok": false,
-"error": "<urlopen error timed out>"
+"ok": true,
+"items": 10,
+"new": 0
 },
 {
 "name": "Egora",
@@ -166,7 +170,7 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 72,
+"items": 73,
 "new": 0
 },
 {
@@ -184,7 +188,7 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 54,
+"items": 55,
 "new": 0
 },
 {
@@ -202,13 +206,13 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 56,
+"items": 55,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 19,
+"items": 18,
 "new": 0
 }
 ]
