@@ -1363,38 +1363,5 @@
 "added": "2026-12-19T15:38:56+00:00",
 "official": false,
 "lang": "fr"
-},
-{
-"id": "7dff5ca5493fbc2d",
-"title": "Banque alimentaire : une fuite de données revendiquée",
-"link": "https://www.zataz.com/banque-alimentaire-pirate/",
-"summary": "Une fuite présumée expose des données personnelles et sociales attribuées aux bénéficiaires de la Banque alimentaire.",
-"source": "ZATAZ",
-"date": "2026-12-19T11:42:24+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-12-19T15:38:56+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "0d17c5bb237e30e2",
-"title": "Piratage au Crédit mutuel Arkéa, 220 millions d'euros volés sur cinq mois",
-"link": "https://www.zdnet.fr/actualites/piratage-au-credit-mutuel-arkea-220-millions-deuros-voles-sur-cinq-mois-510588.htm#xtor=RSS-1",
-"summary": "Neuf personnes ont été mises en examen après la cyberattaque visant le Crédit mutuel Arkéa. L'enquête judiciaire révèle un préjudice de 220 millions d'euros blanchis vers la crypto Monero, plus du double de la première estimation, et une faille exploitée pendant cinq mois avant le signalement de ZachXBT.",
-"source": "ZDNet France",
-"date": "2026-12-19T11:12:50+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-20T11:13:38+00:00",
-"official": false,
-"lang": "fr"
 }
 ]
