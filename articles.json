@@ -1,5 +1,21 @@
 [
 {
+"id": "b4957b4ebbaf0b16",
+"title": "40c3 - Sources and Materials",
+"link": "https://noyb.eu/en/40c3-sources-and-materials",
+"summary": "GDPR Policy On 27 December 2026 our chairperson, Max Schrems, has given an update on the GDPR elements of the Digital Omnibus at the CCC's 40c3 conference.",
+"source": "noyb",
+"date": "2026-12-27T11:00:00+00:00",
+"topics": [
+"rgpd",
+"numerique"
+],
+"natures": [],
+"added": "2026-12-27T12:08:52+00:00",
+"official": false,
+"lang": "en"
+},
+{
 "id": "d15c21767a3592b5",
 "title": "Médecins n°107",
 "link": "https://www.conseil-national.medecin.fr/publications/bulletins-lordre-medecins/medecins-ndeg107",
@@ -1254,54 +1270,6 @@
 "natures": [],
 "added": "2026-12-20T12:54:24+00:00",
 "official": true,
-"lang": "fr"
-},
-{
-"id": "733975974f0b1f02",
-"title": "Toyota France : 15 000 données B2B revendiquées par un pirate",
-"link": "https://www.zataz.com/toyota-france-15-000-donnees-b2b-revendiquees-par-un-pirate/",
-"summary": "Toyota France visé par une revendication de fuite de 15 000 données personnelles, commerciales et transactionnelles.",
-"source": "ZATAZ",
-"date": "2026-12-20T09:19:00+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [],
-"added": "2026-12-20T11:13:38+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "5550b3b9b87f3dce",
-"title": "Fuites de données : la NBA et la LNB dans le viseur",
-"link": "https://www.zataz.com/fuites-de-donnees-la-nba-et-la-lnb-dans-le-viseur/",
-"summary": "NBA et LNB : des pirates revendiquent des documents confidentiels du basketball professionnel. Cet article Fuites de données : la NBA et la LNB dans le viseur est apparu en premier sur ZATAZ.COM .",
-"source": "ZATAZ",
-"date": "2026-12-20T08:54:02+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-20T11:13:38+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "8163aad165fbcf3a",
-"title": "Collectivités : un guide pratique du numérique pour les élus",
-"link": "https://www.zdnet.fr/blogs/l-esprit-libre/collectivites-un-guide-pratique-du-numerique-pour-les-elus-510605.htm#xtor=RSS-1",
-"summary": "L’ANCT publie un guide du numérique sur l’amélioration du service public, la simplification des démarches, la cybersécurité, l’inclusion numérique ou encore l’IA.",
-"source": "ZDNet France",
-"date": "2026-12-20T05:12:26+00:00",
-"topics": [
-"cyber"
-],
-"natures": [
-"Doctrine"
-],
-"added": "2026-12-20T15:54:11+00:00",
-"official": false,
 "lang": "fr"
 }
 ]
