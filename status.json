@@ -63,7 +63,7 @@
 "name": "noyb",
 "ok": true,
 "items": 297,
-"new": 1
+"new": 0
 },
 {
 "name": "Lexing Alain Bensoussan",
@@ -163,21 +163,13 @@
 },
 {
 "name": "Google Actualités",
-"ok": true,
-"items": 100,
-"new": 0
+"ok": false,
+"error": "HTTP Error 429: Too Many Requests"
 },
 {
 "name": "Google Actualités",
-"ok": true,
-"items": 78,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 100,
-"new": 0
+"ok": false,
+"error": "HTTP Error 429: Too Many Requests"
 },
 {
 "name": "Google Actualités",
@@ -187,14 +179,18 @@
 },
 {
 "name": "Google Actualités",
-"ok": true,
-"items": 57,
-"new": 0
+"ok": false,
+"error": "HTTP Error 429: Too Many Requests"
+},
+{
+"name": "Google Actualités",
+"ok": false,
+"error": "HTTP Error 429: Too Many Requests"
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 33,
+"items": 34,
 "new": 0
 },
 {
@@ -211,8 +207,7 @@
 },
 {
 "name": "Google Actualités",
-"ok": true,
-"items": 18,
-"new": 0
+"ok": false,
+"error": "HTTP Error 429: Too Many Requests"
 }
 ]
