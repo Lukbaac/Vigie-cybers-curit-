@@ -15,7 +15,7 @@
 "name": "LINC (CNIL)",
 "ok": true,
 "items": 10,
-"new": 1
+"new": 0
 },
 {
 "name": "Commission européenne – Numérique",
@@ -25,13 +25,15 @@
 },
 {
 "name": "Arcom",
-"ok": false,
-"error": "<urlopen error timed out>"
+"ok": true,
+"items": 10,
+"new": 0
 },
 {
 "name": "Sénat – Textes",
-"ok": false,
-"error": "<urlopen error [Errno 101] Network is unreachable>"
+"ok": true,
+"items": 59,
+"new": 0
 },
 {
 "name": "CERT-FR – Alertes",
@@ -89,19 +91,20 @@
 },
 {
 "name": "France Assos Santé",
-"ok": false,
-"error": "<urlopen error timed out>"
-},
-{
-"name": "Le Quotidien du médecin",
 "ok": true,
-"items": 50,
+"items": 10,
 "new": 0
 },
 {
-"name": "What's up Doc",
+"name": "Le Quotidien du médecin",
 "ok": false,
-"error": "<urlopen error timed out>"
+"error": "<urlopen error [Errno 104] Connection reset by peer>"
+},
+{
+"name": "What's up Doc",
+"ok": true,
+"items": 10,
+"new": 0
 },
 {
 "name": "Egora",
@@ -155,51 +158,60 @@
 "name": "BleepingComputer",
 "ok": true,
 "items": 15,
-"new": 1
+"new": 0
 },
 {
 "name": "Google Actualités",
-"ok": false,
-"error": "HTTP Error 503: Service Unavailable"
+"ok": true,
+"items": 100,
+"new": 0
 },
 {
 "name": "Google Actualités",
-"ok": false,
-"error": "HTTP Error 503: Service Unavailable"
+"ok": true,
+"items": 78,
+"new": 0
 },
 {
 "name": "Google Actualités",
-"ok": false,
-"error": "HTTP Error 503: Service Unavailable"
+"ok": true,
+"items": 100,
+"new": 0
 },
 {
 "name": "Google Actualités",
-"ok": false,
-"error": "HTTP Error 503: Service Unavailable"
+"ok": true,
+"items": 100,
+"new": 0
 },
 {
 "name": "Google Actualités",
-"ok": false,
-"error": "HTTP Error 503: Service Unavailable"
+"ok": true,
+"items": 60,
+"new": 0
 },
 {
 "name": "Google Actualités",
-"ok": false,
-"error": "HTTP Error 503: Service Unavailable"
+"ok": true,
+"items": 29,
+"new": 0
 },
 {
 "name": "Google Actualités",
-"ok": false,
-"error": "HTTP Error 503: Service Unavailable"
+"ok": true,
+"items": 0,
+"new": 0
 },
 {
 "name": "Google Actualités",
-"ok": false,
-"error": "HTTP Error 503: Service Unavailable"
+"ok": true,
+"items": 50,
+"new": 0
 },
 {
 "name": "Google Actualités",
-"ok": false,
-"error": "HTTP Error 503: Service Unavailable"
+"ok": true,
+"items": 19,
+"new": 0
 }
 ]
