@@ -25,15 +25,13 @@
 },
 {
 "name": "Arcom",
-"ok": true,
-"items": 10,
-"new": 0
+"ok": false,
+"error": "<urlopen error timed out>"
 },
 {
 "name": "Sénat – Textes",
-"ok": true,
-"items": 59,
-"new": 0
+"ok": false,
+"error": "<urlopen error [Errno 101] Network is unreachable>"
 },
 {
 "name": "CERT-FR – Alertes",
@@ -97,14 +95,14 @@
 },
 {
 "name": "Le Quotidien du médecin",
-"ok": false,
-"error": "<urlopen error [Errno 104] Connection reset by peer>"
+"ok": true,
+"items": 50,
+"new": 0
 },
 {
 "name": "What's up Doc",
-"ok": true,
-"items": 10,
-"new": 0
+"ok": false,
+"error": "<urlopen error timed out>"
 },
 {
 "name": "Egora",
@@ -187,13 +185,13 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 60,
+"items": 58,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 29,
+"items": 31,
 "new": 0
 },
 {
@@ -205,13 +203,13 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 50,
+"items": 51,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 19,
+"items": 21,
 "new": 0
 }
 ]
