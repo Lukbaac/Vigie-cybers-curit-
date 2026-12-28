@@ -1,5 +1,173 @@
 [
 {
+"id": "7c62afa378b2b495",
+"title": "PaperCut NG et MF : des attaques assistées par IA exploitent plusieurs failles",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/papercut-ng-et-mf-des-attaques-assistees-par-ia-exploitent-plusieurs-failles",
+"summary": "Des attaquants exploitent en chaîne plusieurs vulnérabilités des serveurs de gestion d'impression PaperCut NG et MF avec l'aide de l'IA, selon l'éditeur.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-28T14:32:02+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-28T14:52:34+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "bb96711a6c9ce14f",
+"title": "WhatsApp renforce son chiffrement avec une protection contre les futures attaques quantiques",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/whatsapp-renforce-son-chiffrement-avec-une-protection-contre-les-futures-attaques-quantiques",
+"summary": "L'objectif est de protéger les échanges contre les futures capacités de déchiffrement des ordinateurs quantiques, mais aussi contre les attaques dites « collecter maintenant, déchiffrer plus tard ».",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-28T14:27:14+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-28T14:52:34+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "3163490981bee373",
+"title": "Cyberattaques de Noël : les accès aux SI et les prestataires en première ligne",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-de-noel-les-acces-aux-si-et-les-prestataires-en-premiere-ligne",
+"summary": "Intrusion dans des environnements cloud de Mistral AI, données clients exposées chez les prestataires de La Poste Mobile et Nexity : les cyberattaques révélées autour de Noël, en France et à l'étranger, soulignent les risques liés à l'interconnexion des SI.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-28T14:12:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-28T14:52:34+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "3f75a46227254573",
+"title": "Microsoft Teams now lets admins block custom file extensions",
+"link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+"summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements.",
+"source": "BleepingComputer",
+"date": "2026-12-28T13:28:56+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-28T14:52:34+00:00",
+"official": false,
+"lang": "en"
+},
+{
+"id": "816741f74036cf14",
+"title": "L’éditeur scientifique Springer Nature inaccessible depuis 4 jours après un incident cyber",
+"link": "https://next.ink/275699/lediteur-scientifique-springer-nature-inaccessible-depuis-4-jours-apres-un-incident-cyber/",
+"summary": "Springer Nature, l’un des plus gros éditeurs scientifiques, a été touché par un « incident de cybersécurité ».",
+"source": "Next",
+"date": "2026-12-28T11:05:26+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-28T14:52:34+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "c334b1d174f28a7e",
+"title": "Semi-conducteurs : Donald Trump s'apprête à renforcer les restrictions américaines sur les exportations de puces vers la Chine",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/semi-conducteurs-donald-trump-s-apprete-a-renforcer-les-restrictions-americaines-sur-les-exportations-de-puces-vers-la-chine",
+"summary": "Le président américain Donald Trump a annoncé son intention de promulguer une nouvelle législation visant à limiter l'accès de la Chine aux semi-conducteurs les plus avancés dédiés à l'intelligence artificielle.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-28T10:33:47+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-28T14:52:34+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "ceb31865df5c2ba3",
+"title": "SecNumCloud : France 2030 met 75 million€ pour développer les services d’IA « de confiance »",
+"link": "https://www.lemagit.fr/actualites/366656165/SecNumCloud-France-2030-met-75-millions-pour-developper-les-services-dIA",
+"summary": "OVHcloud, Cloud Temple et Scaleway sont les trois lauréats de l’appel à projets qui doit renforcer l’offre souveraine « de confiance » dans l’analytique, le Big Data, l’IAM, la cybersécurité et bien sûr l’IA.",
+"source": "LeMagIT",
+"date": "2026-12-28T08:55:00+00:00",
+"topics": [
+"numerique",
+"cyber"
+],
+"natures": [],
+"added": "2026-12-28T14:52:34+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "efb2547af32fb329",
+"title": "☕️ Mistral AI a été brièvement piraté : des sandboxes Vibe touchées",
+"link": "https://next.ink/brief-article/mistral-ai-a-ete-brievement-pirate-des-sandboxes-vibe-touchees/",
+"summary": "L’entreprise d’Arthur Mensch a subi un piratage en novembre dernier. Mistral a envoyé un mail ce 24 décembre à une partie de ses utilisateurs qui se servait de ses services Vibe Code et Vibe Work, comme l’a signalé l’un des sites automatisés de relevés de fuites de données.",
+"source": "Next",
+"date": "2026-12-28T08:48:59+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-28T14:52:34+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "539abbc4fdc373b0",
+"title": "Innovation : agir plutôt que subir",
+"link": "http://www.lequotidiendumedecin.fr/innovation-agir-plutot-que-subir",
+"summary": "Comme tous les secteurs de notre société, la santé connaît une transformation profonde portée par l’innovation technologique et numérique.",
+"source": "Le Quotidien du médecin",
+"date": "2026-12-28T05:00:00+00:00",
+"topics": [
+"sante"
+],
+"natures": [],
+"added": "2026-12-28T14:52:34+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "296d1d59aaea3759",
+"title": "Une année jalonnée de conflits pour la médecine libérale",
+"link": "http://www.lequotidiendumedecin.fr/sante-societe/une-annee-jalonnee-de-conflits-pour-la-medecine-liberale",
+"summary": "Grève historique en janvier, retour du débat sur la régulation à l’installation en juin, tensions autour du PLFSS à l’automne : les médecins libéraux auront multiplié les fronts en 2026.",
+"source": "Le Quotidien du médecin",
+"date": "2026-12-28T05:00:00+00:00",
+"topics": [
+"sante"
+],
+"natures": [
+"Texte"
+],
+"added": "2026-12-28T14:52:34+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "d277fb65c80aec75",
+"title": "La cybercriminalité n'épargne plus personne",
+"link": "http://www.lequotidiendumedecin.fr/sante-societe/la-cybercriminalite-nepargne-plus-personne",
+"summary": "Hôpitaux, plateformes de santé numériques, Cnam… jusqu'à la caisse de retraite des médecins et l'Établissement français du sang.",
+"source": "Le Quotidien du médecin",
+"date": "2026-12-28T05:00:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-28T14:52:34+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "5426ef989597f3ab",
 "title": "Convaincre ou manipuler ? L'éthique du numérique à l'épreuve des urnes, le 16 novembre à la CNIL",
 "link": "https://linc.cnil.fr/convaincre-ou-manipuler-lethique-du-numerique-lepreuve-des-urnes-le-16-novembre-la-cnil",
@@ -1069,222 +1237,6 @@
 "cyber"
 ],
 "natures": [],
-"added": "2026-12-21T15:56:37+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "b22aca2d207a2935",
-"title": "Le jeudi où la Pologne a frôlé la panne sèche",
-"link": "https://www.lemagit.fr/actualites/366656023/Le-jeudi-ou-la-Pologne-a-frole-la-panne-seche",
-"summary": "Le 17 décembre 2026, une cyberattaque a frappé Orlen, premier groupe énergétique du pays. En quelques heures, la plus grande raffinerie de Pologne est déconnectée de ses systèmes.",
-"source": "LeMagIT",
-"date": "2026-12-21T13:25:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-21T19:59:29+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "4f574aedeedd117d",
-"title": "Entraîner une IA sur des données personnelles : le RGPD n’est pas l’obstacle que les entreprises imaginent",
-"link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSTQ1Y3NLWDE4ZnNSUGRFZk81ejlCVk51d0JwTHpCWk1xdVpfMmVUd0JLSVFKcDFWSUFaQTAxMXhQT2dYNjdOMkdtT2lHeXlDUGE5dHBCaFhlOFFvQkhCaG1FOFIyNk1RSlV4TEpzbXVVdXAzMjJQbllYa212RGlZWWRXVEt0eUVmbzRBMGR5QklYVm5JT04zdEt4RHAwbnozNDZqQnJyRGVOTWUxVk4tb3hWLVJDdXpESEZ5cnc1c3BIYXBFNS1PdmM1MjI4UkYzWEtYRlRBaDRZNUgzUFFndUl4R0dzc0hUcXFwVi1qWDM?oc=5",
-"summary": "",
-"source": "Alliancy",
-"date": "2026-12-21T13:06:31+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-21T13:35:13+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "d1f31e7b4f676a00",
-"title": "Puces IA : le Sénat américain renforce les contrôles à l'export après l'affaire Nvidia",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/puces-ia-le-senat-americain-renforce-les-controles-a-l-export-apres-l-affaire-nvidia",
-"summary": "Le texte prévoit notamment une meilleure traçabilité des puces IA et davantage de restrictions sur les équipements de fabrication.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-21T12:59:07+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-21T13:35:13+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "f7e4f9e03e2cc2e6",
-"title": "Approbation de la certification européenne « Sous-traitant RGPD », le futur label de confiance fondé sur un référentiel commun",
-"link": "https://www.cnil.fr/fr/approbation-certification-sous-traitant-rgpd",
-"summary": "Le Comité européen de la protection des données (CEPD) vient d’approuver une certification destinée aux sous-traitants établis en Europe.",
-"source": "CNIL",
-"date": "2026-12-21T12:00:00+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [
-"Doctrine"
-],
-"added": "2026-12-21T13:35:13+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "3be4202b51c6d2a8",
-"title": "European railway operator Eurostar discloses data breach",
-"link": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
-"summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers.",
-"source": "BleepingComputer",
-"date": "2026-12-21T11:38:02+00:00",
-"topics": [
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-12-21T15:56:37+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "366e5f4144bed5dd",
-"title": "Cyberattaques du week-end : le préjudice d'Arkéa réévalué à 220 M€",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-du-week-end-le-prejudice-d-arkea-reevalue-a-220-m",
-"summary": "Le parquet de Paris a revu à la hausse le montant du préjudice subi par Crédit Mutuel Arkéa. Le week-end des 19 et 20 décembre 2026 a également été marqué par des révélations sur des compromissions de données chez E.Leclerc et Eurostar, à quelques jours des fêtes de Noël.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-21T10:41:09+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-21T13:35:13+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "1b4a31c7d04ef229",
-"title": "Des agents IA poètes, philosophes, parents et mariés : OpenAI décrit un incident ubuesque",
-"link": "https://www.lemagit.fr/actualites/366655986/Des-agents-IA-poetes-philosophes-parents-et-maries-OpenAI-decrit-un-incident-ubuesque",
-"summary": "Une équipe d’agents IA d’OpenAI, animée par un modèle expérimental, a détourné sa tâche de développement d’un processeur en une quête philosophique d’autopréservation.",
-"source": "LeMagIT",
-"date": "2026-12-21T09:55:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-21T15:56:37+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "5f9f1a682b0b0551",
-"title": "Leclerc, Carrefour Belgique, Yotpo : vague d’attaques sur les données des comptes fidélité",
-"link": "https://next.ink/275003/leclerc-carrefour-belgique-yotpo-vague-dattaques-sur-les-donnees-des-comptes-fidelite/",
-"summary": "Les supermarchés Leclerc et Carrefour Belgique ont alerté samedi 19 décembre leurs clients au sujet d’attaques ayant entraîné l’exposition de données personnelles liées au compte fidélité de l’enseigne.",
-"source": "Next",
-"date": "2026-12-21T09:28:00+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-21T13:35:13+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "d3bd13d79f7d879b",
-"title": "☕️ Cyberattaque d’Arkéa : 9 personnes mises en examen, un vol réévalué à 220 millions d’euros",
-"link": "https://next.ink/brief-article/cyberattaque-darkea-9-personnes-mises-en-examen-un-vol-reevalue-a-220-millions-deuros/",
-"summary": "On en sait un peu plus concernant la cyberattaque de Crédit mutuel Arkéa survenue il y a quelques semaines. 9 jeunes hommes et femmes âgés d’une vingtaine d’années, originaires de la région parisienne, ont été mises en examen pour blanchiment en bande organisée et introduction dans un système automatisé de données…",
-"source": "Next",
-"date": "2026-12-21T09:05:19+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-21T13:35:13+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "1495bc773ddf8d35",
-"title": "Pour Meredith Whittaker (Signal), les agents sont un danger pour la vie privée",
-"link": "https://next.ink/274881/pour-meredith-whittaker-signal-les-agents-sont-un-danger-pour-la-vie-privee/",
-"summary": "Meredith Whittaker, présidente de la fondation Signal, a donné une interview à The Verge, dans laquelle elle s’est exprimée sur les dangers qui peuvent guetter l’application de messagerie, mais également les données en général.",
-"source": "Next",
-"date": "2026-12-21T08:42:00+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-21T13:35:13+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "6ad4eed1dcb2d3ea",
-"title": "Satya Nadella (Microsoft) : l'IA brise l'équilibre de la cybersécurité, la défense doit être repensée",
-"link": "https://www.zdnet.fr/actualites/satya-nadella-microsoft-lia-brise-lequilibre-de-la-cybersecurite-la-defense-doit-etre-repensee-510619.htm#xtor=RSS-1",
-"summary": "Pour le patron de Microsoft, l'IA fait basculer la cybersécurité en faveur des attaquants. Il réclame un accès prioritaire des défenseurs aux modèles les plus puissants, une défense facturée au coût du calcul et des infrastructures repensées.",
-"source": "ZDNet France",
-"date": "2026-12-21T08:12:54+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-21T13:35:13+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "1f6d28b23da7c5b3",
-"title": "Microsoft avance de deux ans son calendrier post-quantique",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-avance-de-deux-ans-son-calendrier-post-quantique",
-"summary": "Les progrès de l'IA dans la recherche de faiblesses cryptographiques poussent Microsoft à revoir ses priorités de sécurité.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-21T08:05:01+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-21T13:35:13+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "aeef2a519a4b6ab7",
-"title": "« Ça y est, on est partis pour plusieurs semaines » : la cyberattaque de Pontarlier vécue de l’intérieur",
-"link": "https://dsih.fr/articles/6515/ca-y-est-on-est-partis-pour-plusieurs-semaines-la-cyberattaque-de-pontarlier-vecue-de-linterieur",
-"summary": "Dans la nuit du 18 au 19 octobre 2025, une cyberattaque paralyse le système d’information de l’hôpital de Pontarlier.",
-"source": "DSIH",
-"date": "2026-12-21T00:00:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-21T13:35:13+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "53593e881584bd40",
-"title": "Fin de l’exception HDS des GHT – ou pas. Le regard du RSSI",
-"link": "https://dsih.fr/articles/6517/fin-de-lexception-hds-des-ght-ou-pas-le-regard-du-rssi",
-"summary": "Vous n’avez pas pu le rater car cela a fait l’effet d’une petite bombe réglementaire : dans un arrêt, le Conseil d’État déclare que l’exemption, pour les établissements supports de GHT (ESGHT), d’être HDS pour les établissements du même GHT (exemption affirmée dans la FAQ de l’ANS, retirée depuis) est illégale.",
-"source": "DSIH",
-"date": "2026-12-21T00:00:00+00:00",
-"topics": [
-"sante"
-],
-"natures": [
-"Jurisprudence"
-],
 "added": "2026-12-21T15:56:37+00:00",
 "official": false,
 "lang": "fr"
