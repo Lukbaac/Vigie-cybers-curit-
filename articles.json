@@ -1,5 +1,50 @@
 [
 {
+"id": "9f189192657b580a",
+"title": "Mistral AI discloses breach, asks users to rotate credentials",
+"link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+"summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November.",
+"source": "BleepingComputer",
+"date": "2026-12-28T15:45:22+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-28T17:05:53+00:00",
+"official": false,
+"lang": "en"
+},
+{
+"id": "90f9ffd6b6044ea2",
+"title": "Anthropic removes Claude app system scanner after privacy backlash",
+"link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+"summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch.",
+"source": "BleepingComputer",
+"date": "2026-12-28T15:23:54+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-28T17:05:53+00:00",
+"official": false,
+"lang": "en"
+},
+{
+"id": "18cd40e8e78e5a93",
+"title": "XEFI visé par le groupe de hackers WASP, qui menace de publier des données",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/xefi-vise-par-le-groupe-de-hackers-wasp-qui-menace-de-publier-des-donnees",
+"summary": "Le prestataire informatique français XEFI fait l'objet d'une revendication de cyberattaque par un nouveau groupe cybercriminel baptisé WASP.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-28T15:18:04+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-28T17:05:53+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "7c62afa378b2b495",
 "title": "PaperCut NG et MF : des attaques assistées par IA exploitent plusieurs failles",
 "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/papercut-ng-et-mf-des-attaques-assistees-par-ia-exploitent-plusieurs-failles",
@@ -1174,70 +1219,6 @@
 "Texte"
 ],
 "added": "2026-12-25T17:26:29+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "5b34141287386e8b",
-"title": "Le PDG de Microsoft alerte sur le coût croissant de la cybersécurité face à l'IA",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/le-pdg-de-microsoft-alerte-sur-le-cout-croissant-de-la-cybersecurite-face-a-l-ia",
-"summary": "Le développement de l'IA facilite la découverte et l'exploitation des vulnérabilités informatiques, accélérant le rythme des cyberattaques.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-21T16:00:57+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-21T16:18:14+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "9f263e5cd38dfe45",
-"title": "Carte de presse : une fuite menace les journalistes",
-"link": "https://www.zataz.com/carte-de-presse-une-fuite-menace-les-journalistes/",
-"summary": "Fuite de données de la CCIJP : 156 242 personnes exposées et de nouveaux risques pour les journalistes français.",
-"source": "ZATAZ",
-"date": "2026-12-21T15:45:30+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-12-21T15:56:37+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "788cbf3ead470102",
-"title": "Fnac Darty victime d'une cyberattaque : les données personnelles de clients dérobées",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/fnac-darty-victime-d-une-cyberattaque-les-donnees-personnelles-de-clients-derobees",
-"summary": "Le distributeur a confirmé l'extraction de données personnelles à la suite de l'exploitation d'une faille applicative sur l'un de ses serveurs.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-21T15:31:28+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [],
-"added": "2026-12-21T15:56:37+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "783c47bd96b80cc5",
-"title": "Entre 10 et 15 % des PC de l’Éducation nationale reposent sur un OS Linux ou macOS",
-"link": "https://next.ink/275047/entre-10-et-15-des-pc-de-leducation-nationale-reposent-sur-un-os-linux-ou-macos/",
-"summary": "Un appel d’offres de solutions anti-malware et anti-spam du ministère de l’Éducation nationale révèle que les PC sous Windows ne représentent que 85 à 90 % de ses postes de travail.",
-"source": "Next",
-"date": "2026-12-21T15:12:19+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-21T15:56:37+00:00",
 "official": false,
 "lang": "fr"
 }
