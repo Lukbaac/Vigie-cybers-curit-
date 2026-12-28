@@ -41,7 +41,7 @@ Il faut iOS 16.4 ou plus récent. Tout reste gratuit.
 5. Ajoutez ce code dans le secret `PUSH_SUBSCRIPTIONS` (pour plusieurs iPhone, un code par ligne).
 6. Pour tester : **Run workflow** en cochant **Envoyer la notification maintenant**.
 
-GitHub peut parfois retarder de quelques minutes le déclenchement des notifications. Celle de 18 h ne part que s'il y a du nouveau depuis le matin. Le secret `PUSH_SUBSCRIPTIONS` doit être mis à jour si la notification cesse d'arriver après une réinstallation de l'application.
+GitHub lance souvent les tâches planifiées en retard. Pour que la notification du matin parte à 8 h (heure de Paris, été comme hiver), l'exécution démarre dans la nuit et attend l'heure : la voir « en cours » plusieurs heures dans **Actions** est normal. Celle de 18 h peut encore arriver en retard et ne part que s'il y a du nouveau depuis le matin. Le secret `PUSH_SUBSCRIPTIONS` doit être mis à jour si la notification cesse d'arriver après une réinstallation de l'application.
 
 ## Ajuster la veille
 

@@ -3,6 +3,7 @@
 
 Variables : VAPID_PRIVATE_KEY, PUSH_SUBSCRIPTIONS (un code d'abonnement par ligne), NOTIF_FORCE=1 pour envoyer tout de suite.
 Dépendance : pywebpush, installée par le workflow.
+« python send_push.py attendre » patiente jusqu'à 7 h 40 (Paris) sans rien envoyer, avant la collecte du matin.
 """
 import datetime as dt
 import json
@@ -18,7 +19,7 @@ PARIS = ZoneInfo("Europe/Paris")
 
 
 def send_time(now, last, count):
-    """Renvoie l'heure d'envoi, ou None s'il ne faut rien envoyer. Le workflow démarre vers H-15 pour absorber les retards de GitHub."""
+    """Renvoie l'heure d'envoi, ou None s'il ne faut rien envoyer. Le matin, le workflow démarre dans la nuit pour absorber les retards de GitHub ; le soir, vers H-15."""
     morning = now.hour < 13
     if last and last.date() == now.date() and (last.hour < 13) == morning:
         return None  # déjà envoyée
@@ -28,6 +29,11 @@ def send_time(now, last, count):
     if now < target - dt.timedelta(minutes=30):
         return None  # heure d'hiver ou d'été : l'autre exécution enverra la notification
     return target
+
+
+def wait_seconds(now):
+    """Secondes à patienter avant la collecte du matin (7 h 40) ; 0 si l'heure est passée."""
+    return max(0, (now.replace(hour=7, minute=40, second=0, microsecond=0) - now).total_seconds())
 
 
 def main():
@@ -71,4 +77,7 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    if sys.argv[1:] == ["attendre"]:
+        time.sleep(wait_seconds(dt.datetime.now(PARIS)))
+    else:
+        main()
