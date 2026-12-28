@@ -1,5 +1,35 @@
 [
 {
+"id": "3ed441e31391141c",
+"title": "Avantages Jeunes : 1,8 million de fiches revendiquées",
+"link": "https://www.zataz.com/avantages-jeunes-18-million-de-fiches-revendiquees/",
+"summary": "Avantages Jeunes : un pirate revendique 1,8 million de fiches contenant notamment des données de mineurs. Cet article Avantages Jeunes : 1,8 million de fiches revendiquées est apparu en premier sur ZATAZ.COM .",
+"source": "ZATAZ",
+"date": "2026-12-28T17:02:42+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-28T17:17:31+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "2ff4b01b1f6b0280",
+"title": "Coinbase piraté, 45 millions de données à vendre",
+"link": "https://www.zataz.com/coinbase-pirate-45-millions-de-donnees-a-vendre/",
+"summary": "Coinbase piraté à Noël. ZATAZ découvre la vente de 109 millions de données revendiquées de Coinbase et Binance.",
+"source": "ZATAZ",
+"date": "2026-12-28T15:58:04+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-28T17:17:31+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "9f189192657b580a",
 "title": "Mistral AI discloses breach, asks users to rotate credentials",
 "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
@@ -13,6 +43,24 @@
 "added": "2026-12-28T17:05:53+00:00",
 "official": false,
 "lang": "en"
+},
+{
+"id": "27ebff208722f2db",
+"title": "Cyberattaque : les aéroports de la Côte d’Azur touchés",
+"link": "https://www.zataz.com/cyberattaque-les-aeroports-de-la-cote-dazur-touches/",
+"summary": "Cyberattaque contre Isoskèle : Aéroports de la Côte d’Azur confirme une violation de données personnelles de clients.",
+"source": "ZATAZ",
+"date": "2026-12-28T15:28:00+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-28T17:17:31+00:00",
+"official": false,
+"lang": "fr"
 },
 {
 "id": "90f9ffd6b6044ea2",
@@ -503,6 +551,24 @@
 ],
 "natures": [],
 "added": "2026-12-25T17:26:29+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "c151d11f1c8c7a5e",
+"title": "Piratage de la commission de la carte de presse : l’homme suspecté d’avoir commis l’intrusion sera jugé, mais l’enquête se poursuit sur la diffusion des données volées",
+"link": "https://www.lemonde.fr/societe/article/2026/12/24/piratage-de-la-commission-de-la-carte-de-presse-l-homme-suspecte-du-piratage-sera-juge-mais-l-enquete-se-poursuit-sur-les-diffuseurs-des-donnees-volees_6825076_3224.html",
+"summary": "Au moins deux personnes sont suspectées d’avoir participé à la fuite de données de l’instance, rendue publique lundi 21 décembre.",
+"source": "Le Monde – Pixels",
+"date": "2026-12-24T11:23:45+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-28T17:17:31+00:00",
 "official": false,
 "lang": "fr"
 },
