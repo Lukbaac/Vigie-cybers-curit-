@@ -31,8 +31,9 @@
 },
 {
 "name": "Sénat – Textes",
-"ok": false,
-"error": "<urlopen error [Errno 101] Network is unreachable>"
+"ok": true,
+"items": 59,
+"new": 0
 },
 {
 "name": "CERT-FR – Alertes",
@@ -116,13 +117,13 @@
 "name": "Le Monde – Pixels",
 "ok": true,
 "items": 20,
-"new": 1
+"new": 0
 },
 {
 "name": "Next",
 "ok": true,
 "items": 50,
-"new": 0
+"new": 1
 },
 {
 "name": "LeMagIT",
@@ -152,7 +153,7 @@
 "name": "ZATAZ",
 "ok": true,
 "items": 10,
-"new": 3
+"new": 0
 },
 {
 "name": "BleepingComputer",
@@ -169,7 +170,7 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 73,
+"items": 74,
 "new": 0
 },
 {
@@ -187,13 +188,13 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 60,
+"items": 63,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 24,
+"items": 28,
 "new": 0
 },
 {
@@ -211,7 +212,7 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 20,
+"items": 21,
 "new": 0
 }
 ]

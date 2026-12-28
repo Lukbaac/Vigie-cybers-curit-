@@ -1,5 +1,23 @@
 [
 {
+"id": "ba0b23268f1601df",
+"title": "☕️ Nouvelle fuite de données à Bercy, cette fois au service de consultation du plan cadastral",
+"link": "https://next.ink/brief-article/nouvelle-fuite-de-donnees-a-bercy-cette-fois-au-service-de-consultation-du-plan-cadastral/",
+"summary": "Arrêtez nous si vous avez déjà lu ou entendu ça quelque part : le ministère de l’Économie a de nouveau été la cible d’une intrusion qui a débouché sur un vol de données, rapporte l’AFP (via Le Monde).",
+"source": "Next",
+"date": "2026-12-28T20:28:14+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-28T21:15:34+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "3ed441e31391141c",
 "title": "Avantages Jeunes : 1,8 million de fiches revendiquées",
 "link": "https://www.zataz.com/avantages-jeunes-18-million-de-fiches-revendiquees/",
@@ -1268,23 +1286,6 @@
 ],
 "natures": [],
 "added": "2026-12-24T14:26:05+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "86f5103ce9372abf",
-"title": "PLFSS 2027 : peu convaincus par la copie, les syndicats médicaux libéraux appellent à changer de braquet",
-"link": "http://www.lequotidiendumedecin.fr/liberal-soins-de-ville/plfss-2027-peu-convaincus-par-la-copie-les-syndicats-medicaux-liberaux-appellent-changer-de-braquet",
-"summary": "Le texte définitif du PLFSS 2027 a été adopté par les députés vendredi 18 décembre. Pour autant le montant de l'Ondam (+ 2,2 %) et surtout et celui du sous-ondam pour les soins de ville (+ 1,2 %) par rapport à l'an passé ne convainquent guère les syndicats libéraux.",
-"source": "Le Quotidien du médecin",
-"date": "2026-12-21T17:20:39+00:00",
-"topics": [
-"sante"
-],
-"natures": [
-"Texte"
-],
-"added": "2026-12-25T17:26:29+00:00",
 "official": false,
 "lang": "fr"
 }
