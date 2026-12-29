@@ -1,5 +1,38 @@
 [
 {
+"id": "26f6f61eeabcf99f",
+"title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+"link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+"summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication.",
+"source": "BleepingComputer",
+"date": "2026-12-29T19:17:32+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-29T21:56:03+00:00",
+"official": false,
+"lang": "en"
+},
+{
+"id": "f07f4e6338cdbafd",
+"title": "France Alumni victime d’un vol de données personnelles",
+"link": "https://www.zataz.com/france-alumni-victime-dun-vol-de-donnees-personnelles/",
+"summary": "France Alumni victime d’une cyberattaque : des données personnelles et des mots de passe ont été compromis. Cet article France Alumni victime d’un vol de données personnelles est apparu en premier sur ZATAZ.COM .",
+"source": "ZATAZ",
+"date": "2026-12-29T18:29:52+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-29T21:56:03+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "2faabebd9cf9a5f6",
 "title": "Procédure d'autorisation d'exercice des PADHUE (Liste B)",
 "link": "https://www.conseil-national.medecin.fr/publications/documentation/fiches-pratiques/procedure-dautorisation-dexercice-padhue-liste-0",
@@ -1264,39 +1297,6 @@
 ],
 "added": "2026-12-23T14:24:40+00:00",
 "official": true,
-"lang": "fr"
-},
-{
-"id": "084bd074643d6dae",
-"title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-"link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-"summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies.",
-"source": "BleepingComputer",
-"date": "2026-12-22T21:25:12+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-22T21:42:03+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "20bb4e57d1b4b848",
-"title": "La fuite de données visant les journalistes français confirme la vulnérabilité générale face aux cyberattaques",
-"link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZ2t3bTAzN2x5OC16aW1OQXFPdTBtNHNEY2hqQkQ2QXNHM0pSbUEwY1g1WGpYaUh0a2lXWHY0azZobEdoc1B6Sy1YRWR3TTVqT0htb09meW5WMGd1R0JOLWM0eXdtQWZGOW9tSl9DRWxqN2s0aHVwLVNZVkxndEI1TGxsOUQtVW93aEF6Q1h1RHo0LThSNUNtdTk2UTlVLU5tMFlxbXhpcUFVbVR3UWFwbkZJZ3pDaFZLQ3c3Wk5xTkY3MGx2c3o4dnkwcHpla3V2TWV6bGRmUHp4SmR6eXNYSjZLUnVjT0o2?oc=5",
-"summary": "",
-"source": "Mediapart",
-"date": "2026-12-22T19:22:06+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-12-22T21:03:05+00:00",
-"official": false,
 "lang": "fr"
 }
 ]
