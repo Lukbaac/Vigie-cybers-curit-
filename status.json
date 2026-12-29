@@ -123,7 +123,7 @@
 "name": "Next",
 "ok": true,
 "items": 50,
-"new": 1
+"new": 0
 },
 {
 "name": "LeMagIT",
@@ -188,13 +188,13 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 63,
+"items": 59,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 28,
+"items": 27,
 "new": 0
 },
 {
@@ -206,13 +206,13 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 47,
+"items": 48,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 21,
+"items": 20,
 "new": 0
 }
 ]
