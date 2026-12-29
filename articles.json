@@ -1,5 +1,144 @@
 [
 {
+"id": "2faabebd9cf9a5f6",
+"title": "Procédure d'autorisation d'exercice des PADHUE (Liste B)",
+"link": "https://www.conseil-national.medecin.fr/publications/documentation/fiches-pratiques/procedure-dautorisation-dexercice-padhue-liste-0",
+"summary": "Procédure d'autorisation d'exercice des praticiens à diplômes hors Union européenne (Liste B) - dispositions spécifiques aux médecins réfugiés.",
+"source": "Conseil national de l'Ordre des médecins",
+"date": "2026-12-29T18:25:54+00:00",
+"topics": [
+"sante"
+],
+"natures": [],
+"added": "2026-12-29T18:25:54+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "117275689a9956f3",
+"title": "Procédure d'autorisation d'exercice des PADHUE (Liste A)",
+"link": "https://www.conseil-national.medecin.fr/publications/documentation/fiches-pratiques/procedure-dautorisation-dexercice-padhue-liste",
+"summary": "Procédure d'autorisation d'exercice des praticiens à diplômes hors Union européenne (Liste A)",
+"source": "Conseil national de l'Ordre des médecins",
+"date": "2026-12-29T18:25:54+00:00",
+"topics": [
+"sante"
+],
+"natures": [],
+"added": "2026-12-29T18:25:54+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "f0336c1529c87fef",
+"title": "Autorisation d'exercice par la procédure \"Hocsman\"",
+"link": "https://www.conseil-national.medecin.fr/publications/documentation/fiches-pratiques/autorisation-dexercice-procedure-hocsman",
+"summary": "Autorisation d'exercice par la procédure \"Hocsman\" (régime général européen)",
+"source": "Conseil national de l'Ordre des médecins",
+"date": "2026-12-29T18:25:54+00:00",
+"topics": [
+"sante"
+],
+"natures": [],
+"added": "2026-12-29T18:25:54+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "b99285f3235b3fb8",
+"title": "Procédure d'autorisation ministérielle d'exercice dite du régime général",
+"link": "https://www.conseil-national.medecin.fr/publications/documentation/fiches-pratiques/procedure-dautorisation-ministerielle-dexercice-regime",
+"summary": "Procédure d'autorisation ministérielle d'exercice dite du régime général (jurisprudence DREESSEN)",
+"source": "Conseil national de l'Ordre des médecins",
+"date": "2026-12-29T18:25:54+00:00",
+"topics": [
+"sante"
+],
+"natures": [
+"Jurisprudence"
+],
+"added": "2026-12-29T18:25:54+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "ef848bb9276891fd",
+"title": "Procédure d'autorisation temporaire d'exercice",
+"link": "https://www.conseil-national.medecin.fr/publications/documentation/fiches-pratiques/procedure-dautorisation-temporaire-dexercice",
+"summary": "Procédure d'autorisation temporaire d'exercice pour la réalisation d'une formation complémentaire en France",
+"source": "Conseil national de l'Ordre des médecins",
+"date": "2026-12-29T18:25:54+00:00",
+"topics": [
+"sante"
+],
+"natures": [],
+"added": "2026-12-29T18:25:54+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "090acfffe32a8a63",
+"title": "Arrangement de reconnaissance mutuelle - France/Québec",
+"link": "https://www.conseil-national.medecin.fr/publications/documentation/fiches-pratiques/arrangement-reconnaissance-mutuelle-francequebec",
+"summary": "Dispositif de reconnaissance mutuelle des qualifications des médecins entre le Québec et la France qui permet à des médecins diplômés au Québec ou en France de solliciter une autorisation d’exercice de la médecine en France ou au Québec.",
+"source": "Conseil national de l'Ordre des médecins",
+"date": "2026-12-29T18:25:54+00:00",
+"topics": [
+"sante"
+],
+"natures": [],
+"added": "2026-12-29T18:25:54+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "437476ce13b1bed9",
+"title": "Autorisation d'exercice provisoire - AEP",
+"link": "https://www.conseil-national.medecin.fr/publications/documentation/fiches-pratiques/autorisation-dexercice-provisoire-aep",
+"summary": "Informations pratiques pour solliciter une autorisation d'exercice provisoire (PADHUE)",
+"source": "Conseil national de l'Ordre des médecins",
+"date": "2026-12-29T18:25:54+00:00",
+"topics": [
+"sante"
+],
+"natures": [],
+"added": "2026-12-29T18:25:54+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "5af09f9e66b9bf3d",
+"title": "Akatsuki Cyber Team : dans les coulisses d’un pirate",
+"link": "https://www.zataz.com/akatsuki-cyber-team-dans-les-coulisses-dun-pirate/",
+"summary": "Akatsuki Cyber Team : enquête sur Ryuga et les menaces contre la France aprés le vol de données à la GOdF. Cet article Akatsuki Cyber Team : dans les coulisses d’un pirate est apparu en premier sur ZATAZ.COM .",
+"source": "ZATAZ",
+"date": "2026-12-29T17:15:18+00:00",
+"topics": [
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-29T18:25:54+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "b41e11773532f52d",
+"title": "Google confirme le vol de code de deux modèles Gemini 4",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-confirme-le-vol-de-code-de-deux-modeles-gemini-4",
+"summary": "Un attaquant a compromis un environnement cloud de test de Google et exfiltré du code de Gemini 4 Hydrogen et Carbon.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-29T16:07:58+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-29T18:25:54+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "207b505969080bc8",
 "title": "Cyberattaques : Bercy et la Grande Loge de France victimes de vols de données",
 "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-bercy-et-la-grande-loge-de-francevictimes-de-vols-de-donnees",
@@ -1157,52 +1296,6 @@
 "Fuite de données"
 ],
 "added": "2026-12-22T21:03:05+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "d3941e1e5565c42c",
-"title": "☕️ AlphaTango, le portail officiel des utilisateurs de drones, est victime d’une cyberattaque",
-"link": "https://next.ink/brief-article/alphatango-le-portail-officiel-des-utilisateurs-de-drones-est-victime-dune-cyberattaque/",
-"summary": "AlphaTango, le portail officiel destiné aux utilisateurs de drones de la Direction de la sécurité de l’aviation civile (DSAC), a été victime d’une cyberattaque.",
-"source": "Next",
-"date": "2026-12-22T16:40:49+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [],
-"added": "2026-12-22T17:47:02+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "b40b894716086405",
-"title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-"link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-"summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions.",
-"source": "BleepingComputer",
-"date": "2026-12-22T16:32:08+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-22T17:47:02+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "b8300a25bca2ff6c",
-"title": "☕️ L’Italie s’attaque aux modifications unilatérales des abonnements de Google et Microsoft",
-"link": "https://next.ink/brief-article/litalie-sattaque-aux-modifications-unilaterales-des-abonnements-de-google-et-microsoft/",
-"summary": "L’Autorité de la concurrence italienne (AGCM) a ouvert une enquête sur Google et Microsoft. Dans le viseur du régulateur transalpin : les modifications unilatérales des conditions d’abonnement pour respectivement Gemini et le Game Pass.",
-"source": "Next",
-"date": "2026-12-22T15:59:15+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-22T17:47:02+00:00",
 "official": false,
 "lang": "fr"
 }
