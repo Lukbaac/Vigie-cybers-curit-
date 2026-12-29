@@ -1,5 +1,172 @@
 [
 {
+"id": "c4b01e337c739900",
+"title": "Jeanne Heuré (Capgemini Invent) : « La remédiation devient l'axe majeur de la cybersécurité »",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/jeanne-heure-capgemini-invent-la-remediation-devient-l-axe-majeur-de-la-cybersecurite",
+"summary": "L'accélération des cyberattaques par l'IA conduit des entreprises à envisager la suspension de certaines applications et à revoir leurs processus de remédiation.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-29T12:10:15+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-29T13:59:56+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "2c55d4c58d7a4dc4",
+"title": "Cyberattaques bancaires : ZATAZ lance son observatoire",
+"link": "https://www.zataz.com/cyberattaques-bancaires-zataz-lance-son-observatoire/",
+"summary": "Découvrez l'observatoire ZATAZ des cyberattaques bancaires, des fuites KYC et des risques pour votre identité numérique.",
+"source": "ZATAZ",
+"date": "2026-12-29T12:02:00+00:00",
+"topics": [
+"numerique"
+],
+"natures": [],
+"added": "2026-12-29T13:59:56+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "4647261b142c038e",
+"title": "Anthropic désactive un outil de surveillance caché dansClaude Desktop après sa découverte par des développeurs",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-desactive-un-outil-de-surveillance-cache-dansclaude-desktop-apres-sa-decouverte-par-des-developpeurs",
+"summary": "Un module baptisé Umber Finch, intégré discrètement à Claude Desktop, était capable de collecter de nombreuses informations sur les ordinateurs de certains utilisateurs.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-29T11:32:24+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-29T13:59:56+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "64108f0688deb083",
+"title": "Citrix alerte sur un piratage de son service de gestion des terminaux",
+"link": "https://next.ink/275892/citrix-alerte-sur-un-piratage-de-son-service-de-gestion-des-terminaux/",
+"summary": "Citrix informe avoir été victime d’un piratage le 24 décembre dernier. L’attaquant a réussi à accéder à des données client issues de Citrix Endpoint Management (CEM), son service de gestion des terminaux.",
+"source": "Next",
+"date": "2026-12-29T10:58:51+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-29T13:59:56+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "66b1aa3404539ccb",
+"title": "Grand Orient de France : le pirate présumé face aux juges",
+"link": "https://www.zataz.com/grand-orient-de-france-le-pirate-presume-face-aux-juges/",
+"summary": "Piratage du Grand Orient de France : la DGSI interpelle un suspect de 22 ans, attendu devant la justice en janvier.",
+"source": "ZATAZ",
+"date": "2026-12-29T10:57:58+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-29T13:59:56+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "81867f70c06d2d69",
+"title": "Série noire pour la « forteresse de Bercy », victime d'une nouvelle cyberattaque",
+"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeFdlZEo5cmNaOXZzbVpvakZXX1hpMTRqcGJ1aFhsSER0QXhFVEcyZmxFVnF3RlBoWmtCZUJkbGMtbUJpR09ybEx4dzNiZ3RObE1Fa3Y0VkFOeW4tcVZYM0lfTTY5anlxZ25HM0VSRVlPSUlneEtabkF4R3RSTkE5LV9tYW5iVjBtMzgwQmktZXZ1NW5ldkxha2RqTGZwZmdRTW9hTEtXTDVwOHo3VkNGeDBpSGY4WnY4WGh3aS1VM3BwMmRlYks3NUZScElKYUdvaF8xQzN3?oc=5",
+"summary": "",
+"source": "Les Echos",
+"date": "2026-12-29T10:24:56+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-29T13:59:56+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "c498022b3505df98",
+"title": "Cadastre piraté : 81 millions de lignes de données en vente",
+"link": "https://www.zataz.com/cadastre-pirate-81-millions-de-lignes-de-donnees-en-vente/",
+"summary": "Cadastre piraté : un internaute revendique la vente de 81 millions de lignes cadastrales et de 524 902 comptes.",
+"source": "ZATAZ",
+"date": "2026-12-29T10:23:17+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-29T13:59:56+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "87baaec30ff418fb",
+"title": "Google renforce les garde-fous de Gemini face aux risques liés à la cryptographie",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-renforce-les-garde-fous-de-gemini-face-aux-risques-lies-a-la-cryptographie",
+"summary": "Google DeepMind déploie de nouvelles protections sur ses modèles Gemini Carbon et Neon afin d'empêcher leur utilisation pour affaiblir les systèmes de chiffrement.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-29T09:14:34+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-29T13:59:56+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "6b10c4001e698bd7",
+"title": "Satya Nadella appelle à traiter les agents IA comme des risques internes",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/satya-nadella-appelle-a-traiter-les-agents-ia-comme-des-risques-internes",
+"summary": "Le PDG de Microsoft préconise de dissocier les capacités des agents d'intelligence artificielle de leurs droits d'action sur les systèmes informatiques.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-29T08:06:34+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-29T13:59:56+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "dd67933c4313c8b1",
+"title": "Les données des joueurs PlayStation pourront servir à entraîner l’IA de Sony",
+"link": "https://next.ink/275863/les-donnees-des-joueurs-playstation-pourront-servir-a-entrainer-lia-de-sony/",
+"summary": "Les joueurs PlayStation viennent d’apprendre, avec trois mois de retard, que Sony se réserve désormais le droit d’utiliser leurs données personnelles pour entraîner des modèles d’IA.",
+"source": "Next",
+"date": "2026-12-29T07:07:00+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-29T13:59:56+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "638c20fbeafc912a",
+"title": "Hébergement de données de santé, un champ d'application élargi !",
+"link": "https://dsih.fr/articles/6520/hebergement-de-donnees-de-sante-un-champ-dapplication-elargi",
+"summary": "Par une décision du 15 décembre 2026, le Conseil d'État a annulé la rubrique « FAQ » de l'Agence du numérique en santé (ANS) intitulée « Les groupements hospitaliers de territoire peuvent-ils être exemptés de l'obligation de certification HDS ? », ainsi que la référence qui y était faite dans la « doctrine du…",
+"source": "DSIH",
+"date": "2026-12-29T00:00:00+00:00",
+"topics": [
+"sante"
+],
+"natures": [
+"Jurisprudence"
+],
+"added": "2026-12-29T13:59:56+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "ba0b23268f1601df",
 "title": "☕️ Nouvelle fuite de données à Bercy, cette fois au service de consultation du plan cadastral",
 "link": "https://next.ink/brief-article/nouvelle-fuite-de-donnees-a-bercy-cette-fois-au-service-de-consultation-du-plan-cadastral/",
@@ -1086,176 +1253,6 @@
 "natures": [],
 "added": "2026-12-22T14:39:37+00:00",
 "official": true,
-"lang": "fr"
-},
-{
-"id": "b17f2bcf883e8691",
-"title": "Android, l'IA s'invite dans les logiciels malveillants, selon Zscaler",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/android-l-ia-s-invite-dans-les-logiciels-malveillants-selon-zscaler",
-"summary": "L'IA intervient désormais à plusieurs étapes des attaques visant les smartphones Android, de la conception des malwares à leur exécution.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-22T13:55:30+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-22T14:39:37+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "c471ef2647ad4f09",
-"title": "En 2027, les offres SecNumCloud du Français OUTSCALE rejoindront la marketplace de l’Américain AWS",
-"link": "https://www.lemagit.fr/actualites/366656159/En-2027-les-offres-SecNumCloud-du-Francais-OUTSCALE-rejoindront-la-marketplace-de-lamericain-AWS",
-"summary": "Pour étendre l’accès à ses instances qualifiées SecNumCloud, la filiale cloud de Dassault Systèmes s’associe à AWS pour les vendre depuis la fameuse Marketplace.",
-"source": "LeMagIT",
-"date": "2026-12-22T13:21:00+00:00",
-"topics": [
-"numerique"
-],
-"natures": [],
-"added": "2026-12-22T21:03:05+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "987d0a9fb9557ee0",
-"title": "La Cnil rappelle les bonnes pratiques à adopter en cas de fuite de données personnelles",
-"link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNXzVVd3VBc1VKVHpraExfcVRSSXQ5UUN6c1BoSW1uTl80WUhyV0pwM2dtU1FoTEdwaHo4QS01em1wdVlhQUF4Z3JaUDFKQU04d2dRcGpIXzZ1LXR4QVhnUi03VUNiT3lPcXMxeGw1aktxOHhrVVVnUnlFTFZUb1FiUXQ4cmE5eEo1OFpsTXp4aW13S3BCX1cyUXhYWUdZV0xVTDc4RWtycTlGY1RYaFh1eUNlSXhnYU5pX2o4UXZaX1BITWE2aGRMVl9Fay1kRFJKRlRPRU9EUm9YMDhLdTZOeV85MkZZb203clN3Zzk0UGg3QTZFVllXX1ptLTFZVUp0?oc=5",
-"summary": "",
-"source": "franceinfo",
-"date": "2026-12-22T12:32:36+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-12-22T12:59:20+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "8ddaca1ad8b920ed",
-"title": "SafePay revendique le vol de schémas techniques et de rapports de bugs d'Apple",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/safepay-revendique-le-vol-de-schemas-techniques-et-de-rapports-de-bugs-d-apple",
-"summary": "Le groupe cybercriminel SafePay affirme détenir des documents relatifs à des produits Apple en cours de développement ainsi que plus de 5 000 enregistrements issus du système interne de suivi des anomalies du constructeur.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-22T12:30:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-22T12:59:20+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "af0348ccfa7791f4",
-"title": "Cyberattaques agentiques : les entreprises invitées à se préparer à une déconnexion d'Internet",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-agentiques-les-entreprises-invitees-a-se-preparer-a-une-deconnexion-d-internet",
-"summary": "Face à la multiplication des compromissions de masse facilitées par l’IA agentique, les autorités françaises de cyberdéfense appellent les organisations à réduire immédiatement leur exposition à Internet.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-22T10:49:57+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-22T12:59:20+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "176dab75a0330437",
-"title": "CyberStrikeAI, le framework IA qui accélère les opérations des cybercriminels",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberstrikeai-le-framework-ia-qui-accelere-les-operations-des-cybercriminels",
-"summary": "Microsoft alerte sur l'utilisation malveillante de CyberStrikeAI, un outil de tests d'intrusion piloté par l'IA.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-22T09:14:46+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-22T12:59:20+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "d9e7c6e39c579e23",
-"title": "Une proposition de loi propose d’étendre le « plaider coupable » à la cybercriminalité",
-"link": "https://next.ink/275128/une-proposition-de-loi-propose-detendre-le-plaider-coupable-a-la-cybercriminalite/",
-"summary": "Le texte, qui ne vise que les personnes morales, permettrait d’accélérer le traitement judiciaire des affaires, mais donc aussi le paiement des amendes, plafonnées à 30 % du chiffre d’affaires moyen annuel calculé sur les trois dernières années.",
-"source": "Next",
-"date": "2026-12-22T07:06:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [
-"Texte"
-],
-"added": "2026-12-22T12:59:20+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "73b69dbbcf8ab623",
-"title": "☕️ Apple corrige une faille de sécurité déjà corrigée en août",
-"link": "https://next.ink/brief-article/apple-corrige-une-faille-de-securite-deja-corrigee-en-aout/",
-"summary": "Une semaine après les versions 27.3 de ses systèmes d’exploitation, Apple remet le couvert avec une mise à jour 27.3.1 consacrée à la sécurité : iOS 27.3.1 et iPadOS 27.3.1 sont disponibles, tout comme macOS Golden Gate 27.3.1, tvOS 27.3.1, watchOS 27.3.1, visionOS 27.3.1, ainsi que les logiciels 27.3.1 du HomePod et…",
-"source": "Next",
-"date": "2026-12-22T06:46:36+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-23T20:54:52+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "bd111613aa7200e6",
-"title": "Nathalie Granier, Login Sécurité : Cybersécurité : protéger les systèmes ne suffit plus, il faut protéger ceux qui les défendent",
-"link": "https://www.zdnet.fr/tribune/nathalie-granier-login-securite-cybersecurite-proteger-les-systemes-ne-suffit-plus-il-faut-proteger-ceux-qui-les-defendent-509993.htm#xtor=RSS-1",
-"summary": "Tant que le sous-effectif des équipes de sécurité reste un simple sujet RH, il échappe aux grilles de risque cyber.",
-"source": "ZDNet France",
-"date": "2026-12-22T05:12:18+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-22T17:47:02+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "11b6f2adc2f0fbe9",
-"title": "SkinnyTok : derrière la panique autour du hashtag, « un effet de loupe médiatique » et politique",
-"link": "https://www.lemonde.fr/pixels/article/2026/12/22/skinnytok-derriere-la-panique-autour-du-hashtag-un-effet-de-loupe-mediatique-et-politique_6824307_4408996.html",
-"summary": "Le gouvernement et la presse s’étaient émus de la diffusion de contenus faisant l’apologie de l’anorexie sous ce mot-clé.",
-"source": "Le Monde – Pixels",
-"date": "2026-12-22T04:00:18+00:00",
-"topics": [
-"numerique"
-],
-"natures": [],
-"added": "2026-12-22T12:59:20+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "7189ad1ce0ac66de",
-"title": "Attaques agentiques : l’une des meilleurs parades, la coupure",
-"link": "https://www.zdnet.fr/actualites/attaques-agentiques-lune-des-meilleurs-parades-la-coupure-510762.htm#xtor=RSS-1",
-"summary": "Face aux cyberattaques dopées à l’IA comme Artex ou la faille NemesIIS, l’Anssi et le C4 recommandent désormais l’isolation sans délai d’internet.",
-"source": "ZDNet France",
-"date": "2026-12-22T02:12:20+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-22T12:59:20+00:00",
-"official": false,
 "lang": "fr"
 }
 ]
