@@ -32,7 +32,7 @@
 {
 "name": "Sénat – Textes",
 "ok": true,
-"items": 59,
+"items": 58,
 "new": 0
 },
 {
@@ -117,7 +117,7 @@
 "name": "Le Monde – Pixels",
 "ok": true,
 "items": 20,
-"new": 0
+"new": 3
 },
 {
 "name": "Next",
@@ -141,19 +141,19 @@
 "name": "ZDNet France",
 "ok": true,
 "items": 50,
-"new": 0
+"new": 3
 },
 {
 "name": "Le Monde Informatique – Sécurité",
 "ok": true,
 "items": 50,
-"new": 0
+"new": 2
 },
 {
 "name": "ZATAZ",
 "ok": true,
 "items": 10,
-"new": 0
+"new": 5
 },
 {
 "name": "BleepingComputer",
@@ -170,7 +170,7 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 72,
+"items": 71,
 "new": 0
 },
 {
@@ -188,31 +188,31 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 63,
+"items": 59,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 38,
+"items": 37,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 0,
+"items": 1,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 50,
+"items": 53,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 23,
+"items": 20,
 "new": 0
 }
 ]

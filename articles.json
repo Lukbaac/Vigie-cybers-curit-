@@ -1,5 +1,215 @@
 [
 {
+"id": "16090b83558322e4",
+"title": "Canal+ et Monoprix touchés par des cyberattaques",
+"link": "https://www.zdnet.fr/actualites/canal-et-monoprix-touches-par-des-cyberattaques-511115.htm#xtor=RSS-1",
+"summary": "En décembre, Monoprix et Canal+ ont informé leurs clients d’un risque de compromission de leurs données personnelles.",
+"source": "ZDNet France",
+"date": "2026-12-30T12:12:07+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-30T13:12:02+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "c6db8670e82820d8",
+"title": "Cybersécurité : Sébastien Lecornu revoit les priorités informatiques de l'État",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-sebastien-lecornu-revoit-les-priorites-informatiques-de-l-etat",
+"summary": "Les ministères devront consacrer au moins 5 % de leur budget numérique à la cybersécurité dès 2027. Sébastien Lecornu confirme la priorité accordée à la protection des systèmes existants et réclame une publication rapide des décrets d'application de la loi qui transpose NIS 2.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-30T11:53:13+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-30T13:12:02+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "2fa926cea06373ca",
+"title": "OpenAI et Anthropic accusés d’avoir sacrifié la sécurité pour lancer leurs IA plus vite",
+"link": "https://www.zdnet.fr/actualites/openai-et-anthropic-accuses-davoir-sacrifie-la-securite-pour-lancer-leurs-ia-plus-vite-511096.htm#xtor=RSS-1",
+"summary": "Sept chercheurs et anciens salariés du secteur de l’IA mettent en cause les pratiques internes des deux entreprises dans des témoignages sous serment.",
+"source": "ZDNet France",
+"date": "2026-12-30T10:12:24+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-30T13:12:02+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "437837e158ce1558",
+"title": "Cyberattaque : l’Assemblée nationale et le portail des législatives victimes d’un défaçage",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-l-assemblee-nationale-et-le-portail-des-legislatives-victimes-d-un-defacage",
+"summary": "Les sites web de l’Assemblée nationale et des élections législatives ont été victimes d’une cyberattaque dans la nuit du 29 au 30 décembre.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-30T09:53:43+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-30T13:12:02+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "2a7ceac7ee14cdd0",
+"title": "Gemini 4 piraté : la question des poids du modèle reste sans réponse",
+"link": "https://www.zdnet.fr/actualites/gemini-4-pirate-la-question-des-poids-du-modele-reste-sans-reponse-511094.htm#xtor=RSS-1",
+"summary": "Un intrus est parvenu à copier une partie des secrets de Gemini 4 Hydrogen et Carbon. Google assure que les données de ses clients sont intactes, mais reste muet sur l’étendue exacte du vol.",
+"source": "ZDNet France",
+"date": "2026-12-30T09:12:09+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-30T13:12:02+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "b167e9697ea9cce0",
+"title": "Une série d’arrestations décime les chefs présumés du groupe de pirates ShinyHunters",
+"link": "https://next.ink/275658/une-serie-darrestations-decime-les-chefs-presumes-du-groupe-de-pirates-shinyhunters/",
+"summary": "La récente inculpation, aux USA, de deux Normands d’une vingtaine d’années, n’est qu’un énième épisode de la saga ShinyHunters, ce groupe de pirates apparu en France en 2019, et qui n’a cessé depuis de s’étendre à l’international.",
+"source": "Next",
+"date": "2026-12-30T08:09:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-30T13:12:02+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "5d2a48cd03a3380d",
+"title": "Cyberattaque : les sites de l’Assemblée nationale et des élections législatives toujours inaccessibles ; une enquête ouverte",
+"link": "https://www.lemonde.fr/pixels/article/2026/12/30/cyberattaque-les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-inaccessibles-mercredi-matin_6826564_4408996.html",
+"summary": "Selon le site spécialisé dans les fuites de données FrenchBreaches, qui a repéré l’attaque, il s’agirait du même pirate qui a visé la direction générale des finances publiques lors d’un autre piratage, dans la nuit du 23 au 24 décembre.",
+"source": "Le Monde – Pixels",
+"date": "2026-12-30T07:30:02+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-30T13:12:02+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "00544bca1f7395ac",
+"title": "La Corée du Sud accuse la Corée du Nord d’avoir volé 7 milliards de dollars en cryptomonnaies en 2026, un record",
+"link": "https://www.lemonde.fr/pixels/article/2026/12/30/la-coree-du-sud-accuse-la-coree-du-nord-d-avoir-vole-7-milliards-de-dollars-en-cryptomonnaies-en-2026-un-record_6826560_4408996.html",
+"summary": "Outre le piratage spectaculaire de Binance, le FBI accuse Pyongyang d’avoir « agressivement ciblé des personnes travaillant dans les secteurs des cryptomonnaies et du Web3, en recourant à des techniques trompeuses d’ingénierie sociale ».",
+"source": "Le Monde – Pixels",
+"date": "2026-12-30T05:04:35+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-30T13:12:02+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "1651a59ce9a5902d",
+"title": "Guerre des forums pirates : DarkForums pris pour cible",
+"link": "https://www.zataz.com/guerre-des-forums-pirates-darkforums-pris-pour-cible/",
+"summary": "Guerre des forums pirates : DarkForums piraté, 165 723 comptes volés, rivalités et menaces numériques. Cet article Guerre des forums pirates : DarkForums pris pour cible est apparu en premier sur ZATAZ.COM .",
+"source": "ZATAZ",
+"date": "2026-12-30T01:04:29+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-30T13:12:02+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "cb9d44a5fc00818d",
+"title": "LEAKED.CX ferme après le vol de sa base de données",
+"link": "https://www.zataz.com/leaked-cx-ferme-apres-le-vol-de-sa-base-de-donnees/",
+"summary": "LEAKED.CX ferme après une cyberattaque. Son administrateur hl3 confirme le vol intégral de la base de données.",
+"source": "ZATAZ",
+"date": "2026-12-30T00:27:21+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-30T13:12:02+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "a3e318fe821cbda6",
+"title": "Crypto.com, 2,9 millions d’adresses électroniques à vendre",
+"link": "https://www.zataz.com/crypto-com-29-millions-dadresses-electroniques-a-vendre/",
+"summary": "Une pirate propose 2,9 millions d’e-mails associés à Crypto.com pour alimenter des campagnes de phishing. Cet article Crypto.com, 2,9 millions d’adresses électroniques à vendre est apparu en premier sur ZATAZ.COM .",
+"source": "ZATAZ",
+"date": "2026-12-30T00:06:24+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-30T13:12:02+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "d5afffe721859840",
+"title": "GTA 6 : un kit d’arnaque informatique vendu 200 dollars",
+"link": "https://www.zataz.com/gta-6-un-kit-darnaque-informatique-vendu-200-dollars/",
+"summary": "GTA 6 attire les cybercriminels. Un pirate commercialise un kit de vol de comptes et de cryptos sur le dark web.",
+"source": "ZATAZ",
+"date": "2026-12-29T23:45:18+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-30T13:12:02+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "0e29e5eb8eb2a6a8",
+"title": "Voided : un pirate pirate des pirates et vol 14 435 comptes",
+"link": "https://www.zataz.com/voided/",
+"summary": "Voided : un pirate pirate des pirates et revendique la fuite de 14 435 comptes et 14 079 messages privés volé au site... pirate !",
+"source": "ZATAZ",
+"date": "2026-12-29T23:35:51+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-30T13:12:02+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "d3b84ab56d3a671d",
+"title": "Monoprix visé par une cyberattaque",
+"link": "https://www.lemonde.fr/pixels/article/2026/12/29/monoprix-vise-par-une-cyberattaque_6826318_4408996.html",
+"summary": "Ni les données bancaires ni les mots de passe des clients ne sont concernés par cette fuite, a souligné l’enseigne, selon laquelle « l’incident est désormais maîtrisé ».",
+"source": "Le Monde – Pixels",
+"date": "2026-12-29T22:38:37+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-30T13:12:02+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "26f6f61eeabcf99f",
 "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
 "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
@@ -1173,143 +1383,6 @@
 "rgpd"
 ],
 "natures": [],
-"added": "2026-12-23T14:24:40+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "dd80871be8f27e20",
-"title": "Cyberattaques en série : derrière la flambée des fuites de données, des outils d’attaque par IA massivement utilisés",
-"link": "https://www.lemonde.fr/pixels/article/2026/12/23/cyberattaques-en-serie-derriere-la-flambee-des-fuites-de-donnees-des-outils-d-attaque-par-ia-massivement-utilises_6824871_4408996.html",
-"summary": "Ces dernières semaines, un nouveau type d’outil de piratage dopé à l’intelligence artificielle est arrivé dans les mains des pirates.",
-"source": "Le Monde – Pixels",
-"date": "2026-12-23T12:30:11+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-23T12:43:41+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "d4b7e7c996affb42",
-"title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-"link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-"summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild.",
-"source": "BleepingComputer",
-"date": "2026-12-23T09:34:17+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-23T21:36:53+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "aa1a1fcbc59640e2",
-"title": "IA souveraine : Cohere absorbe Aleph Alpha mais reste flou sur le maintien des modèles allemands et SecNumCloud",
-"link": "https://www.zdnet.fr/actualites/ia-souveraine-cohere-absorbe-aleph-alpha-pour-defier-les-geants-americains-en-europe-510846.htm#xtor=RSS-1",
-"summary": "Le canadien et l'allemand finalisent leur rapprochement avec le soutien de 600 millions de dollars du groupe Schwarz.",
-"source": "ZDNet France",
-"date": "2026-12-23T07:12:55+00:00",
-"topics": [
-"numerique"
-],
-"natures": [],
-"added": "2026-12-23T20:54:52+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "c0c97dfbaea11078",
-"title": "Les 4 compétences indispensables aux pros de la sécurité alors que l'IA bouleverse les descriptions de poste",
-"link": "https://www.zdnet.fr/actualites/les-4-competences-indispensables-aux-pros-de-la-securite-alors-que-lia-bouleverse-les-descriptions-de-poste-509808.htm#xtor=RSS-1",
-"summary": "Réussir dans le domaine de la cybersécurité n'a jamais été facile. Mais l'IA rend la tâche encore plus ardue. Voici comment lancer votre carrière, d'après une nouvelle étude.",
-"source": "ZDNet France",
-"date": "2026-12-23T07:12:51+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-23T20:54:52+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "25af9b16250c6d74",
-"title": "Meta aurait partagé 90 To de livres piratés sur BitTorrent",
-"link": "https://next.ink/275292/meta-aurait-partage-90-to-de-livres-pirates-sur-bittorrent/",
-"summary": "Meta aurait eu le sens du partage sur BitTorrent. Pour récupérer les livres piratés nécessaires à l’entraînement de ses modèles d’IA, le groupe aurait envoyé quelque 90 To de données à d’autres internautes.",
-"source": "Next",
-"date": "2026-12-23T06:42:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-23T12:43:41+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "769d595465311154",
-"title": "Spécial bilan 2026 : la médecine et la santé publique",
-"link": "http://www.lequotidiendumedecin.fr/actu-medicale/special-bilan-2026-la-medecine-et-la-sante-publique",
-"summary": "Après de multiples rebondissements, la loi sur le droit à l'aide à mourir a été adoptée cet été, sans mettre fin aux inquiétudes.",
-"source": "Le Quotidien du médecin",
-"date": "2026-12-23T05:00:00+00:00",
-"topics": [
-"sante"
-],
-"natures": [],
-"added": "2026-12-23T12:43:41+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "a46f97a766db9172",
-"title": "Le bout du tunnel pour les deux lois sur la fin de vie",
-"link": "http://www.lequotidiendumedecin.fr/actu-medicale/le-bout-du-tunnel-pour-les-deux-lois-sur-la-fin-de-vie",
-"summary": "L’année 2026 a été marquée par le vote – unanime – de la loi sur l’accès aux soins palliatifs et celui – beaucoup plus disputé – de celle sur le droit à l'aide à mourir.",
-"source": "Le Quotidien du médecin",
-"date": "2026-12-23T05:00:00+00:00",
-"topics": [
-"sante"
-],
-"natures": [],
-"added": "2026-12-23T12:43:41+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "fffccf50e477c77e",
-"title": "OUTSCALE sur la marketplace AWS : les points de vigilance juridique pour les DSI",
-"link": "https://www.lemagit.fr/conseil/OUTSCALE-sur-la-marketplace-AWS-les-points-de-vigilance-juridique-pour-les-DSI",
-"summary": "Acheter du cloud OUTSCALE via la marketplace d’AWS ne pose pas de problème de principe au regard du CLOUD Act, estime l’avocat Marc Schuler (Taylor Wessing).",
-"source": "LeMagIT",
-"date": "2026-12-23T03:57:00+00:00",
-"topics": [
-"numerique"
-],
-"natures": [],
-"added": "2026-12-29T15:28:37+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "e97dd947ce706486",
-"title": "Convention judiciaire d'intérêt public et domaine de la cybercriminalité - texte N° 178",
-"link": "http://www.senat.fr/leg/ppl26-178.html",
-"summary": "Proposition de loi visant à étendre la convention judiciaire d'intérêt public au domaine de la cybercriminalité : texte N° 178 de Mme Nadège HAVET, déposé au Sénat le 17 novembre 2026",
-"source": "Sénat – Textes",
-"date": "2026-12-23T02:07:38+00:00",
-"topics": [
-"cyber"
-],
-"natures": [
-"Texte"
-],
 "added": "2026-12-23T14:24:40+00:00",
 "official": true,
 "lang": "fr"
