@@ -1,5 +1,125 @@
 [
 {
+"id": "d1816d2f56962ad9",
+"title": "Conférence-séminaire de danah boyd à la CNIL - mercredi 13 janvier 2027",
+"link": "https://linc.cnil.fr/conference-seminaire-de-danah-boyd-la-cnil-mercredi-13-janvier-2027",
+"summary": "De la Fabrique à la protection des données lors d'un recensement, la chercheuse danah boyh sera à la CNIL le mercredi 13 janvier pour présenter et discuter son dernier ouvrage : La Fabrique des données.",
+"source": "LINC (CNIL)",
+"date": "2026-12-30T18:20:27+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-30T18:20:27+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "26f75b91b1605293",
+"title": "La fabrique des IA open source",
+"link": "https://linc.cnil.fr/la-fabrique-des-ia-open-source",
+"summary": "La récente levée de fonds de Mistral AI, largement mise en avant dans les médias français, rappelle que l’open source demeure un mode de production stratégique dans l’industrie de l’intelligence artificielle.",
+"source": "LINC (CNIL)",
+"date": "2026-12-30T18:20:27+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-30T18:20:27+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "32acd9e28ec06656",
+"title": "Des milliers d'iPhone infectés : six mois de journaux réseau à examiner",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/des-milliers-d-iphone-infectes-six-mois-de-journaux-reseau-a-examiner",
+"summary": "Selon iVerify, des milliers d'iPhone infectés dans plus de 90 pays et territoires, dont la France, ont transmis des données à des serveurs communs à deux logiciels malveillants.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-30T16:51:11+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-30T18:20:27+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "78977cfc8bbdc75a",
+"title": "Princess Cruises phishing emails use real customer booking data",
+"link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+"summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information.",
+"source": "BleepingComputer",
+"date": "2026-12-30T16:31:42+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-30T18:20:27+00:00",
+"official": false,
+"lang": "en"
+},
+{
+"id": "afca5bc9a2fe207a",
+"title": "Cyberattaque d’Isoskèle : la justice ouvre une enquête sur l’attaque ayant touché la filiale de La Poste et prestataire de Canal+",
+"link": "https://www.lemonde.fr/economie/article/2026/12/30/cyberattaque-d-isoskele-la-justice-ouvre-une-enquete-sur-l-attaque-ayant-touche-la-filiale-de-la-poste-et-prestataire-de-canal_6826614_3234.html",
+"summary": "La brigade de lutte contre la cybercriminalité (BL2C) est chargée depuis le 22 décembre de ces investigations, et la section cybercriminalité du parquet de Paris, après la plainte de Canal+, a joint le 25 décembre les faits concernant le service de télévision payante.",
+"source": "Le Monde – Pixels",
+"date": "2026-12-30T16:15:01+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-30T18:20:27+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "b552ca2a541db010",
+"title": "Le service de paiement en ligne des amendes Antai a rouvert après une cyberattaque",
+"link": "https://www.lemonde.fr/societe/article/2026/12/30/le-service-de-paiement-en-ligne-des-amendes-antai-a-rouvert-apres-une-cyberattaque_6826609_3224.html",
+"summary": "Le ministère de l’intérieur avait annoncé le 24 décembre, suspendre à titre conservatoire l’accès au site de l’Agence nationale de traitement automatisé des infractions (Antai).",
+"source": "Le Monde – Pixels",
+"date": "2026-12-30T15:51:32+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-30T18:20:27+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "4002a00eb67f5a86",
+"title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+"link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+"summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes.",
+"source": "BleepingComputer",
+"date": "2026-12-30T15:26:18+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-30T18:20:27+00:00",
+"official": false,
+"lang": "en"
+},
+{
+"id": "81dc452e5770e67d",
+"title": "Firefox a gagné plus de 8 millions d’utilisateurs grâce au DMA",
+"link": "https://next.ink/276213/firefox-a-gagne-plus-de-8-millions-dutilisateurs-grace-au-dma/",
+"summary": "Quand on laisse aux internautes le choix de leur navigateur, Firefox s’en porte mieux. Mozilla revendique plus de 8 millions d’utilisateurs supplémentaires grâce au DMA en Europe.",
+"source": "Next",
+"date": "2026-12-30T14:56:45+00:00",
+"topics": [
+"numerique"
+],
+"natures": [],
+"added": "2026-12-30T18:20:27+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "866a644b3aa48688",
 "title": "Microsoft Defender XDR surveille les échecs de remédiation automatisée",
 "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-defender-xdr-surveille-les-echecs-de-remediation-automatisee",
@@ -27,6 +147,21 @@
 ],
 "natures": [],
 "added": "2026-12-30T14:44:13+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "3afe2d5492ca6c66",
+"title": "Après « une vague de cyberattaques d’une intensité sans précédent », le gouvernement veut « accélérer » la sécurisation des systèmes informatiques",
+"link": "https://www.lemonde.fr/politique/article/2026/12/30/pour-lutter-contre-la-vague-de-cyberattaques-sans-precedent-et-les-menaces-de-l-ia-sebastien-lecornu-veut-accelerer-la-securisation-des-systemes-informatiques_6826594_823448.html",
+"summary": "Le premier ministre, Sébastien Lecornu, a demandé à l’Anssi de « renforcer ses capacités d’intervention auprès des ministères » et fixera, dès janvier, « à chaque ministre ses priorités en matière de cybersécurité ».",
+"source": "Le Monde – Pixels",
+"date": "2026-12-30T13:18:13+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-30T18:20:27+00:00",
 "official": false,
 "lang": "fr"
 },
@@ -1321,69 +1456,5 @@
 "added": "2026-12-23T20:54:52+00:00",
 "official": false,
 "lang": "en"
-},
-{
-"id": "eddce57f8f85b865",
-"title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-"link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-"summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page.",
-"source": "BleepingComputer",
-"date": "2026-12-23T17:40:49+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-23T20:54:52+00:00",
-"official": false,
-"lang": "en"
-},
-{
-"id": "484bb73005ae6b9a",
-"title": "Des centaines de fuites de données en 2026, annus horribilis de la cybersécurité",
-"link": "https://next.ink/275357/des-centaines-de-fuites-de-donnees-en-2026-annus-horribilis-de-la-cybersecurite/",
-"summary": "En 2026, des centaines de services (au bas mot) ont été piratés et des centaines de millions de données personnelles dérobées.",
-"source": "Next",
-"date": "2026-12-23T17:05:08+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [],
-"added": "2026-12-23T17:40:19+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "cc64338298dd4be8",
-"title": "Cyberattaques : ces bons réflexes à adopter si vous êtes concerné par une fuite de données personnelles",
-"link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNnU1azJiQnJKYktxQ0ZrMGIySTZySG9QVW9tdndPOThqR3p6YWxESnl5cXh6a0N6VU5SUGhTNmhUbF93eWRPLWh6aUNYMkVvcnJUQm5ublVWRWloS1VqV3BKaWt4ZTN5VExXWlBzQVNmb2pjbWlVN0tuZk53X3l0ZlZrUzRRc0tQcVN1cnhrVkYzWVQ0RjVicllMRkVfT1Q1RTBuVUtkTE1SR1RhTTdVdUozdEJhbHZYRjREX1pSVHA0RzhWekJFZzFKVk9OUkFrbGlwMEZqZmZ2Nm5uU1Z1dm4xaUZvbEU?oc=5",
-"summary": "",
-"source": "Le Figaro",
-"date": "2026-12-23T15:19:03+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-12-23T20:54:52+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "374a0ce75ec8c2de",
-"title": "Le Portugal passe en « mode alerte » face aux cyberattaques et pointe l’IA du doigt",
-"link": "https://next.ink/275365/le-portugal-passe-en-mode-alerte-face-aux-cyberattaques-et-pointe-lia-du-doigt/",
-"summary": "La France n’est pas le seul pays européen à crouler sous les cyberattaques et les fuites de données. C’est le cas également du Portugal qui, ce 22 décembre, a décidé d’activer sa cellule nationale de crise en matière de cybersécurité.",
-"source": "Next",
-"date": "2026-12-23T15:04:12+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-29T22:26:42+00:00",
-"official": false,
-"lang": "fr"
 }
 ]
