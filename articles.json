@@ -1,5 +1,36 @@
 [
 {
+"id": "866a644b3aa48688",
+"title": "Microsoft Defender XDR surveille les échecs de remédiation automatisée",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-defender-xdr-surveille-les-echecs-de-remediation-automatisee",
+"summary": "Avec la table SOCHealth, Microsoft étend la supervision des actions de réponse aux incidents, y compris celles déclenchées par des agents IA.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-30T14:23:34+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-30T14:44:13+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "529a7b8aef7f2e53",
+"title": "Cyberattaques : Canal+ et Monoprix rejoignent la liste des entreprises victimes de fuites de données",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-canal-et-monoprix-rejoignent-la-liste-des-entreprises-victimes-de-fuites-de-donnees",
+"summary": "Après E. Leclerc et Fnac-Darty, Canal+ et Monoprix signalent à leur tour des incidents de sécurité susceptibles d'avoir exposé les données personnelles de leurs clients.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-30T13:35:16+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [],
+"added": "2026-12-30T14:44:13+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "16090b83558322e4",
 "title": "Canal+ et Monoprix touchés par des cyberattaques",
 "link": "https://www.zdnet.fr/actualites/canal-et-monoprix-touches-par-des-cyberattaques-511115.htm#xtor=RSS-1",
@@ -208,6 +239,21 @@
 "added": "2026-12-30T13:12:02+00:00",
 "official": false,
 "lang": "fr"
+},
+{
+"id": "d93ab8ba10c8b081",
+"title": "PaperCut patches seven flaws exploited in zero-day attacks",
+"link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+"summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers.",
+"source": "BleepingComputer",
+"date": "2026-12-29T20:36:45+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-30T14:44:13+00:00",
+"official": false,
+"lang": "en"
 },
 {
 "id": "26f6f61eeabcf99f",
@@ -1338,53 +1384,6 @@
 "natures": [],
 "added": "2026-12-29T22:26:42+00:00",
 "official": false,
-"lang": "fr"
-},
-{
-"id": "921d0fa83eacbd3d",
-"title": "Tout juste votée, la taxe lapin déjà sur la sellette ?",
-"link": "http://www.lequotidiendumedecin.fr/liberal-soins-de-ville/tout-juste-votee-la-taxe-lapin-deja-sur-la-sellette",
-"summary": "Lundi 21 décembre, trois recours contestant plusieurs articles du PLFSS 2027 ont été déposés par les élus devant le Conseil constitutionnel.",
-"source": "Le Quotidien du médecin",
-"date": "2026-12-23T14:39:19+00:00",
-"topics": [
-"sante"
-],
-"natures": [
-"Texte"
-],
-"added": "2026-12-25T17:26:29+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "d1816d2f56962ad9",
-"title": "Conférence-séminaire de danah boyd à la CNIL - mercredi 13 janvier 2027",
-"link": "https://linc.cnil.fr/conference-seminaire-de-danah-boyd-la-cnil-mercredi-13-janvier-2027",
-"summary": "De la Fabrique à la protection des données lors d'un recensement, la chercheuse danah boyh sera à la CNIL le mercredi 13 janvier pour présenter et discuter son dernier ouvrage : La Fabrique des données.",
-"source": "LINC (CNIL)",
-"date": "2026-12-23T14:24:40+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-23T14:24:40+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "26f75b91b1605293",
-"title": "La fabrique des IA open source",
-"link": "https://linc.cnil.fr/la-fabrique-des-ia-open-source",
-"summary": "La récente levée de fonds de Mistral AI, largement mise en avant dans les médias français, rappelle que l’open source demeure un mode de production stratégique dans l’industrie de l’intelligence artificielle.",
-"source": "LINC (CNIL)",
-"date": "2026-12-23T14:24:40+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-23T14:24:40+00:00",
-"official": true,
 "lang": "fr"
 }
 ]

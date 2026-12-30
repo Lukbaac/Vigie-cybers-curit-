@@ -117,13 +117,13 @@
 "name": "Le Monde – Pixels",
 "ok": true,
 "items": 20,
-"new": 3
+"new": 0
 },
 {
 "name": "Next",
 "ok": true,
 "items": 50,
-"new": 1
+"new": 0
 },
 {
 "name": "LeMagIT",
@@ -141,7 +141,7 @@
 "name": "ZDNet France",
 "ok": true,
 "items": 50,
-"new": 3
+"new": 0
 },
 {
 "name": "Le Monde Informatique – Sécurité",
@@ -153,13 +153,13 @@
 "name": "ZATAZ",
 "ok": true,
 "items": 10,
-"new": 5
+"new": 0
 },
 {
 "name": "BleepingComputer",
 "ok": true,
 "items": 15,
-"new": 0
+"new": 1
 },
 {
 "name": "Google Actualités",
@@ -188,7 +188,7 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 59,
+"items": 58,
 "new": 0
 },
 {
@@ -206,13 +206,12 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 53,
+"items": 54,
 "new": 0
 },
 {
 "name": "Google Actualités",
-"ok": true,
-"items": 20,
-"new": 0
+"ok": false,
+"error": "HTTP Error 429: Too Many Requests"
 }
 ]
