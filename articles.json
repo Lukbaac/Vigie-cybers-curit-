@@ -1,5 +1,23 @@
 [
 {
+"id": "2678ec2c849cbbd3",
+"title": "Les bons réflexes à avoir en cas de fuite de données",
+"link": "https://www.lemonde.fr/pixels/article/2026/12/30/les-bons-reflexes-a-avoir-en-cas-de-fuite-de-donnees_6691437_4408997.html",
+"summary": "« Données personnelles, la grande fuite » (4/9). Impossible d’empêcher les fuites lorsque l’on confie ses données à des administrations ou à des entreprises.",
+"source": "Le Monde – Pixels",
+"date": "2026-12-30T18:29:05+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-30T21:40:52+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "d1816d2f56962ad9",
 "title": "Conférence-séminaire de danah boyd à la CNIL - mercredi 13 janvier 2027",
 "link": "https://linc.cnil.fr/conference-seminaire-de-danah-boyd-la-cnil-mercredi-13-janvier-2027",
@@ -1441,20 +1459,5 @@
 "added": "2026-12-24T17:29:23+00:00",
 "official": true,
 "lang": "fr"
-},
-{
-"id": "32a326985973d245",
-"title": "Australian agencies pause online services over holidays to thwart hackers",
-"link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-"summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution.",
-"source": "BleepingComputer",
-"date": "2026-12-23T20:19:22+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-23T20:54:52+00:00",
-"official": false,
-"lang": "en"
 }
 ]
