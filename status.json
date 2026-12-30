@@ -25,15 +25,13 @@
 },
 {
 "name": "Arcom",
-"ok": true,
-"items": 10,
-"new": 0
+"ok": false,
+"error": "<urlopen error timed out>"
 },
 {
 "name": "Sénat – Textes",
-"ok": true,
-"items": 58,
-"new": 0
+"ok": false,
+"error": "<urlopen error [Errno 101] Network is unreachable>"
 },
 {
 "name": "CERT-FR – Alertes",
@@ -79,9 +77,8 @@
 },
 {
 "name": "Legalis",
-"ok": true,
-"items": 10,
-"new": 0
+"ok": false,
+"error": "Remote end closed connection without response"
 },
 {
 "name": "Village de la Justice",
@@ -91,9 +88,8 @@
 },
 {
 "name": "France Assos Santé",
-"ok": true,
-"items": 10,
-"new": 0
+"ok": false,
+"error": "<urlopen error timed out>"
 },
 {
 "name": "Le Quotidien du médecin",
@@ -103,9 +99,8 @@
 },
 {
 "name": "What's up Doc",
-"ok": true,
-"items": 10,
-"new": 0
+"ok": false,
+"error": "<urlopen error timed out>"
 },
 {
 "name": "Egora",
@@ -117,7 +112,7 @@
 "name": "Le Monde – Pixels",
 "ok": true,
 "items": 20,
-"new": 1
+"new": 0
 },
 {
 "name": "Next",
@@ -169,9 +164,13 @@
 },
 {
 "name": "Google Actualités",
-"ok": true,
-"items": 71,
-"new": 0
+"ok": false,
+"error": "HTTP Error 429: Too Many Requests"
+},
+{
+"name": "Google Actualités",
+"ok": false,
+"error": "HTTP Error 429: Too Many Requests"
 },
 {
 "name": "Google Actualités",
@@ -182,13 +181,7 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 100,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 55,
+"items": 56,
 "new": 0
 },
 {
@@ -206,13 +199,13 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 56,
+"items": 57,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 20,
+"items": 21,
 "new": 0
 }
 ]
