@@ -25,13 +25,15 @@
 },
 {
 "name": "Arcom",
-"ok": false,
-"error": "<urlopen error timed out>"
+"ok": true,
+"items": 10,
+"new": 0
 },
 {
 "name": "Sénat – Textes",
-"ok": false,
-"error": "<urlopen error [Errno 101] Network is unreachable>"
+"ok": true,
+"items": 58,
+"new": 0
 },
 {
 "name": "CERT-FR – Alertes",
@@ -77,8 +79,9 @@
 },
 {
 "name": "Legalis",
-"ok": false,
-"error": "Remote end closed connection without response"
+"ok": true,
+"items": 10,
+"new": 0
 },
 {
 "name": "Village de la Justice",
@@ -88,19 +91,21 @@
 },
 {
 "name": "France Assos Santé",
-"ok": false,
-"error": "<urlopen error timed out>"
+"ok": true,
+"items": 10,
+"new": 0
 },
 {
 "name": "Le Quotidien du médecin",
 "ok": true,
 "items": 50,
-"new": 0
+"new": 1
 },
 {
 "name": "What's up Doc",
-"ok": false,
-"error": "<urlopen error timed out>"
+"ok": true,
+"items": 10,
+"new": 0
 },
 {
 "name": "Egora",
@@ -112,13 +117,13 @@
 "name": "Le Monde – Pixels",
 "ok": true,
 "items": 20,
-"new": 0
+"new": 1
 },
 {
 "name": "Next",
 "ok": true,
 "items": 50,
-"new": 0
+"new": 3
 },
 {
 "name": "LeMagIT",
@@ -142,7 +147,7 @@
 "name": "Le Monde Informatique – Sécurité",
 "ok": true,
 "items": 50,
-"new": 0
+"new": 5
 },
 {
 "name": "ZATAZ",
@@ -154,23 +159,7 @@
 "name": "BleepingComputer",
 "ok": true,
 "items": 15,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 100,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": false,
-"error": "HTTP Error 429: Too Many Requests"
-},
-{
-"name": "Google Actualités",
-"ok": false,
-"error": "HTTP Error 429: Too Many Requests"
+"new": 1
 },
 {
 "name": "Google Actualités",
@@ -181,13 +170,31 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 56,
+"items": 70,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 37,
+"items": 100,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 100,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 59,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 43,
 "new": 0
 },
 {
@@ -199,13 +206,13 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 57,
+"items": 59,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 21,
+"items": 23,
 "new": 0
 }
 ]

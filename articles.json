@@ -1,5 +1,171 @@
 [
 {
+"id": "e5b68a2803c22923",
+"title": "Faille de sécurité sur 239 modèles de PC portables Asus : le constructeur revoit ses consignes",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/faille-de-securite-sur-239-modeles-de-pc-portables-asus-le-constructeur-revoit-ses-consignes",
+"summary": "Une vulnérabilité dans le pilote de pavé tactile de plusieurs générations de PC portables Asus permet une élévation de privilèges sous Windows.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-31T13:15:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-31T13:30:19+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "ba56ad4c53f42a3f",
+"title": "Cryptographie post-quantique : la NSA liste les algorithmes à remplacer en priorité",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-liste-les-algorithmes-a-remplacer-en-priorite",
+"summary": "Des découvertes mathématiques réalisées par des laboratoires américains d'intelligence artificielle conduisent Washington à accélérer la transition vers la cryptographie post-quantique.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-31T12:45:00+00:00",
+"topics": [
+"numerique",
+"cyber"
+],
+"natures": [],
+"added": "2026-12-31T13:30:19+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "bca84d349c58c254",
+"title": "Cryptographie post-quantique : Thales anticipe trois à quatre ans de renouvellement des HSM",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-thales-anticipe-trois-a-quatre-ans-de-renouvellement-des-hsm",
+"summary": "Les établissements bancaires, les opérateurs de télécommunications et les gestionnaires d'infrastructures critiques vont renouveler progressivement leurs équipements cryptographiques, prévoit Thales.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-31T12:01:20+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-31T13:30:19+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "d9761eb977dd7b68",
+"title": "Parcoursup (encore) piraté : nous avons analysé les 300 Mo de données publiées",
+"link": "https://next.ink/276421/parcoursup-encore-pirate-nous-avons-analyse-les-300-mo-de-donnees-publiees/",
+"summary": "On pourrait penser que l’année touche à sa fin et que les derniers jours de décembre vont être calmes… perdu !",
+"source": "Next",
+"date": "2026-12-31T11:26:18+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-31T13:30:19+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "50d0377d7b950174",
+"title": "Jeune maman et médecin hospitalière : un défi qui nécessite des adaptations",
+"link": "http://www.lequotidiendumedecin.fr/hopital/jeune-maman-et-medecin-hospitaliere-un-defi-qui-necessite-des-adaptations",
+"summary": "Maman d’un enfant de deux ans et enceinte de son deuxième, la Dr Lauriane Degravi doit faire face à plusieurs difficultés pour articuler son métier avec sa vie privée.",
+"source": "Le Quotidien du médecin",
+"date": "2026-12-31T10:51:00+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2026-12-31T13:30:19+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "3b7ab09f9fd5d0c0",
+"title": "Impots, PayFiP, Ensap… la DGFiP coupe plusieurs services en ligne",
+"link": "https://next.ink/276382/impots-payfip-ensap-la-dgfip-coupe-plusieurs-services-en-ligne/",
+"summary": "Trois de plus pour la Direction générale des Finances publiques (DGFiP) : le site des impôts (particulier et professionnel), PayFiP et Ensap sont désormais inaccessibles, en plus du Cadastre qui n’est toujours pas de retour après sa cyberattaque.",
+"source": "Next",
+"date": "2026-12-31T09:25:49+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-31T13:30:19+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "7f17594982c07027",
+"title": "Cyberattaque : le site de traitement des permis de conduire suspendu préventivement, annonce Laurent Nuñez",
+"link": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-laurent-nunez_6826957_4408996.html",
+"summary": "« Nous avons eu une intrusion dans le système de France Titres », plus précisément « le système qui gère les demandes de permis de conduire sans qu’il y ait eu exfiltration de données », a expliqué jeudi le ministre de l’intérieur.",
+"source": "Le Monde – Pixels",
+"date": "2026-12-31T08:53:53+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-31T13:30:19+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "129b7f88cc5df721",
+"title": "Linux : une faille de glibc permet à un utilisateur local d'obtenir les privilèges root",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/linux-une-faille-de-glibc-permet-a-un-utilisateur-local-d-obtenir-les-privileges-root",
+"summary": "Présent depuis plus d'un quart de siècle dans la bibliothèque GNU C, un défaut de filtrage d'une variable d'environnement expose plusieurs distributions Linux à une élévation de privilèges.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-31T08:07:28+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-31T13:30:19+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "f426c20d000b87bf",
+"title": "Après le piratage de Gemini, Reuters révèle des tentatives d'intrusion chez Anthropic",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/apres-le-piratage-de-gemini-reuters-revele-des-tentatives-d-intrusion-chez-anthropic",
+"summary": "L'éditeur de Claude a déjoué plusieurs tentatives d'intrusion similaires à celles rapportées par Google, selon Reuters.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-31T07:45:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-31T13:30:19+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "1b5da2c296e4567e",
+"title": "☕️ Après Mistral et Google, Anthropic dans le viseur des pirates",
+"link": "https://next.ink/brief-article/apres-mistral-et-google-anthropic-dans-le-viseur-des-pirates/",
+"summary": "Les entreprises de l’IA sont ciblées par des pirates qui cherchent à subtiliser leurs secrets et leurs données.",
+"source": "Next",
+"date": "2026-12-31T07:10:04+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-31T13:30:19+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "22494c23da082e3b",
+"title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+"link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+"summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins.",
+"source": "BleepingComputer",
+"date": "2026-12-30T22:47:28+00:00",
+"topics": [
+"numerique"
+],
+"natures": [],
+"added": "2026-12-31T13:30:19+00:00",
+"official": false,
+"lang": "en"
+},
+{
 "id": "2678ec2c849cbbd3",
 "title": "Les bons réflexes à avoir en cas de fuite de données",
 "link": "https://www.lemonde.fr/pixels/article/2026/12/30/les-bons-reflexes-a-avoir-en-cas-de-fuite-de-donnees_6691437_4408997.html",
@@ -1378,86 +1544,6 @@
 "natures": [],
 "added": "2026-12-25T17:26:29+00:00",
 "official": false,
-"lang": "fr"
-},
-{
-"id": "c151d11f1c8c7a5e",
-"title": "Piratage de la commission de la carte de presse : l’homme suspecté d’avoir commis l’intrusion sera jugé, mais l’enquête se poursuit sur la diffusion des données volées",
-"link": "https://www.lemonde.fr/societe/article/2026/12/24/piratage-de-la-commission-de-la-carte-de-presse-l-homme-suspecte-du-piratage-sera-juge-mais-l-enquete-se-poursuit-sur-les-diffuseurs-des-donnees-volees_6825076_3224.html",
-"summary": "Au moins deux personnes sont suspectées d’avoir participé à la fuite de données de l’instance, rendue publique lundi 21 décembre.",
-"source": "Le Monde – Pixels",
-"date": "2026-12-24T11:23:45+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-12-28T17:17:31+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "b4873d901f332e7e",
-"title": "SecNumCloud et C5 sont un « pis-aller » qui fragmente l’Europe, dit le Cigref",
-"link": "https://www.zdnet.fr/actualites/appel-de-paris-secnumcloud-et-c5-sont-un-pis-aller-qui-fragmente-leurope-dit-le-cigref-510920.htm#xtor=RSS-1",
-"summary": "L’association désigne l’IA appliquée à la cyberdéfense comme première priorité d’achat commun, mais refuse de jouer le rôle de centrale d’achat et appelle à remplacer les qualifications cloud nationales par un schéma européen unique.",
-"source": "ZDNet France",
-"date": "2026-12-24T10:12:37+00:00",
-"topics": [
-"numerique"
-],
-"natures": [],
-"added": "2026-12-24T12:49:33+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "3d6942c3264864a0",
-"title": "ZD Tech : Avec OpenAI GPT 6.3 Astra, vos documents déchiquetés ne sont plus en sécurité",
-"link": "https://www.zdnet.fr/actualites/zd-tech-avec-openai-gpt-6-3-astra-vos-documents-dechiquetes-ne-sont-plus-en-securite-510791.htm#xtor=RSS-1",
-"summary": "En 20 minutes, un étudiant de Stanford a reconstitué 90 % de documents déchiquetés de l'affaire Epstein grâce à GPT 6.3 Astra d'OpenAI.",
-"source": "ZDNet France",
-"date": "2026-12-24T08:12:46+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-24T12:49:33+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "276ba8048c9cd2f9",
-"title": "Comment les cybercriminels délèguent leurs attaques à des agents IA",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/comment-les-cybercriminels-deleguent-leurs-attaques-a-des-agents-ia",
-"summary": "En cinq jours, un attaquant a sollicité plus de 17 000 fois deux modèles de langage pour cibler des établissements financiers.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-24T08:00:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-24T12:49:33+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "e0e3921e467ff565",
-"title": "Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
-"link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
-"summary": "Le 24 décembre 2026, l'éditeur PaperCut a publié une annonce anticipée d'une mise à jour de sécurité importante des produits PaperCut NG et MF, planifiée le 29 décembre 2026.",
-"source": "CERT-FR – Alertes",
-"date": "2026-12-24T00:00:00+00:00",
-"topics": [
-"cyber"
-],
-"natures": [
-"Alerte"
-],
-"added": "2026-12-24T17:29:23+00:00",
-"official": true,
 "lang": "fr"
 }
 ]
