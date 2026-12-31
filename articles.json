@@ -1,5 +1,20 @@
 [
 {
+"id": "440450d67fc55c59",
+"title": "Newsletter de décembre 2026",
+"link": "https://www.conseil-national.medecin.fr/publications/newsletter/newsletter-decembre-2026",
+"summary": "Newsletter du Conseil national de l'Ordre des médecins de décembre 2026. Le Parlement a voté, le 17 décembre, le projet de loi relatif à la protection des enfants.",
+"source": "Conseil national de l'Ordre des médecins",
+"date": "2026-12-31T22:16:19+00:00",
+"topics": [
+"sante"
+],
+"natures": [],
+"added": "2026-12-31T22:16:19+00:00",
+"official": true,
+"lang": "fr"
+},
+{
 "id": "bae3e44b676bdb16",
 "title": "Contrôle de l'honorabilité des médecins",
 "link": "https://www.conseil-national.medecin.fr/publications/communiques-presse/controle-lhonorabilite-medecins",
@@ -13,6 +28,23 @@
 "added": "2026-12-31T18:19:25+00:00",
 "official": true,
 "lang": "fr"
+},
+{
+"id": "278b500f7ddd10f9",
+"title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+"link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+"summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data.",
+"source": "BleepingComputer",
+"date": "2026-12-31T15:49:47+00:00",
+"topics": [
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-31T22:16:19+00:00",
+"official": false,
+"lang": "en"
 },
 {
 "id": "b804f48c0e694322",
