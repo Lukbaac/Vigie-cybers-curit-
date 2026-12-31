@@ -99,7 +99,7 @@
 "name": "Le Quotidien du médecin",
 "ok": true,
 "items": 50,
-"new": 1
+"new": 0
 },
 {
 "name": "What's up Doc",
@@ -117,13 +117,13 @@
 "name": "Le Monde – Pixels",
 "ok": true,
 "items": 20,
-"new": 1
+"new": 0
 },
 {
 "name": "Next",
 "ok": true,
 "items": 50,
-"new": 3
+"new": 0
 },
 {
 "name": "LeMagIT",
@@ -147,7 +147,7 @@
 "name": "Le Monde Informatique – Sécurité",
 "ok": true,
 "items": 50,
-"new": 5
+"new": 1
 },
 {
 "name": "ZATAZ",
@@ -170,7 +170,7 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 70,
+"items": 71,
 "new": 0
 },
 {
@@ -188,13 +188,13 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 59,
+"items": 58,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 43,
+"items": 45,
 "new": 0
 },
 {
@@ -205,9 +205,8 @@
 },
 {
 "name": "Google Actualités",
-"ok": true,
-"items": 59,
-"new": 0
+"ok": false,
+"error": "HTTP Error 429: Too Many Requests"
 },
 {
 "name": "Google Actualités",

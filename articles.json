@@ -1,5 +1,37 @@
 [
 {
+"id": "59d1c9ef5fba9ffa",
+"title": "Zoho confirms data breach after hackers compromise employee accounts",
+"link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+"summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack.",
+"source": "BleepingComputer",
+"date": "2026-12-31T14:45:30+00:00",
+"topics": [
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-31T14:56:09+00:00",
+"official": false,
+"lang": "en"
+},
+{
+"id": "f7930987ba2600dd",
+"title": "WhatsApp bloquera dès janvier 2027 l'accès à sa messagerie sur les iPhone vulnérables",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/whatsapp-bloquera-des-janvier-2027-l-acces-a-sa-messagerie-sur-les-iphone-vulnerables",
+"summary": "WhatsApp déconnecte déjà les utilisateurs dont les comptes présentent des signes de compromission. À partir de janvier 2027, l'accès à la messagerie de Meta dépendra également du niveau de sécurité d'iOS.",
+"source": "Le Monde Informatique – Sécurité",
+"date": "2026-12-31T14:15:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-31T14:56:09+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "e5b68a2803c22923",
 "title": "Faille de sécurité sur 239 modèles de PC portables Asus : le constructeur revoit ses consignes",
 "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/faille-de-securite-sur-239-modeles-de-pc-portables-asus-le-constructeur-revoit-ses-consignes",
@@ -1513,36 +1545,6 @@
 ],
 "natures": [],
 "added": "2026-12-24T17:29:23+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "bae3e44b676bdb16",
-"title": "Contrôle de l'honorabilité des médecins",
-"link": "https://www.conseil-national.medecin.fr/publications/communiques-presse/controle-lhonorabilite-medecins",
-"summary": "Contrôle de l'honorabilité des médecins : une avancée majeure pour la protection des patients\nEn adoptant le projet de loi relatif à la protection des enfants, le Parlement renforce le contrôle de l’honorabilité des professionnels de santé.",
-"source": "Conseil national de l'Ordre des médecins",
-"date": "2026-12-24T14:26:05+00:00",
-"topics": [
-"sante"
-],
-"natures": [],
-"added": "2026-12-24T14:26:05+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "8e11e36ab419f7c5",
-"title": "Pays-Bas : la justice interdit à Meta de vendre ses lunettes connectées",
-"link": "https://next.ink/275629/pays-bas-la-justice-interdit-a-meta-de-vendre-ses-lunettes-connectees/",
-"summary": "La justice néerlandaise a remis à Meta un cadeau empoisonné en cette veille de Noël : l’interdiction de vendre ses lunettes connectées.",
-"source": "Next",
-"date": "2026-12-24T14:03:27+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-25T17:26:29+00:00",
 "official": false,
 "lang": "fr"
 }
