@@ -1,5 +1,38 @@
 [
 {
+"id": "bae3e44b676bdb16",
+"title": "Contrôle de l'honorabilité des médecins",
+"link": "https://www.conseil-national.medecin.fr/publications/communiques-presse/controle-lhonorabilite-medecins",
+"summary": "Contrôle de l'honorabilité des médecins : une avancée majeure pour la protection des patients\nEn adoptant le projet de loi relatif à la protection des enfants, le Parlement renforce le contrôle de l’honorabilité des professionnels de santé.",
+"source": "Conseil national de l'Ordre des médecins",
+"date": "2026-12-31T18:19:25+00:00",
+"topics": [
+"sante"
+],
+"natures": [],
+"added": "2026-12-31T18:19:25+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "b804f48c0e694322",
+"title": "France Titres : la plateforme suspendue à la suite d’un nouveau piratage, le ministère de l’intérieur enquête sur une fuite de données",
+"link": "https://www.lemonde.fr/pixels/article/2026/12/31/france-titres-la-plateforme-suspendue-apres-avoir-ete-visee-par-un-nouveau-piratage-le-ministere-de-l-interieur-enquete-sur-une-fuite-de-donnees_6826994_4408996.html",
+"summary": "Dans un échantillon mis en ligne par le pirate présumé, « Le Monde » a pu constater la présence de photographies de cartes d’identité, ainsi que des possibles données personnelles de demandeurs de permis de conduire, dont des adresses postales, des dates de naissance, des noms, des prénoms, des numéros de téléphone et…",
+"source": "Le Monde – Pixels",
+"date": "2026-12-31T14:58:43+00:00",
+"topics": [
+"rgpd",
+"cyber"
+],
+"natures": [
+"Fuite de données"
+],
+"added": "2026-12-31T18:19:25+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "59d1c9ef5fba9ffa",
 "title": "Zoho confirms data breach after hackers compromise employee accounts",
 "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
@@ -104,6 +137,21 @@
 ],
 "natures": [],
 "added": "2026-12-31T13:30:19+00:00",
+"official": false,
+"lang": "fr"
+},
+{
+"id": "ab2c7bd78a0e47c9",
+"title": "Cybersécurité : comment l’IA a changé la donne en 2026",
+"link": "https://www.lemagit.fr/essentialguide/Cybersecurite-comment-lIA-a-change-la-donne-en-2026",
+"summary": "Les cyberattaques explosent avec l’IA agentique ; la sécurité primera, avec interruptions temporaires de services.",
+"source": "LeMagIT",
+"date": "2026-12-31T10:14:00+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2026-12-31T18:19:25+00:00",
 "official": false,
 "lang": "fr"
 },
@@ -1497,54 +1545,6 @@
 ],
 "natures": [],
 "added": "2026-12-24T20:52:38+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "3481967a6c4034c3",
-"title": "MaQuestionMedicale : une fuite de données revendiquée",
-"link": "https://www.zataz.com/maquestionmedicale-une-fuite-de-donnees-revendiquee/",
-"summary": "MaQuestionMedicale : un pirate revendique une fuite concernant 158 463 personnes et des pharmacies. Cet article MaQuestionMedicale : une fuite de données revendiquée est apparu en premier sur ZATAZ.COM .",
-"source": "ZATAZ",
-"date": "2026-12-24T16:33:58+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [
-"Fuite de données"
-],
-"added": "2026-12-24T17:29:23+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "17551d4ac7473434",
-"title": "Maty : près de deux millions de personnes ciblées par une fuite présumée",
-"link": "https://www.zataz.com/maty-pres-de-deux-millions-de-personnes-ciblees-par-une-fuite-presumee/",
-"summary": "Un pirate revendique la vente de près de deux millions de fiches personnelles attribuées au bijoutier Maty. Cet article Maty : près de deux millions de personnes ciblées par une fuite présumée est apparu en premier sur ZATAZ.COM .",
-"source": "ZATAZ",
-"date": "2026-12-24T16:12:01+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-24T17:29:23+00:00",
-"official": false,
-"lang": "fr"
-},
-{
-"id": "54468cc51f163739",
-"title": "BNP Paribas Factor suspend son portail après la détection d'opérations inhabituelles",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/bnp-paribas-factor-suspend-son-portail-apres-la-detection-d-operations-inhabituelles",
-"summary": "La filiale de BNP Paribas spécialisée dans l'affacturage a suspendu l'accès à son portail de gestion des opérations par mesure de précaution.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-24T15:21:41+00:00",
-"topics": [
-"cyber"
-],
-"natures": [],
-"added": "2026-12-24T17:29:23+00:00",
 "official": false,
 "lang": "fr"
 }
