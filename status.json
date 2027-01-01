@@ -32,7 +32,7 @@
 {
 "name": "Sénat – Textes",
 "ok": true,
-"items": 58,
+"items": 55,
 "new": 0
 },
 {
@@ -57,7 +57,7 @@
 "name": "Conseil national de l'Ordre des médecins",
 "ok": true,
 "items": 10,
-"new": 1
+"new": 0
 },
 {
 "name": "noyb",
@@ -170,7 +170,7 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 69,
+"items": 70,
 "new": 0
 },
 {
@@ -181,8 +181,9 @@
 },
 {
 "name": "Google Actualités",
-"ok": false,
-"error": "HTTP Error 429: Too Many Requests"
+"ok": true,
+"items": 100,
+"new": 0
 },
 {
 "name": "Google Actualités",
@@ -193,7 +194,7 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 46,
+"items": 47,
 "new": 0
 },
 {
@@ -205,13 +206,13 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 58,
+"items": 55,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 22,
+"items": 21,
 "new": 0
 }
 ]
