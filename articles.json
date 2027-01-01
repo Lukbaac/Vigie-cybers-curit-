@@ -1,5 +1,20 @@
 [
 {
+"id": "2eb7c7fd77bf2e72",
+"title": "« Nous appelons Meta, TikTok, Snapchat, YouTube, X et les autres plateformes à appliquer pour les mineurs des protections “natives” »",
+"link": "https://www.lemonde.fr/idees/article/2027/01/01/nous-appelons-meta-tiktok-snapchat-youtube-x-et-les-autres-plateformes-a-appliquer-pour-les-mineurs-des-protections-natives_6827322_3232.html",
+"summary": "Dans une tribune au « Monde », un collectif de parents dénonce l’engagement à géométrie variable des entreprises du numérique et les appelle à faire passer la sécurité des adolescents sur les réseaux sociaux avant leurs profits, sous le contrôle de l’Union européenne.",
+"source": "Le Monde – Pixels",
+"date": "2027-01-01T16:00:08+00:00",
+"topics": [
+"cyber"
+],
+"natures": [],
+"added": "2027-01-01T18:39:21+00:00",
+"official": false,
+"lang": "fr"
+},
+{
 "id": "639d5646de2aa9cf",
 "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
 "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
@@ -1440,67 +1455,6 @@
 "natures": [],
 "added": "2026-12-25T20:54:12+00:00",
 "official": true,
-"lang": "fr"
-},
-{
-"id": "687df5bb18594cce",
-"title": "Prenez date ! 8 juin 2027 : 6e Journée de recherche sur la vie privée",
-"link": "https://linc.cnil.fr/prenez-date-8-juin-2027-6e-journee-de-recherche-sur-la-vie-privee",
-"summary": "La sixième édition du Privacy Research Day aura lieu le 8 juin 2027. Dans quelques semaines, la CNIL publiera un appel à communication invitant la communauté scientifique internationale à présenter ses travaux sur le thème de la protection de la vie privée et des données personnelles.",
-"source": "LINC (CNIL)",
-"date": "2026-12-25T17:26:29+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-25T17:26:29+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "ec87db216ebde29d",
-"title": "[Privacy Research Day 2026] Retours sur les ateliers",
-"link": "https://linc.cnil.fr/privacy-research-day-2026-retours-sur-les-ateliers",
-"summary": "Comme lors des éditions précédentes, la journée suivant le Privacy Research Day est l’occasion de présenter les activités de la CNIL et d’échanger avec les intervenants de la conférence lors d’une série d’ateliers.",
-"source": "LINC (CNIL)",
-"date": "2026-12-25T17:26:29+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-25T17:26:29+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "3961b2b8fcc97b53",
-"title": "[Privacy Research Day 2026] Retour sur la conférence",
-"link": "https://linc.cnil.fr/privacy-research-day-2026-retour-sur-la-conference",
-"summary": "La CNIL a organisé la 5ème édition de sa journée de recherche sur la protection de la vie privée le 24 juin 2026.",
-"source": "LINC (CNIL)",
-"date": "2026-12-25T17:26:29+00:00",
-"topics": [
-"rgpd"
-],
-"natures": [],
-"added": "2026-12-25T17:26:29+00:00",
-"official": true,
-"lang": "fr"
-},
-{
-"id": "179c2b692d23d073",
-"title": "Cyberattaques en série à Noël, de la place Beauvau à Suez et TotalEnergies",
-"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies",
-"summary": "Deux enquêtes judiciaires ouvertes après des attaques contre un système du ministère de l'Intérieur et le télépaiement des amendes, au moins 24 portails clients suspendus chez Suez, des données personnelles touchées à Lyon, à Dijon et à l'aéroport de Nice.",
-"source": "Le Monde Informatique – Sécurité",
-"date": "2026-12-25T15:27:38+00:00",
-"topics": [
-"rgpd",
-"cyber"
-],
-"natures": [],
-"added": "2026-12-25T17:26:29+00:00",
-"official": false,
 "lang": "fr"
 }
 ]
