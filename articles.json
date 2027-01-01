@@ -1,5 +1,50 @@
 [
 {
+"id": "687df5bb18594cce",
+"title": "Prenez date ! 8 juin 2027 : 6e Journée de recherche sur la vie privée",
+"link": "https://linc.cnil.fr/prenez-date-8-juin-2027-6e-journee-de-recherche-sur-la-vie-privee",
+"summary": "La sixième édition du Privacy Research Day aura lieu le 8 juin 2027. Dans quelques semaines, la CNIL publiera un appel à communication invitant la communauté scientifique internationale à présenter ses travaux sur le thème de la protection de la vie privée et des données personnelles.",
+"source": "LINC (CNIL)",
+"date": "2027-01-01T21:50:21+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2027-01-01T21:50:21+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "ec87db216ebde29d",
+"title": "[Privacy Research Day 2026] Retours sur les ateliers",
+"link": "https://linc.cnil.fr/privacy-research-day-2026-retours-sur-les-ateliers",
+"summary": "Comme lors des éditions précédentes, la journée suivant le Privacy Research Day est l’occasion de présenter les activités de la CNIL et d’échanger avec les intervenants de la conférence lors d’une série d’ateliers.",
+"source": "LINC (CNIL)",
+"date": "2027-01-01T21:50:21+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2027-01-01T21:50:21+00:00",
+"official": true,
+"lang": "fr"
+},
+{
+"id": "3961b2b8fcc97b53",
+"title": "[Privacy Research Day 2026] Retour sur la conférence",
+"link": "https://linc.cnil.fr/privacy-research-day-2026-retour-sur-la-conference",
+"summary": "La CNIL a organisé la 5ème édition de sa journée de recherche sur la protection de la vie privée le 24 juin 2026.",
+"source": "LINC (CNIL)",
+"date": "2027-01-01T21:50:21+00:00",
+"topics": [
+"rgpd"
+],
+"natures": [],
+"added": "2027-01-01T21:50:21+00:00",
+"official": true,
+"lang": "fr"
+},
+{
 "id": "2eb7c7fd77bf2e72",
 "title": "« Nous appelons Meta, TikTok, Snapchat, YouTube, X et les autres plateformes à appliquer pour les mineurs des protections “natives” »",
 "link": "https://www.lemonde.fr/idees/article/2027/01/01/nous-appelons-meta-tiktok-snapchat-youtube-x-et-les-autres-plateformes-a-appliquer-pour-les-mineurs-des-protections-natives_6827322_3232.html",
@@ -1441,20 +1486,5 @@
 "added": "2026-12-27T12:08:52+00:00",
 "official": false,
 "lang": "en"
-},
-{
-"id": "d15c21767a3592b5",
-"title": "Médecins n°107",
-"link": "https://www.conseil-national.medecin.fr/publications/bulletins-lordre-medecins/medecins-ndeg107",
-"summary": "Bulletin de l'Ordre des médecins de novembre-décembre 2026",
-"source": "Conseil national de l'Ordre des médecins",
-"date": "2026-12-25T20:54:12+00:00",
-"topics": [
-"sante"
-],
-"natures": [],
-"added": "2026-12-25T20:54:12+00:00",
-"official": true,
-"lang": "fr"
 }
 ]
